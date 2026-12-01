@@ -332,3 +332,23 @@ date,model,field,old,new,reason
 2026-11-22,ministral-3-3b,model,,listed,Contributed in pull request #47
 2026-11-22,ministral-3-8b,model,,listed,"Added with the 3B of pull request #47: same family, same release"
 2026-11-23,kolibri-1.1,model,,listed,"New release of 2026-11-23, successor to Kolibri 1 (listed alongside it)"
+2026-12-01,apertus-1.5-70b,mlx_vlm,loads,unsupported,"Correction: the checks of 2026-11-12 and 2026-11-21 ran on an mlx-vlm installed from our fork, which carries the port; no release contains Apertus 1.5 (port open as Blaizzy/mlx-vlm#1847)"
+2026-12-01,apertus-1.5-8b,mlx_vlm,loads,unsupported,"Correction: the checks of 2026-11-12 and 2026-11-21 ran on an mlx-vlm installed from our fork, which carries the port; no release contains Apertus 1.5 (port open as Blaizzy/mlx-vlm#1847)"
+2026-12-01,bielik-11b-v3.1,model,listed,,Replaced by Bielik 11B v3.2 Instruct (current release of the family)
+2026-12-01,bielik-11b-v3.2,model,,listed,New release found in the review of 2026-12-01
+2026-12-01,cvetka-r1-27b,model,,listed,New release found in the review of 2026-12-01
+2026-12-01,domyn-edge-sft,llama_cpp,fork only,supported,
+2026-12-01,ernie-5.5-flash-preview,model,,listed,"New release found in the review of 2026-12-01, listed next to ERNIE 5.5 Flash Base"
+2026-12-01,hy4-flash,llama_cpp,fork only,supported,
+2026-12-01,inkling-2-mini,mlx_vlm,unsupported,not checked,"The repo now holds a modelopt (quantized) release, which the load check does not cover"
+2026-12-01,inkling-2-mini,llama_cpp,fork only,supported,
+2026-12-01,inkling-2-small,llama_cpp,fork only,supported,
+2026-12-01,raon-1-mini,model,,listed,"New comparison provider (KRAFTON, KR), found in the review of 2026-12-01"
+2026-12-01,xing4.1-preview,model,,listed,"New comparison provider (China Telecom AI, CN), found in the review of 2026-12-01"
+2026-12-01,dfm-mimir-1.8,template_check,,identical,
+2026-12-01,k2-horizon-375b,template_check,equivalent,not checked,A new GGUF build carries no chat template
+2026-12-01,llama-pllum-70b-chat-2512,template_check,,identical,
+2026-12-01,llm-jp-4.1-32b-a3b-thinking,template_check,,identical,
+2026-12-01,mistral-large-4,template_check,identical,differs,"Mistral changed the original's chat template (new commit of the repo); the builds still carry the earlier one"
+2026-12-01,sarvam-105b-1711,llama_cpp,unsupported,fork only,A GGUF build exists although llama.cpp v1.1.0 does not register the architecture
+2026-12-01,sarvam-105b-1711,template_check,,identical,

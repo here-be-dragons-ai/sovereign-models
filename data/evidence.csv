@@ -1015,12 +1015,6 @@ family,comet,noncommercial,no,https://openmdw.ai/license/1-1/,"permission is her
 family,comet,use_policy_binding,no,https://huggingface.co/MultiverseComputingCAI/Comet_60B_A12B_BF16,,2026-11-12,claude-opus-5-5
 family,comet,inherited_terms,no,https://huggingface.co/MultiverseComputingCAI/Comet_60B_A12B_BF16,,2026-11-12,claude-opus-5-5
 family,comet,policy_updatable,no,https://openmdw.ai/license/1-1/,,2026-11-12,claude-opus-5-5
-model,bielik-11b-v3.1,post_training_only,no,https://bielik.ai/en/blog/launching-bielik-11b-v31-dflash-and-the-bielik-one-family,We trained Bielik 11B v3.1 on an additional 500 billion tokens.,2026-11-12,claude-opus-5-5
-model,bielik-11b-v3.1,data_downloadable,not stated,https://huggingface.co/speakleash/Bielik-11B-v3.1-Instruct,,2026-11-12,claude-opus-5-5
-model,bielik-11b-v3.1,datasets_named,no,https://huggingface.co/speakleash/Bielik-11B-v3.1-Instruct,,2026-11-12,claude-opus-5-5
-model,bielik-11b-v3.1,data_shares,no,https://huggingface.co/speakleash/Bielik-11B-v3.1-Instruct,,2026-11-12,claude-opus-5-5
-model,bielik-11b-v3.1,pretraining_site,Helios,https://huggingface.co/speakleash/Bielik-11B-v3.1-Instruct,"conducted on the Athena and Helios supercomputers, and within the Gaia AI Factory",2026-11-12,claude-opus-5-5
-model,bielik-11b-v3.1,pretraining_site,Athena,https://huggingface.co/speakleash/Bielik-11B-v3.1-Instruct,"conducted on the Athena and Helios supercomputers, and within the Gaia AI Factory",2026-11-12,claude-opus-5-5
 family,kimi-k3.1,init_random,no,https://huggingface.co/moonshotai/Kimi-K3.1-Pro,Post-trained from Kimi K3 with large-scale joint reinforcement learning across hundreds of downstream domains,2026-11-12,claude-opus-5-5
 family,kimi-k3.1,base_model,Kimi K3,https://www.kimi.ai/blog/kimi-k3-1-pro,"Kimi K3.1 Pro is a post-trained version of Kimi K3, with substantially larger post-training compute.",2026-11-12,claude-opus-5-5
 family,kimi-k3.1,base_publisher,own,https://huggingface.co/moonshotai/Kimi-K3.1-Pro,Post-trained from Kimi K3 with large-scale joint reinforcement learning across hundreds of downstream domains,2026-11-12,claude-opus-5-5
@@ -1340,3 +1334,64 @@ family,kolibri-1.1,use_policy_binding,no,https://huggingface.co/Aleph-Alpha/Koli
 family,kolibri-1.1,use_policy_binding,no,https://huggingface.co/Aleph-Alpha/Kolibri-1.1/blob/main/RESPONSIBLE_USE.md,"Nevertheless, we raise awareness and encourage users to refrain from engaging in unlawful activity.",2026-11-23,claude-fable-5-2
 family,kolibri-1.1,inherited_terms,no,https://huggingface.co/Aleph-Alpha/Kolibri-1.1,,2026-11-23,claude-fable-5-2
 family,kolibri-1.1,policy_updatable,no,https://huggingface.co/Aleph-Alpha/Kolibri-1.1,we do not impose conditions in addition to the license by e.g. implementing an acceptable use policy,2026-11-23,claude-fable-5-2
+model,bielik-11b-v3.2,post_training_only,no,https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct,It is an update to the Bielik 11B v3 line that expands multilingual continual pre-training and strengthens post-training,2026-12-01,claude-fable-5-2
+model,bielik-11b-v3.2,data_downloadable,not stated,https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct,,2026-12-01,claude-fable-5-2
+model,bielik-11b-v3.2,datasets_named,no,https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct,,2026-12-01,claude-fable-5-2
+model,bielik-11b-v3.2,data_shares,no,https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct,,2026-12-01,claude-fable-5-2
+model,bielik-11b-v3.2,pretraining_site,Helios,https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct,"conducted on the Athena and Helios supercomputers, and within the Gaia AI Factory",2026-12-01,claude-fable-5-2
+model,bielik-11b-v3.2,pretraining_site,Athena,https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct,"conducted on the Athena and Helios supercomputers, and within the Gaia AI Factory",2026-12-01,claude-fable-5-2
+family,cvetka-r1,init_random,no,https://huggingface.co/cjvt/Cvetka-R1-27B,Cvetka predecessors inherit the Qwen weights and the adaptations described here.,2026-12-01,claude-fable-5-2
+family,cvetka-r1,base_model,Qwen3.8-27B,https://huggingface.co/cjvt/Cvetka-R1-27B,base_model: Qwen/Qwen3.8-27B,2026-12-01,claude-fable-5-2
+family,cvetka-r1,base_publisher,foreign,https://huggingface.co/cjvt/Cvetka-R1-27B,The checkpoints retain Qwen's vision tower and dense 64-layer text decoder.,2026-12-01,claude-fable-5-2
+family,cvetka-r1,post_training_only,not stated,https://huggingface.co/cjvt/Cvetka-R1-27B,,2026-12-01,claude-fable-5-2
+family,cvetka-r1,data_downloadable,part,https://huggingface.co/cjvt/Cvetka-R1-27B,Training mixtures combine the public sources below with generated and constructed examples. The mixture repositories do not represent additional source collections.,2026-12-01,claude-fable-5-2
+family,cvetka-r1,datasets_named,yes,https://huggingface.co/cjvt/Cvetka-R1-27B,The provider confirms that the inventory has been checked and includes the datasets required to be named under the template's 3% threshold.,2026-12-01,claude-fable-5-2
+family,cvetka-r1,data_shares,yes,https://huggingface.co/cjvt/Cvetka-R1-27B,"with 871,469 CE targets, including 150,769 for literal OCR and 63,717 for temporal video",2026-12-01,claude-fable-5-2
+family,cvetka-r1,pretraining_site,Arrhenius,https://huggingface.co/cjvt/Cvetka-R1-27B,"Arrhenius hosted at NAISS, Sweden",2026-12-01,claude-fable-5-2
+family,cvetka-r1,licence_text,apache-2.0,https://huggingface.co/cjvt/Cvetka-R1-27B,Research and deployment recommendations in this card do not amend the Apache-2.0 licence or add field-of-use restrictions to the model weights.,2026-12-01,claude-fable-5-2
+family,cvetka-r1,licence_modified,no,https://huggingface.co/cjvt/Cvetka-R1-27B,,2026-12-01,claude-fable-5-2
+family,cvetka-r1,noncommercial,no,https://huggingface.co/cjvt/Cvetka-R1-27B,,2026-12-01,claude-fable-5-2
+family,cvetka-r1,use_policy_binding,no,https://huggingface.co/cjvt/Cvetka-R1-27B,,2026-12-01,claude-fable-5-2
+family,cvetka-r1,inherited_terms,no,https://huggingface.co/cjvt/Cvetka-R1-27B,,2026-12-01,claude-fable-5-2
+family,cvetka-r1,policy_updatable,no,https://huggingface.co/cjvt/Cvetka-R1-27B,,2026-12-01,claude-fable-5-2
+family,ernie-5.5-flash-preview,init_random,no,https://ernie.baidu.com/release/ernie-5-5-flash-preview/,the first post-trained model built on the ERNIE 5.5 Flash Base we released earlier,2026-12-01,claude-fable-5-2
+family,ernie-5.5-flash-preview,base_model,ERNIE 5.5 Flash Base,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,The Preview shares its architecture and tokenizer with ERNIE 5.5 Flash Base.,2026-12-01,claude-fable-5-2
+family,ernie-5.5-flash-preview,base_publisher,own,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,The Preview shares its architecture and tokenizer with ERNIE 5.5 Flash Base.,2026-12-01,claude-fable-5-2
+family,ernie-5.5-flash-preview,base_scratch,yes,https://huggingface.co/baidu/ERNIE-5.5-Flash-Base,pre-trained from scratch on 33.5T tokens with the Muon optimizer and a training context of up to 128K,2026-12-01,claude-fable-5-2
+family,ernie-5.5-flash-preview,post_training_only,no,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,mid-training also extends the training context length from 128K to 1M tokens,2026-12-01,claude-fable-5-2
+family,ernie-5.5-flash-preview,data_downloadable,not stated,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,,2026-12-01,claude-fable-5-2
+family,ernie-5.5-flash-preview,datasets_named,no,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,,2026-12-01,claude-fable-5-2
+family,ernie-5.5-flash-preview,data_shares,no,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,,2026-12-01,claude-fable-5-2
+family,ernie-5.5-flash-preview,pretraining_site,not stated,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,,2026-12-01,claude-fable-5-2
+family,ernie-5.5-flash-preview,licence_text,apache-2.0,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,ERNIE 5.5 Flash Preview is released under the Apache License 2.0,2026-12-01,claude-fable-5-2
+family,ernie-5.5-flash-preview,licence_text,apache-2.0,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/blob/main/LICENSE,Terms of the Apache-2.0:,2026-12-01,claude-fable-5-2
+family,ernie-5.5-flash-preview,licence_modified,no,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,,2026-12-01,claude-fable-5-2
+family,ernie-5.5-flash-preview,noncommercial,no,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,,2026-12-01,claude-fable-5-2
+family,ernie-5.5-flash-preview,use_policy_binding,no,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,,2026-12-01,claude-fable-5-2
+family,ernie-5.5-flash-preview,inherited_terms,no,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,,2026-12-01,claude-fable-5-2
+family,ernie-5.5-flash-preview,policy_updatable,no,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,,2026-12-01,claude-fable-5-2
+family,xing4.1,init_random,not stated,https://arxiv.org/abs/2611.22115,,2026-12-01,claude-opus-5-5
+family,xing4.1,data_downloadable,not stated,https://huggingface.co/XingChen-AGI/Xing4.1-Preview,,2026-12-01,claude-opus-5-5
+family,xing4.1,datasets_named,no,https://arxiv.org/abs/2611.22115,,2026-12-01,claude-opus-5-5
+family,xing4.1,data_shares,no,https://arxiv.org/abs/2611.22115,,2026-12-01,claude-opus-5-5
+family,xing4.1,pretraining_site,not stated,https://arxiv.org/abs/2611.22115,,2026-12-01,claude-opus-5-5
+family,xing4.1,licence_text,apache-2.0,https://huggingface.co/XingChen-AGI/Xing4.1-Preview,license: apache-2.0,2026-12-01,claude-opus-5-5
+family,xing4.1,licence_text,apache-2.0,https://huggingface.co/XingChen-AGI/Xing4.1-Preview/blob/main/LICENSE,Apache License,2026-12-01,claude-opus-5-5
+family,xing4.1,licence_modified,no,https://huggingface.co/XingChen-AGI/Xing4.1-Preview,,2026-12-01,claude-opus-5-5
+family,xing4.1,noncommercial,no,https://huggingface.co/XingChen-AGI/Xing4.1-Preview,,2026-12-01,claude-opus-5-5
+family,xing4.1,use_policy_binding,no,https://huggingface.co/XingChen-AGI/Xing4.1-Preview,,2026-12-01,claude-opus-5-5
+family,xing4.1,inherited_terms,no,https://huggingface.co/XingChen-AGI/Xing4.1-Preview,,2026-12-01,claude-opus-5-5
+family,xing4.1,policy_updatable,no,https://huggingface.co/XingChen-AGI/Xing4.1-Preview,,2026-12-01,claude-opus-5-5
+family,raon-1,init_random,yes,https://huggingface.co/KRAFTON/Raon-1-mini,trained from scratch,2026-12-01,claude-opus-5-5
+family,raon-1,base_model,none,https://huggingface.co/KRAFTON/Raon-1-mini,,2026-12-01,claude-opus-5-5
+family,raon-1,data_downloadable,not stated,https://huggingface.co/KRAFTON/Raon-1-mini,,2026-12-01,claude-opus-5-5
+family,raon-1,datasets_named,no,https://huggingface.co/KRAFTON/Raon-1-mini,,2026-12-01,claude-opus-5-5
+family,raon-1,data_shares,no,https://huggingface.co/KRAFTON/Raon-1-mini,,2026-12-01,claude-opus-5-5
+family,raon-1,pretraining_site,not stated,https://huggingface.co/KRAFTON/Raon-1-mini,,2026-12-01,claude-opus-5-5
+family,raon-1,licence_text,apache-2.0,https://huggingface.co/KRAFTON/Raon-1-mini,"is licensed under the Apache License, Version 2.0.",2026-12-01,claude-opus-5-5
+family,raon-1,licence_text,apache-2.0,https://huggingface.co/KRAFTON/Raon-1-mini/blob/main/LICENSE,Apache License,2026-12-01,claude-opus-5-5
+family,raon-1,licence_modified,no,https://huggingface.co/KRAFTON/Raon-1-mini,,2026-12-01,claude-opus-5-5
+family,raon-1,noncommercial,no,https://huggingface.co/KRAFTON/Raon-1-mini,,2026-12-01,claude-opus-5-5
+family,raon-1,use_policy_binding,no,https://huggingface.co/KRAFTON/Raon-1-mini,,2026-12-01,claude-opus-5-5
+family,raon-1,inherited_terms,no,https://huggingface.co/KRAFTON/Raon-1-mini,,2026-12-01,claude-opus-5-5
+family,raon-1,policy_updatable,no,https://huggingface.co/KRAFTON/Raon-1-mini,,2026-12-01,claude-opus-5-5

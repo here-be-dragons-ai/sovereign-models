@@ -531,8 +531,6 @@ ae58e92c5ccc8d9e,https://arxiv.org/pdf/2502.08489,found,live,2026-11-21
 8fafe870ee8d98bb,https://huggingface.co/MultiverseComputingCAI/Comet_60B_A12B_BF16,found,snapshot; live README.md,2026-11-21
 d7df711a69d5ebe9,https://multiversecomputing.com/papers/comet-60b-the-new-open-source-model-from-multiverse-computing,found,snapshot,2026-11-21
 d3c448a64d32d605,https://huggingface.co/MultiverseComputingCAI/Comet_60B_A12B_BF16,found,snapshot; live README.md,2026-11-21
-5ec4223ae3c89147,https://bielik.ai/en/blog/launching-bielik-11b-v31-dflash-and-the-bielik-one-family,found,snapshot,2026-11-21
-60897f91d1aaaa2f,https://huggingface.co/speakleash/Bielik-11B-v3.1-Instruct,found,snapshot; live failed (HTTPError),2026-11-21
 72b6c8df6627eb07,https://huggingface.co/moonshotai/Kimi-K3.1-Pro,found,snapshot; live README.md,2026-11-21
 5c7f946a891db7c3,https://www.kimi.ai/blog/kimi-k3-1-pro,found,snapshot,2026-11-21
 67b779e35b0b681f,https://github.com/MoonshotAI/Kimi-K3/blob/main/k3_tech_report.pdf,found,snapshot; live k3_tech_report.pdf,2026-11-21
@@ -697,3 +695,23 @@ ff9985eb3a95adbb,https://huggingface.co/Aleph-Alpha/Kolibri-1.1,found,snapshot; 
 a86a43dd6fca3416,https://huggingface.co/Aleph-Alpha/Kolibri-1.1/blob/main/LICENSE,found,snapshot; live LICENSE,2026-11-23
 036012d2dc6229e4,https://huggingface.co/Aleph-Alpha/Kolibri-1.1,found,snapshot; live README.md,2026-11-23
 feb3dce92131c121,https://huggingface.co/Aleph-Alpha/Kolibri-1.1/blob/main/RESPONSIBLE_USE.md,found,snapshot; live RESPONSIBLE_USE.md,2026-11-23
+296bc7524044e745,https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct,found,snapshot; live failed (HTTPError),2026-12-01
+309b215e155a47e9,https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct,found,snapshot; live failed (HTTPError),2026-12-01
+79f33ac5b09691c6,https://huggingface.co/cjvt/Cvetka-R1-27B,found,snapshot; live README.md,2026-12-01
+bd76b0f1a4ed2049,https://huggingface.co/cjvt/Cvetka-R1-27B,found,snapshot; live README.md,2026-12-01
+9cdffeb5c0665ecf,https://huggingface.co/cjvt/Cvetka-R1-27B,found,snapshot; live README.md,2026-12-01
+85f28b2f286257f6,https://huggingface.co/cjvt/Cvetka-R1-27B,found,snapshot; live README.md,2026-12-01
+8f2ba63112a22d33,https://huggingface.co/cjvt/Cvetka-R1-27B,found,snapshot; live README.md,2026-12-01
+c257180a1f0fe818,https://huggingface.co/cjvt/Cvetka-R1-27B,found,snapshot; live README.md,2026-12-01
+0a82e69d2b480bd4,https://huggingface.co/cjvt/Cvetka-R1-27B,found,snapshot; live README.md,2026-12-01
+de2411229c9edb80,https://huggingface.co/cjvt/Cvetka-R1-27B,found,snapshot; live README.md,2026-12-01
+87c68aab03b8aca9,https://ernie.baidu.com/release/ernie-5-5-flash-preview/,found,snapshot,2026-12-01
+1ece52ab6cdcdf53,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,found,snapshot; live README.md,2026-12-01
+28a1e417f0120632,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,found,snapshot; live README.md,2026-12-01
+d2915b291d7c1511,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,found,snapshot; live README.md,2026-12-01
+6e544fa9751d39cf,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/blob/main/LICENSE,found,snapshot; live LICENSE,2026-12-01
+4582f47c3b4c6c08,https://huggingface.co/XingChen-AGI/Xing4.1-Preview,found,snapshot; live README.md,2026-12-01
+8ccc15aa7ea5ae63,https://huggingface.co/XingChen-AGI/Xing4.1-Preview/blob/main/LICENSE,found,snapshot; live LICENSE,2026-12-01
+c42f4b09789937ce,https://huggingface.co/KRAFTON/Raon-1-mini,found,snapshot; live README.md,2026-12-01
+e9a527d8b610f9ef,https://huggingface.co/KRAFTON/Raon-1-mini,found,snapshot; live README.md,2026-12-01
+40f9ccbbac0cbf2f,https://huggingface.co/KRAFTON/Raon-1-mini/blob/main/LICENSE,found,snapshot; live LICENSE,2026-12-01
