@@ -2,10 +2,10 @@
  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
  "bomFormat": "CycloneDX",
  "specVersion": "1.6",
- "serialNumber": "urn:uuid:f35ddf63-dd6f-507a-baec-4aa4b7ce8ac4",
+ "serialNumber": "urn:uuid:a5a5bab9-27c8-58ca-96c7-9aada7c21f6e",
  "version": 1,
  "metadata": {
-  "timestamp": "2026-11-23T00:00:00Z",
+  "timestamp": "2026-12-01T00:00:00Z",
   "component": {
    "type": "data",
    "bom-ref": "sovereign-models-scorecard",
@@ -19,7 +19,7 @@
     ]
    },
    "name": "sovereign-models-scorecard",
-   "version": "2026-11-23",
+   "version": "2026-12-01",
    "description": "Open-weight language models rated on sovereignty from a European point of view: provider and control, origin of the weights, licence, training data and compute. Tiers are computed by rules; every fact has a source.",
    "licenses": [
     {
@@ -126,7 +126,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/BSC-LT/ALIA-40b-instruct-2606/tree/70c037ff3ef449f6716be15d4a9fea49d27b32cd",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -299,7 +299,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -367,7 +367,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/swiss-ai/Apertus-v1.5-70B/tree/b212ebf8758bcd8200cc26b83a3f14759a94aa56",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -684,7 +684,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -808,7 +808,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/swiss-ai/Apertus-v1.5-8B/tree/1519de0ae7f3d114879291810a58259966f64c99",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -1129,7 +1129,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -1257,7 +1257,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/danish-foundation-models/DFM-Mimir-v1.8/tree/30485dbad6f3ce50d09eaa963b8a8fce53a4290c",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -1504,7 +1504,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -1554,7 +1554,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/domyn/Domyn-Edge-SFT/tree/d4b028edf7fc895a7e2e41df7d46cdafb40fb56e",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -1737,7 +1737,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -1779,7 +1779,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/utter-project/EuroLLM-22B-Instruct-2512/tree/8c6ed5c8d18527d9daed994f645032b86c53f0bb",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -1997,7 +1997,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -2067,7 +2067,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/utter-project/EuroLLM-9B-Instruct-2512/tree/def82454026b0353f12e48a0de081a9ed380d91e",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -2295,7 +2295,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -2371,7 +2371,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/OpenLLM-France/Lucie-7B-Instruct-v1.1/tree/5242dfecd662b2637176df3caad15a9d0fec6c0f",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -2553,7 +2553,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -2609,7 +2609,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/OpenLLM-France/Luciole-23B-Instruct-1.1/tree/770af27b30611fc513d41cae28cb45e3ad9a79b3",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -2836,7 +2836,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -2920,7 +2920,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/OpenLLM-France/Luciole-23B-Thinking-1.1/tree/685043b3320bebe4490ba55d625420ad57f3abb0",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -3146,7 +3146,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -3230,7 +3230,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/OpenLLM-France/Luciole-8B-Instruct-1.1/tree/7dd985cf64aa23e6bcc38799f089f610b8150163",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -3457,7 +3457,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -3535,7 +3535,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/sapienzanlp/Minerva-7B-instruct-v1.0/tree/d1fc0f0e589ae879c5ac763e0e4206a4d14a3f6d",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -3713,7 +3713,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -3781,7 +3781,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/openeurollm/oellm-9b-256k-sft/tree/aa328efb891af0174b634af2704252eccda2154a",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -3983,7 +3983,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -4008,7 +4008,7 @@
    },
    "group": "OVHaiLLM",
    "name": "Olala-v1.0-mini-7A1B",
-   "version": "f781f12498adc9bdd71b7dd59d1311434369c684",
+   "version": "94836be2ae9bfd5c7c7e7f68f481c9f14f2ee6ea",
    "description": "Olala v1.0 mini 7A1B by OVHcloud (OVH Groupe; OVHai LLM) (FR). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
    "licenses": [
     {
@@ -4017,7 +4017,7 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/OVHaiLLM/Olala-v1.0-mini-7A1B@f781f12498adc9bdd71b7dd59d1311434369c684",
+   "purl": "pkg:huggingface/OVHaiLLM/Olala-v1.0-mini-7A1B@94836be2ae9bfd5c7c7e7f68f481c9f14f2ee6ea",
    "pedigree": {
     "ancestors": [
      {
@@ -4030,12 +4030,12 @@
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B/tree/f781f12498adc9bdd71b7dd59d1311434369c684",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "url": "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B/tree/94836be2ae9bfd5c7c7e7f68f481c9f14f2ee6ea",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B/blob/f781f12498adc9bdd71b7dd59d1311434369c684/README.md"
+     "url": "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B/blob/94836be2ae9bfd5c7c7e7f68f481c9f14f2ee6ea/README.md"
     },
     {
      "type": "evidence",
@@ -4498,7 +4498,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -4602,7 +4602,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/PleIAs/Pleias-RAG-1B/tree/b8c3f1ab2c13e1d44305eee46662310cdbfd72a1",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -4774,7 +4774,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -4824,7 +4824,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/BSC-LT/salamandra-7b-instruct/tree/a3ed5452fafb3698a0423b1a18bfb5888f4e611b",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -4982,7 +4982,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -5038,7 +5038,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/TildeAI/TildeOpen-30b-64k/tree/e4c6ad4d87756665566e8e3fd9a23d3a413f2489",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -5195,7 +5195,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -5243,7 +5243,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/amalia-llm/AMALIA-9B-0626-DPO/tree/c4614b9b5c7b4fe303fa20902e692fc7dface640",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -5470,7 +5470,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -5512,7 +5512,7 @@
   },
   {
    "type": "machine-learning-model",
-   "bom-ref": "model:bielik-11b-v3.1",
+   "bom-ref": "model:bielik-11b-v3.2",
    "supplier": {
     "name": "SpeakLeash, ACK Cyfronet AGH",
     "address": {
@@ -5526,9 +5526,9 @@
     }
    },
    "group": "speakleash",
-   "name": "Bielik-11B-v3.1-Instruct",
-   "version": "d6e755d356ad418d0f0e30b8c428db267415ddb9",
-   "description": "Bielik 11B v3.1 Instruct by SpeakLeash, ACK Cyfronet AGH (PL). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "name": "Bielik-11B-v3.2-Instruct",
+   "version": "d3f2b586a4849b781a27fd468e986cc3446041cf",
+   "description": "Bielik 11B v3.2 Instruct by SpeakLeash, ACK Cyfronet AGH (PL). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
    "licenses": [
     {
      "license": {
@@ -5536,7 +5536,7 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/speakleash/Bielik-11B-v3.1-Instruct@d6e755d356ad418d0f0e30b8c428db267415ddb9",
+   "purl": "pkg:huggingface/speakleash/Bielik-11B-v3.2-Instruct@d3f2b586a4849b781a27fd468e986cc3446041cf",
    "pedigree": {
     "ancestors": [
      {
@@ -5549,12 +5549,12 @@
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/speakleash/Bielik-11B-v3.1-Instruct/tree/d6e755d356ad418d0f0e30b8c428db267415ddb9",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "url": "https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct/tree/d3f2b586a4849b781a27fd468e986cc3446041cf",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/speakleash/Bielik-11B-v3.1-Instruct/blob/d6e755d356ad418d0f0e30b8c428db267415ddb9/README.md"
+     "url": "https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct/blob/d3f2b586a4849b781a27fd468e986cc3446041cf/README.md"
     },
     {
      "type": "evidence",
@@ -5633,28 +5633,33 @@
     },
     {
      "type": "evidence",
-     "url": "https://huggingface.co/speakleash/Bielik-11B-v3.1-Instruct",
-     "comment": "data: pretraining on 500B tokens, SFT on 26M samples, RL in 14 environments; trained on various public datasets, none named [issuer: provider; checked: yes; scope: model; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261112210619/https://huggingface.co/speakleash/Bielik-11B-v3.1-Instruct]"
+     "url": "https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct",
+     "comment": "provider_id: Developed by: SpeakLeash & ACC Cyfronet AGH [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075745/https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct]"
     },
     {
      "type": "evidence",
-     "url": "https://bielik.ai/en/blog/launching-bielik-11b-v31-dflash-and-the-bielik-one-family",
-     "comment": "data: We trained Bielik 11B v3.1 on an additional 500 billion tokens (no datasets named) [issuer: provider; checked: yes; scope: model; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261112205548/https://www.bielik.ai/en/blog/launching-bielik-11b-v31-dflash-and-the-bielik-one-family]"
+     "url": "https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct",
+     "comment": "languages: Multilingual (56 unique languages, optimized for European languages, with a particular focus on Polish) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075745/https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct]"
     },
     {
      "type": "evidence",
-     "url": "https://huggingface.co/speakleash/Bielik-11B-v3.1-Instruct",
-     "comment": "compute: conducted on the Athena and Helios supercomputers, and within the Gaia AI Factory (grant PLG/2026/019559) [issuer: provider; checked: yes; scope: model; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261112210619/https://huggingface.co/speakleash/Bielik-11B-v3.1-Instruct]"
+     "url": "https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct",
+     "comment": "data: pretraining on 500B tokens, SFT on 26M samples, and RL (modified GRPO) across 14 diverse environments; 'trained on various public datasets', none named [issuer: provider; checked: yes; scope: model; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075745/https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct]"
     },
     {
      "type": "evidence",
-     "url": "https://bielik.ai/en/blog/launching-bielik-11b-v31-dflash-and-the-bielik-one-family",
-     "comment": "origin: additional 500 billion tokens on the v3 line (base_model metadata: speakleash/Bielik-11B-v3-Base-20250730) [issuer: provider; checked: yes; scope: model; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261112205548/https://www.bielik.ai/en/blog/launching-bielik-11b-v31-dflash-and-the-bielik-one-family]"
+     "url": "https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct",
+     "comment": "compute: conducted on the Athena and Helios supercomputers, and within the Gaia AI Factory (PLGrid grant PLG/2026/019559) [issuer: provider; checked: yes; scope: model; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075745/https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct]"
     },
     {
      "type": "evidence",
-     "url": "https://huggingface.co/speakleash/Bielik-11B-v3.1-Instruct",
-     "comment": "ai_act_summary: links Bielik 11B v3 EU Public Summary.pdf (bit.ly to bielik.ai/downloads/...; the page returned 'Strona nie istnieje' on 2026-11-12) [issuer: provider; checked: yes; scope: model; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261112210619/https://huggingface.co/speakleash/Bielik-11B-v3.1-Instruct]"
+     "url": "https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct",
+     "comment": "origin: an update to the Bielik 11B v3 line that expands multilingual continual pre-training and strengthens post-training (base_model metadata: speakleash/Bielik-11B-v3-Base-20250730) [issuer: provider; checked: yes; scope: model; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075745/https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct",
+     "comment": "ai_act_summary: links Bielik 11B v3 EU Public Summary.pdf (bit.ly to bielik.ai/downloads/...; the PDF address returned a 404 page on 2026-12-01) [issuer: provider; checked: yes; scope: model; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075745/https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct]"
     }
    ],
    "modelCard": {
@@ -5674,11 +5679,11 @@
     },
     {
      "name": "sovereign-models:id",
-     "value": "bielik-11b-v3.1"
+     "value": "bielik-11b-v3.2"
     },
     {
      "name": "sovereign-models:name",
-     "value": "Bielik 11B v3.1 Instruct"
+     "value": "Bielik 11B v3.2 Instruct"
     },
     {
      "name": "sovereign-models:family",
@@ -5762,11 +5767,11 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
-     "value": "2026-11-12"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:teacher",
@@ -5795,7 +5800,7 @@
    },
    "group": "mistralai",
    "name": "Devstral-Small-2-24B-Instruct-2512",
-   "version": "55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128",
+   "version": "d9ff3a2e073c5593f4d4fef4513eb067e862839f",
    "description": "Devstral Small 2 24B by Mistral AI (FR). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
    "licenses": [
     {
@@ -5804,7 +5809,7 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/mistralai/Devstral-Small-2-24B-Instruct-2512@55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128",
+   "purl": "pkg:huggingface/mistralai/Devstral-Small-2-24B-Instruct-2512@d9ff3a2e073c5593f4d4fef4513eb067e862839f",
    "pedigree": {
     "ancestors": [
      {
@@ -5817,12 +5822,12 @@
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/tree/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "url": "https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/tree/d9ff3a2e073c5593f4d4fef4513eb067e862839f",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/README.md"
+     "url": "https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/d9ff3a2e073c5593f4d4fef4513eb067e862839f/README.md"
     },
     {
      "type": "evidence",
@@ -5956,7 +5961,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -6004,7 +6009,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/domyn/Domyn-Small-v1.0/tree/5e1071ad685b8e7bc1fb9fa5637b377b817a1730",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -6186,7 +6191,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -6240,7 +6245,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/kyutai/helium-1-2b/tree/5764947fc2e782982c24f363eacd9baea3e821f8",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -6403,7 +6408,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -6440,7 +6445,7 @@
    },
    "group": "Aleph-Alpha",
    "name": "Kolibri-1",
-   "version": "ac20ff2b8a46372cd35f9f69c9d6a2a8b90f757a",
+   "version": "59859a13334b0de9ba328799db7ea49f5161f460",
    "description": "Kolibri 1 by Aleph Alpha (DE). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
    "licenses": [
     {
@@ -6449,19 +6454,19 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/Aleph-Alpha/Kolibri-1@ac20ff2b8a46372cd35f9f69c9d6a2a8b90f757a",
+   "purl": "pkg:huggingface/Aleph-Alpha/Kolibri-1@59859a13334b0de9ba328799db7ea49f5161f460",
    "pedigree": {
     "notes": "Origin of the weights: scratch"
    },
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1/tree/ac20ff2b8a46372cd35f9f69c9d6a2a8b90f757a",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1/tree/59859a13334b0de9ba328799db7ea49f5161f460",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1/blob/ac20ff2b8a46372cd35f9f69c9d6a2a8b90f757a/README.md"
+     "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1/blob/59859a13334b0de9ba328799db7ea49f5161f460/README.md"
     },
     {
      "type": "evidence",
@@ -6663,7 +6668,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -6724,7 +6729,7 @@
    },
    "group": "Aleph-Alpha",
    "name": "Kolibri-1.1",
-   "version": "e9515166e22131ef3f3f486127fe89b96c2a0e2c",
+   "version": "bfc33150d363f55a86cd4f0f7f79711deb9e0361",
    "description": "Kolibri 1.1 by Aleph Alpha (DE). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
    "licenses": [
     {
@@ -6733,7 +6738,7 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/Aleph-Alpha/Kolibri-1.1@e9515166e22131ef3f3f486127fe89b96c2a0e2c",
+   "purl": "pkg:huggingface/Aleph-Alpha/Kolibri-1.1@bfc33150d363f55a86cd4f0f7f79711deb9e0361",
    "pedigree": {
     "ancestors": [
      {
@@ -6746,12 +6751,12 @@
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1.1/tree/e9515166e22131ef3f3f486127fe89b96c2a0e2c",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-23"
+     "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1.1/tree/bfc33150d363f55a86cd4f0f7f79711deb9e0361",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1.1/blob/e9515166e22131ef3f3f486127fe89b96c2a0e2c/README.md"
+     "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1.1/blob/bfc33150d363f55a86cd4f0f7f79711deb9e0361/README.md"
     },
     {
      "type": "evidence",
@@ -7018,7 +7023,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-23"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -7098,7 +7103,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/mistralai/Magistral-Small-2509/tree/a31cc96ab10cf19bc42c628fedf1e359e0853c49",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -7269,7 +7274,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -7302,7 +7307,7 @@
    },
    "group": "mistralai",
    "name": "Ministral-3-14B-Instruct-2512",
-   "version": "29439f81c2be264d8d393273f99e7db9c0961120",
+   "version": "d5c22c88d8d86ab6a1eb7a0a804720a111810dee",
    "description": "Ministral 3 14B Instruct by Mistral AI (FR). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
    "licenses": [
     {
@@ -7311,7 +7316,7 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/mistralai/Ministral-3-14B-Instruct-2512@29439f81c2be264d8d393273f99e7db9c0961120",
+   "purl": "pkg:huggingface/mistralai/Ministral-3-14B-Instruct-2512@d5c22c88d8d86ab6a1eb7a0a804720a111810dee",
    "pedigree": {
     "ancestors": [
      {
@@ -7324,12 +7329,12 @@
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512/tree/29439f81c2be264d8d393273f99e7db9c0961120",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "url": "https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512/tree/d5c22c88d8d86ab6a1eb7a0a804720a111810dee",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512/blob/29439f81c2be264d8d393273f99e7db9c0961120/README.md"
+     "url": "https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512/blob/d5c22c88d8d86ab6a1eb7a0a804720a111810dee/README.md"
     },
     {
      "type": "evidence",
@@ -7506,7 +7511,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -7543,7 +7548,7 @@
    },
    "group": "mistralai",
    "name": "Ministral-3-3B-Instruct-2512",
-   "version": "b35d4dfe56c142746f54dbd64f579faab2744308",
+   "version": "d07744a1b69c36ce86636d90ac03c7ca710d40d4",
    "description": "Ministral 3 3B Instruct by Mistral AI (FR). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
    "licenses": [
     {
@@ -7552,7 +7557,7 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/mistralai/Ministral-3-3B-Instruct-2512@b35d4dfe56c142746f54dbd64f579faab2744308",
+   "purl": "pkg:huggingface/mistralai/Ministral-3-3B-Instruct-2512@d07744a1b69c36ce86636d90ac03c7ca710d40d4",
    "pedigree": {
     "ancestors": [
      {
@@ -7565,12 +7570,12 @@
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512/tree/b35d4dfe56c142746f54dbd64f579faab2744308",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512/tree/d07744a1b69c36ce86636d90ac03c7ca710d40d4",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512/blob/b35d4dfe56c142746f54dbd64f579faab2744308/README.md"
+     "url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512/blob/d07744a1b69c36ce86636d90ac03c7ca710d40d4/README.md"
     },
     {
      "type": "evidence",
@@ -7757,7 +7762,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -7794,7 +7799,7 @@
    },
    "group": "mistralai",
    "name": "Ministral-3-8B-Instruct-2512",
-   "version": "5b26027e7b19eeb4b7352e1fed3926375dd2cb4d",
+   "version": "d2ff65a33fc5f72d77a65a2bc366feefd44ca320",
    "description": "Ministral 3 8B Instruct by Mistral AI (FR). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
    "licenses": [
     {
@@ -7803,7 +7808,7 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/mistralai/Ministral-3-8B-Instruct-2512@5b26027e7b19eeb4b7352e1fed3926375dd2cb4d",
+   "purl": "pkg:huggingface/mistralai/Ministral-3-8B-Instruct-2512@d2ff65a33fc5f72d77a65a2bc366feefd44ca320",
    "pedigree": {
     "ancestors": [
      {
@@ -7816,12 +7821,12 @@
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512/tree/5b26027e7b19eeb4b7352e1fed3926375dd2cb4d",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512/tree/d2ff65a33fc5f72d77a65a2bc366feefd44ca320",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512/blob/5b26027e7b19eeb4b7352e1fed3926375dd2cb4d/README.md"
+     "url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512/blob/d2ff65a33fc5f72d77a65a2bc366feefd44ca320/README.md"
     },
     {
      "type": "evidence",
@@ -8008,7 +8013,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -8068,7 +8073,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506/tree/95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -8224,7 +8229,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -8249,7 +8254,7 @@
    },
    "group": "mistralai",
    "name": "Mistral-Small-4-119B-2603",
-   "version": "a11f36bebf709121056b1dbcc943d1c6afbe494d",
+   "version": "7ecb947bde3885a67436a956c76681660eb32456",
    "description": "Mistral Small 4 119B by Mistral AI (FR). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
    "licenses": [
     {
@@ -8258,19 +8263,19 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/mistralai/Mistral-Small-4-119B-2603@a11f36bebf709121056b1dbcc943d1c6afbe494d",
+   "purl": "pkg:huggingface/mistralai/Mistral-Small-4-119B-2603@7ecb947bde3885a67436a956c76681660eb32456",
    "pedigree": {
     "notes": "Origin of the weights: scratch"
    },
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/tree/a11f36bebf709121056b1dbcc943d1c6afbe494d",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/tree/7ecb947bde3885a67436a956c76681660eb32456",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md"
+     "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/7ecb947bde3885a67436a956c76681660eb32456/README.md"
     },
     {
      "type": "evidence",
@@ -8413,7 +8418,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -8461,7 +8466,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/CYFRAGOVPL/PLLuM-12B-chat-2512/tree/19a26cf61648be90c78fe8d57cb13aafac457474",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -8698,7 +8703,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -8786,7 +8791,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/ellamind/sui-1-24b/tree/2a570278af05e3855d0e8a54e5d77d1c72c67236",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -8953,7 +8958,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -8999,7 +9004,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/AlmawaveLabs/Velvet-14B/tree/8b284698ed73862e5b70c66e1fc07d47b70118a5",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -9187,7 +9192,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -9229,7 +9234,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/AlmawaveLabs/Velvet2-3B/tree/f36ebe942894130d86199d3abe70d0f7a7a4d446",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -9412,7 +9417,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -9454,7 +9459,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/LumiOpen/Viking-33B/tree/c602e48643e379ae31c2158acb44c956d9d311c0",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -9611,7 +9616,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -9663,7 +9668,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/VillanovaAI/Villanova2-15B-A3B/tree/c7311aa203a6468ca329085bbceecb2eee59c618",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -9924,7 +9929,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -10000,7 +10005,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/INSAIT-Institute/BgGPT-Gemma-3-27B-IT/tree/4892fa42faec10966789343d00b609794237d0a7",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -10192,7 +10197,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -10248,7 +10253,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/NbAiLab/borealis2-26b-a4b-preview/tree/6f14c8f8913a9d751b80eee1c4a72d2ca4bfaa98",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -10420,7 +10425,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -10476,7 +10481,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/MultiverseComputingCAI/Comet_60B_A12B_BF16/tree/6f2f27b58312d6f4c42da480aa6d0de6adcdfb46",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -10673,7 +10678,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -10686,6 +10691,299 @@
     {
      "name": "sovereign-models:teacher",
      "value": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (midtraining, foreign): healing after compression: writes the training responses (text, agentic trajectories, images, video) for token-level distillation"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "model:cvetka-r1-27b",
+   "supplier": {
+    "name": "University of Ljubljana (CJVT / Faculty of Computer and Information Science)",
+    "address": {
+     "country": "SI"
+    }
+   },
+   "manufacturer": {
+    "name": "University of Ljubljana (CJVT / Faculty of Computer and Information Science)",
+    "address": {
+     "country": "SI"
+    }
+   },
+   "group": "cjvt",
+   "name": "Cvetka-R1-27B",
+   "version": "753087cb1c158ca9c590078a13a6798f22153030",
+   "description": "Cvetka R1 27B by University of Ljubljana (CJVT / Faculty of Computer and Information Science) (SI). Tier C: European provider, but a non-European base model or a custom licence",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/cjvt/Cvetka-R1-27B@753087cb1c158ca9c590078a13a6798f22153030",
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "name": "Qwen3.8-27B (Alibaba Cloud, CN)"
+     }
+    ],
+    "notes": "Origin of the weights: continued-foreign"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B/tree/753087cb1c158ca9c590078a13a6798f22153030",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B/blob/753087cb1c158ca9c590078a13a6798f22153030/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: University of Ljubljana / CJVT not listed (page updated 2026-10-07) [issuer: official; checked: yes; scope: provider; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/GaMS3-12B-Instruct",
+     "comment": "control: developed by researchers at the University of Ljubljana, Faculty for Computer and Information Science [issuer: provider; checked: yes; scope: provider; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261011045607/https://huggingface.co/cjvt/GaMS3-12B-Instruct]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B",
+     "comment": "provider_id: published in the cjvt Hub organisation. Author: Marko Kokol; 'Developed in collaboration with CJVT'; AI Act disclosure 1.1: Provider: Marko Kokol (klokedm), collaboration with CJVT [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075549/https://huggingface.co/cjvt/Cvetka-R1-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B",
+     "comment": "license_class: license: apache-2.0; 'Model weights are released under Apache 2.0. The donor is also Apache 2.0.' Tokenizer CC BY 4.0. The card's recommendations 'do not amend the Apache-2.0 licence or add field-of-use restrictions'; no gate [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075549/https://huggingface.co/cjvt/Cvetka-R1-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B/blob/main/DONOR_LICENSE.txt",
+     "comment": "license_class: the licence of the base model as shipped in the repo: unmodified Apache License 2.0 [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075627/https://huggingface.co/cjvt/Cvetka-R1-27B/blob/main/DONOR_LICENSE.txt]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B",
+     "comment": "origin: adaptation of Qwen3.8-27B with the Micka-65k tokenizer (base_model: Qwen/Qwen3.8-27B); weight lineage Qwen3.8-27B, P14, P14 LongSFT, P17 S to P19 S, P20, P21; P17 added eight residual experts, P20 removed them; whether this is post-training only is not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075549/https://huggingface.co/cjvt/Cvetka-R1-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B",
+     "comment": "data: table of public sources with their use (FineWeb-2, FinePDFs, MaCoCu, DGT-TM, Slovenian Wikipedia, Thesaurus of Modern Slovene, KSSS, Europarl, EUR-Lex, DOCCI, CORD, DiDeMo, Perception Test, BridgeData V2), totals per training stage and generated data by named models; the mixtures are not released [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075549/https://huggingface.co/cjvt/Cvetka-R1-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B/blob/main/TOKENIZER_ATTRIBUTION.md",
+     "comment": "data: tokenizer corpus: 15 source lanes with licence, pinned revision and training bytes each [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075658/https://huggingface.co/cjvt/Cvetka-R1-27B/blob/main/TOKENIZER_ATTRIBUTION.md]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B",
+     "comment": "compute: 30,000 aggregate NVIDIA GH200 GPU-hours on Arrhenius (hosted at NAISS, Sweden), covering training, synthetic-data generation and experiments; EuroHPC project EHPC-AIF-2026FL01-653 [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075549/https://huggingface.co/cjvt/Cvetka-R1-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B",
+     "comment": "training_hardware: NVIDIA GH200: eight nodes and 32 GPUs [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075549/https://huggingface.co/cjvt/Cvetka-R1-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B",
+     "comment": "recipe: weights of three checkpoints with trainer_state files, export manifest and inference code; training code and the training mixtures are not released [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075549/https://huggingface.co/cjvt/Cvetka-R1-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B",
+     "comment": "terms_can_change: Apache-2.0; no use policy. The copyright policy in the card governs the developer's own handling of sources, not the use of the weights [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075549/https://huggingface.co/cjvt/Cvetka-R1-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B",
+     "comment": "languages: language: sl, en; 'Primarily Slovenian and English, with multilingual retention' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075549/https://huggingface.co/cjvt/Cvetka-R1-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B",
+     "comment": "ai_act_summary: EU AI Act training-content disclosure 1.1 (updated 23 November 2026) in the AI Office template, one summary per checkpoint; published voluntarily, the developer estimates the modification to be below the threshold for a GPAI provider [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075549/https://huggingface.co/cjvt/Cvetka-R1-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B",
+     "comment": "teacher_status: table 'Generated data and model roles': generators and judges by name [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075549/https://huggingface.co/cjvt/Cvetka-R1-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B",
+     "comment": "teacher:Qwen3.8-27B: native Qwen supplied additional answers and reasoning [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075549/https://huggingface.co/cjvt/Cvetka-R1-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B",
+     "comment": "teacher:Earlier Cvetka checkpoints: Cvetka predecessors supplied on-policy self-distillation outputs; P20: 27,115 text and 887 media self-distillation rows (12.48% of CE targets) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075549/https://huggingface.co/cjvt/Cvetka-R1-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B",
+     "comment": "teacher:DeepSeek-V4.1-Flash, DeepSeek-R1, DeepSeek-R1-0528: Explanations, answers and inherited reasoning; some records identify the upstream model only as DeepSeek or Qwen. DeepSeek also screened candidates [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075549/https://huggingface.co/cjvt/Cvetka-R1-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B",
+     "comment": "teacher:GLM-5.3: Answers and replacement explanations [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075549/https://huggingface.co/cjvt/Cvetka-R1-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B",
+     "comment": "teacher:Kimi K3.1 Pro: Worked solutions, prompts, prose, translations and edits [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075549/https://huggingface.co/cjvt/Cvetka-R1-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/cjvt/Cvetka-R1-27B",
+     "comment": "teacher:GPT-6.1-Sol, GPT-6.1-Terra: Judges: assessment of existing outputs for language, grounding and answer quality [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075549/https://huggingface.co/cjvt/Cvetka-R1-27B]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "image-text-to-text",
+     "modelArchitecture": "qwen3_5"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "C"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "cvetka-r1-27b"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "Cvetka R1 27B"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "Cvetka R1"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "University of Ljubljana (CJVT / Faculty of Computer and Information Science)"
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "SI"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "eu"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "independent"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "continued-foreign"
+    },
+    {
+     "name": "sovereign-models:base_model",
+     "value": "Qwen3.8-27B (Alibaba Cloud, CN)"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "osi"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "apache-2.0"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "documented"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "eu"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "yes"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "weights"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "foreign"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "nvidia"
+    },
+    {
+     "name": "sovereign-models:languages",
+     "value": "sl;en"
+    },
+    {
+     "name": "sovereign-models:eu_languages",
+     "value": "2"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text,image"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-01"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-01"
+    },
+    {
+     "name": "sovereign-models:flag",
+     "value": "non-European base model"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Qwen3.8-27B (posttraining, foreign): the unmodified base model supplied additional answers and reasoning"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Earlier Cvetka checkpoints (posttraining, own): on-policy self-distillation outputs (12.48% of the P20 targets)"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "DeepSeek-V4.1-Flash, DeepSeek-R1, DeepSeek-R1-0528 (posttraining, foreign): explanations, answers and inherited reasoning; DeepSeek also screened candidates"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "GLM-5.3 (posttraining, foreign): answers and replacement explanations"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Kimi K3.1 Pro (posttraining, foreign): worked solutions, prompts, prose, translations and edits"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "GPT-6.1-Sol, GPT-6.1-Terra (judge, foreign): assessing existing outputs for language, grounding and answer quality"
     }
    ]
   },
@@ -10729,7 +11027,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/sevren-ai/Embla1-bf16/tree/347209cc1a7414f597be80ff9bab7e454d1d030a",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -10948,7 +11246,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -11018,7 +11316,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/utter-project/EuroLLM1.5-9B-Base/tree/0f4905e395a270102d00d57707b7d5fb58524559",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -11191,7 +11489,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -11239,7 +11537,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/cjvt/GaMS3-12B-Instruct/tree/1d0b27af5748784482600d24779409e7e1dc9adc",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -11476,7 +11774,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -11564,7 +11862,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/PORTULAN/gervasio-70b-portuguese-ptpt-decoder/tree/90b476fa4a95fdf75edc1e95a98ef34d87270082",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -11730,7 +12028,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -11786,7 +12084,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/Hcompany/Holo4-35B-A3B/tree/508458727831368da85d53a8055c2b0f923ed4f3",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -11915,7 +12213,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -11967,7 +12265,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/HiTZ/Latxa-3-122B-A10B/tree/6bb7d60539bcb11b7daee36fade1ed68eb4735b8",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -12159,7 +12457,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -12211,7 +12509,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/HiTZ/Latxa-Llama-3.1-70B-Instruct-v2/tree/c87527cc92b007ceae5208d6bee3f67e3ed8e59b",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -12403,7 +12701,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -12459,7 +12757,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/tartuNLP/Llama-3.1-EstLLM-70B-Instruct-0826/tree/bfc6af20a636092d51e5131fa31d96c6f23ca716",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -12656,7 +12954,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -12712,7 +13010,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/ilsp/Llama-Krikri-8B-Instruct-v1.5/tree/326e2c0ea90d771c19fcf06225fe87dc922b51b2",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -12919,7 +13217,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -12983,7 +13281,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/CYFRAGOVPL/Llama-PLLuM-70B-chat-2512/tree/8ee09f2c389504c873f784450fd2b587b352846a",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -13225,7 +13523,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -13298,7 +13596,7 @@
    },
    "group": "mistralai",
    "name": "Mistral-Large-4-1T-A52B",
-   "version": "af26e7869af601441d5cdf75a1272469ddc3d059",
+   "version": "6c0166e17ab8a3d504ff1553804abec9fb0993dc",
    "description": "Mistral Large 4 1T-A52B by Mistral AI (FR). Tier C: European provider, but a non-European base model or a custom licence",
    "licenses": [
     {
@@ -13307,19 +13605,19 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/mistralai/Mistral-Large-4-1T-A52B@af26e7869af601441d5cdf75a1272469ddc3d059",
+   "purl": "pkg:huggingface/mistralai/Mistral-Large-4-1T-A52B@6c0166e17ab8a3d504ff1553804abec9fb0993dc",
    "pedigree": {
     "notes": "Origin of the weights: scratch"
    },
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/tree/af26e7869af601441d5cdf75a1272469ddc3d059",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/tree/6c0166e17ab8a3d504ff1553804abec9fb0993dc",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/af26e7869af601441d5cdf75a1272469ddc3d059/README.md"
+     "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/6c0166e17ab8a3d504ff1553804abec9fb0993dc/README.md"
     },
     {
      "type": "evidence",
@@ -13498,7 +13796,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -13558,7 +13856,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/danish-foundation-models/munin-2.0/tree/f357ab54bb2ee87bb69984afb29ab092284707f5",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -13790,7 +14088,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -13850,7 +14148,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/HPLT/NorOLMo-13B/tree/e0d4c3c9ef0c64d403b2a4ba7a22c9bf729fd6ab",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -14022,7 +14320,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -14074,7 +14372,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/LumiOpen/Llama-Poro-2-8B-Instruct/tree/8a8fbd09332d445c91e96e211a7203d913d2cf56",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -14270,7 +14568,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -14340,7 +14638,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/NX-AI/xLSTM-7b/tree/9dc507bd0939cf372a4a4f667335651d8e49dddb",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -14484,7 +14782,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -14530,7 +14828,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/Fastweb/FastwebMIIA-7B/tree/2f341951c8037c3379e71949e455cb18e7dfe333",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -14727,7 +15025,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -14760,7 +15058,7 @@
    },
    "group": "translated",
    "name": "Lara-4-Mini-Base",
-   "version": "c998c0e1251a734eeff364d532330790a4f93c65",
+   "version": "48c46224189dca89b77e75a5a32c3beaa747d61d",
    "description": "Lara Mini Base by Translated (IT). Excluded: Non-commercial licence",
    "licenses": [
     {
@@ -14769,19 +15067,19 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/translated/Lara-4-Mini-Base@c998c0e1251a734eeff364d532330790a4f93c65",
+   "purl": "pkg:huggingface/translated/Lara-4-Mini-Base@48c46224189dca89b77e75a5a32c3beaa747d61d",
    "pedigree": {
     "notes": "Origin of the weights: scratch"
    },
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/translated/Lara-4-Mini-Base/tree/c998c0e1251a734eeff364d532330790a4f93c65",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "url": "https://huggingface.co/translated/Lara-4-Mini-Base/tree/48c46224189dca89b77e75a5a32c3beaa747d61d",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/translated/Lara-4-Mini-Base/blob/c998c0e1251a734eeff364d532330790a4f93c65/README.md"
+     "url": "https://huggingface.co/translated/Lara-4-Mini-Base/blob/48c46224189dca89b77e75a5a32c3beaa747d61d/README.md"
     },
     {
      "type": "evidence",
@@ -14995,7 +15293,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -15049,7 +15347,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/openGPT-X/Teuken-7B-instruct-v0.6/tree/eb3cb8fdd396037c7029ee3b2087f54c415086ac",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -15237,7 +15535,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -15287,7 +15585,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B/tree/28902cbfd9f4e0347d6c853aa1301f5d559b2fc0",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -15490,7 +15788,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -15532,7 +15830,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/CohereLabs/command-a-plus-05-2026-bf16/tree/5fb6fde5fd12ff89356aae552e11883bc49f069b",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -15720,7 +16018,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -15770,7 +16068,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813/tree/72e1d3230f6c080a530b0a1d46f8eb4602340597",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -15958,7 +16256,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -16008,7 +16306,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/tree/08c8657f02291e11b6f6b63e0e16014f8e748518",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -16188,7 +16486,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -16234,7 +16532,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Base/tree/028544b2ffceea189b2d8768ed2b9d09b06f2343",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -16417,7 +16715,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -16426,6 +16724,236 @@
     {
      "name": "sovereign-models:flag",
      "value": "custom licence"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "model:ernie-5.5-flash-preview",
+   "supplier": {
+    "name": "Baidu, Inc. (ERNIE team)",
+    "address": {
+     "country": "CN"
+    }
+   },
+   "manufacturer": {
+    "name": "Baidu, Inc. (ERNIE team)",
+    "address": {
+     "country": "CN"
+    }
+   },
+   "group": "baidu",
+   "name": "ERNIE-5.5-Flash-Preview",
+   "version": "ace1100dcde7bf4eb06add6ae11ce4f43a11ddfe",
+   "description": "ERNIE 5.5 Flash Preview by Baidu, Inc. (ERNIE team) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/baidu/ERNIE-5.5-Flash-Preview@ace1100dcde7bf4eb06add6ae11ce4f43a11ddfe",
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "name": "ERNIE 5.5 Flash Base"
+     }
+    ],
+    "notes": "Origin of the weights: continued-own"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/tree/ace1100dcde7bf4eb06add6ae11ce4f43a11ddfe",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/blob/ace1100dcde7bf4eb06add6ae11ce4f43a11ddfe/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: Baidu not listed (page last updated 2026-10-07) [issuer: official; checked: yes; scope: provider; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm",
+     "comment": "control: Form 20-F filed 2026-03-17: Robin Yanhong Li 18.6% of total ordinary shares and 59.9% of aggregate voting power (31 Jan 2026); Class B shares carry 10 votes [issuer: official; checked: yes; scope: provider; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261101220916/https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm",
+     "comment": "notes: ADS on Nasdaq (BIDU); Class A shares on the Hong Kong Stock Exchange (9888) since 23 Mar 2021; BlackRock 4.7% of shares [issuer: official; checked: yes; scope: provider; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261101220916/https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+     "comment": "provider_id: card in Baidu's Hub organisation: 'Copyright © 2026 Baidu. All Rights Reserved.' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075347/https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/",
+     "comment": "provider_id: release post on ernie.baidu.com: 'Today we are releasing ERNIE 5.5 Flash Preview' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075151/https://ernie.baidu.com/release/ernie-5-5-flash-preview/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+     "comment": "license_class: license: apache-2.0; 'released under the Apache License 2.0'; 'This license covers the ERNIE 5.5 Flash Preview weights only. ERNIE 5.5 Flash Base remains under its own license'; no gate [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075347/https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/blob/main/LICENSE",
+     "comment": "license_class: Apache License 2.0, unmodified text under the heading 'Terms of the Apache-2.0' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075511/https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/blob/main/LICENSE]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+     "comment": "origin: first post-trained model built on ERNIE 5.5 Flash Base (base_model: baidu/ERNIE-5.5-Flash-Base, finetune); same architecture and tokenizer; mid-training extends the training context from 128K to 1M tokens; an intermediate checkpoint from post-training [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075347/https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Base",
+     "comment": "origin: the base: pre-trained from scratch on 33.5T tokens [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261112205945/https://huggingface.co/baidu/ERNIE-5.5-Flash-Base]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+     "comment": "data: task areas only: 300,000 workspaces with 10 million reference files, more than 150,000 creation environments; no datasets named [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075347/https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/",
+     "comment": "data: domain-specific training data for game development, training in Blender and CAD, workspaces for finance and law; no datasets named [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075151/https://ernie.baidu.com/release/ernie-5-5-flash-preview/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+     "comment": "recipe: weights in three precisions (FP8 with MXFP4 experts, FP8, BF16); a fine-tuning example in NVIDIA Megatron-Bridge; no training code or data of the provider [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075347/https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/blob/main/LICENSE",
+     "comment": "terms_can_change: Apache-2.0; no use policy [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075511/https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/blob/main/LICENSE]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+     "comment": "languages: metadata: en, zh; the card names no languages [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201075347/https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "modelArchitecture": "ernie5_5_moe"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "comparison"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "ernie-5.5-flash-preview"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "ERNIE 5.5 Flash Preview"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "ERNIE 5.5 Flash Preview"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "Baidu, Inc. (ERNIE team)"
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "CN"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "non-europe"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "independent"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "continued-own"
+    },
+    {
+     "name": "sovereign-models:base_model",
+     "value": "ERNIE 5.5 Flash Base"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "osi"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "apache-2.0"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "undisclosed"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "weights"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:languages",
+     "value": "en;zh"
+    },
+    {
+     "name": "sovereign-models:eu_languages",
+     "value": "1"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-01"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-01"
     }
    ]
   },
@@ -16469,7 +16997,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/tree/570aa4b15a4f45ba1133072b45f50198f6e3b4fd",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -16646,7 +17174,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -16688,7 +17216,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/tiiuae/Falcon-H1-34B-Instruct/tree/6e6890e26cba1f58b1e6ee70d654ddf054f9fce8",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -16856,7 +17384,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -16908,7 +17436,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/tiiuae/Falcon-H1R-7B/tree/a6f74bf181389908efd6970878d7ee2b42f5d417",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -17085,7 +17613,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -17131,7 +17659,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/google/gemma-4-26B-A4B-it/tree/4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -17296,7 +17824,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -17338,7 +17866,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/google/gemma-4-31B-it/tree/842da3794eaa0b77d5f08bae87a17459d91ff475",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -17503,7 +18031,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -17551,7 +18079,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/zai-org/GLM-5.3/tree/ba32f8c19c8738e2c57c71798c601d477a7bf844",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -17748,7 +18276,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -17794,7 +18322,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/zai-org/GLM-5.3-Flash/tree/46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -17967,7 +18495,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -18009,7 +18537,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/openai/gpt-oss-120b/tree/b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -18174,7 +18702,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -18220,7 +18748,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/openai/gpt-oss-20b/tree/6cee5e81ee83917806bbde320786a8fb61efebee",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -18385,7 +18913,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -18437,7 +18965,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/tokyotech-llm/GPT-OSS-Swallow-120B-RL-v0.1/tree/abcea5cae2096884f540d964fd60aa8700be3847",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -18634,7 +19162,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -18706,7 +19234,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/ibm-granite/granite-4.2-30b/tree/9e668ce1c538387ef24d3644e9b0606647762636",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -18883,7 +19411,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -18931,7 +19459,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/ibm-granite/granite-4.2-8b/tree/a7042144125ce5ae64f89610e8289647fc000b9a",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -19108,7 +19636,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -19133,7 +19661,7 @@
    },
    "group": "tencent",
    "name": "Hy4",
-   "version": "c10c0de5b6f850703fb0a90e65d1c32b558b9167",
+   "version": "d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d",
    "description": "Tencent Hy4 by Tencent (Hy / Hunyuan team) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
    "licenses": [
     {
@@ -19142,19 +19670,19 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/tencent/Hy4@c10c0de5b6f850703fb0a90e65d1c32b558b9167",
+   "purl": "pkg:huggingface/tencent/Hy4@d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d",
    "pedigree": {
     "notes": "Origin of the weights: unknown"
    },
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/tencent/Hy4/tree/c10c0de5b6f850703fb0a90e65d1c32b558b9167",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "url": "https://huggingface.co/tencent/Hy4/tree/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/tencent/Hy4/blob/c10c0de5b6f850703fb0a90e65d1c32b558b9167/README.md"
+     "url": "https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md"
     },
     {
      "type": "evidence",
@@ -19330,7 +19858,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -19359,7 +19887,7 @@
    },
    "group": "tencent",
    "name": "Hy4-flash",
-   "version": "b2498eba6a1a3f9bbcab4190bc1313a3c7010c2f",
+   "version": "1e3e4005da28b6ef7f53c1298b09c8e00bfc659e",
    "description": "Tencent Hy4 flash by Tencent (Hy / Hunyuan team) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
    "licenses": [
     {
@@ -19368,7 +19896,7 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/tencent/Hy4-flash@b2498eba6a1a3f9bbcab4190bc1313a3c7010c2f",
+   "purl": "pkg:huggingface/tencent/Hy4-flash@1e3e4005da28b6ef7f53c1298b09c8e00bfc659e",
    "pedigree": {
     "ancestors": [
      {
@@ -19381,12 +19909,12 @@
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/tencent/Hy4-flash/tree/b2498eba6a1a3f9bbcab4190bc1313a3c7010c2f",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "url": "https://huggingface.co/tencent/Hy4-flash/tree/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/tencent/Hy4-flash/blob/b2498eba6a1a3f9bbcab4190bc1313a3c7010c2f/README.md"
+     "url": "https://huggingface.co/tencent/Hy4-flash/blob/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/README.md"
     },
     {
      "type": "evidence",
@@ -19566,7 +20094,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -19626,7 +20154,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Think-32B/tree/3c2b6338613c4e5ede30788d868363125a262934",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -19823,7 +20351,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -19856,7 +20384,7 @@
    },
    "group": "thinkingmachines",
    "name": "Inkling-2-Mini",
-   "version": "b85c3cfa615fc413cc9af3379f491b963f3b586a",
+   "version": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
    "description": "Inkling 2 Mini by Thinking Machines Lab, Inc. (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
    "licenses": [
     {
@@ -19865,19 +20393,19 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/thinkingmachines/Inkling-2-Mini@b85c3cfa615fc413cc9af3379f491b963f3b586a",
+   "purl": "pkg:huggingface/thinkingmachines/Inkling-2-Mini@fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
    "pedigree": {
     "notes": "Origin of the weights: scratch"
    },
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/b85c3cfa615fc413cc9af3379f491b963f3b586a",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/blob/b85c3cfa615fc413cc9af3379f491b963f3b586a/README.md"
+     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/blob/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9/README.md"
     },
     {
      "type": "evidence",
@@ -20201,7 +20729,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -20275,7 +20803,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small/tree/885d78bfca61a7e9a498e33cfa7ad35850533b8c",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -20588,7 +21116,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -20668,7 +21196,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/ai21labs/AI21-Jamba2-3B/tree/525c6c8e1d9f5bddedfbdc1dbb0ade2df84230c9",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -20850,7 +21378,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -20898,7 +21426,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/ai21labs/AI21-Jamba2-Mini/tree/24cbbd23e3df170f254aa601d907cdf416ffd344",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -21080,7 +21608,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -21128,7 +21656,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/tree/fec0c8dd25fdd20ffd09869d5af5277966d5523d",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -21310,7 +21838,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -21352,7 +21880,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/IFM/K2-Horizon-32B/tree/ddf8fe2bf05b403790061f7d458cb31f22d9761f",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -21530,7 +22058,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -21572,7 +22100,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/IFM/K2-Horizon-375B-A23B/tree/7a17b47a74b9371e71ed64b4080192e01caa6174",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -21750,7 +22278,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -21775,7 +22303,7 @@
    },
    "group": "moonshotai",
    "name": "Kimi-K3.1-Pro",
-   "version": "d9e99b0792a5e93b78ea9bea62a68167e36ddd9e",
+   "version": "80aff651e9b2d2f5b9f70f92a0a7a77054418e16",
    "description": "Kimi K3.1 Pro by Moonshot AI (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
    "licenses": [
     {
@@ -21784,7 +22312,7 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/moonshotai/Kimi-K3.1-Pro@d9e99b0792a5e93b78ea9bea62a68167e36ddd9e",
+   "purl": "pkg:huggingface/moonshotai/Kimi-K3.1-Pro@80aff651e9b2d2f5b9f70f92a0a7a77054418e16",
    "pedigree": {
     "ancestors": [
      {
@@ -21797,12 +22325,12 @@
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/tree/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/tree/80aff651e9b2d2f5b9f70f92a0a7a77054418e16",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e/README.md"
+     "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/80aff651e9b2d2f5b9f70f92a0a7a77054418e16/README.md"
     },
     {
      "type": "evidence",
@@ -21977,7 +22505,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -22023,7 +22551,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/tree/2109a6863fb14361eecc346ef98b3db88b8cdaee",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -22226,7 +22754,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -22278,7 +22806,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/llm-jp/llm-jp-4.1-32b-a3b-thinking/tree/cda260706786758045e5e96bf4d738bbc01155b5",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -22475,7 +23003,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -22539,7 +23067,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/llm-jp/llm-jp-4.1-33b-thinking/tree/de581ee4353568c480d47129948d1be99f02f4ff",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -22736,7 +23264,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -22794,7 +23322,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/meituan-longcat/LongCat-2.5/tree/60032d966e6369b822f0e61d2eff01368d38b111",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -22808,7 +23336,7 @@
     {
      "type": "evidence",
      "url": "https://media-meituan.todayir.com/20260929060801160312349730_en.pdf",
-     "comment": "notes: 2026 interim report: WVR Beneficiaries Wang Xing (about 45.30% of votes) and Mu Rongjun (about 5.56%), as at 28 Aug 2026 [issuer: official; checked: yes; scope: provider; retrieved: 2026-11-12]"
+     "comment": "notes: 2026 interim report: WVR Beneficiaries Wang Xing (about 45.30% of votes) and Mu Rongjun (about 5.56%), as at 28 Aug 2026 [issuer: official; checked: yes; scope: provider; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261129145531/https://media-meituan.todayir.com/20260929060801160312349730_en.pdf]"
     },
     {
      "type": "evidence",
@@ -22974,7 +23502,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -23020,7 +23548,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash/tree/ce7f4df87d2e05262f5775f373dac4772f134041",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -23200,7 +23728,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -23246,7 +23774,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B/tree/1297fd7dfeac4598948a5d15886968435c81c2b7",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -23416,7 +23944,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -23462,7 +23990,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/tree/a604fa753b672b5dca3304d8648cf756120e29db",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -23642,7 +24170,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -23698,7 +24226,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16/tree/a9904d24bcc1d289a1950fa9d2b978c47cf903b9",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -24085,7 +24613,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -24293,7 +24821,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/tree/fb0ee0bc6b3f70342afd8d84cb80dbadbaa8a1fe",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -24705,7 +25233,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -24907,7 +25435,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/tree/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -25120,7 +25648,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -25208,7 +25736,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/allenai/Olmo-3.1-32B-Instruct/tree/ac0587e4a7744a551c059d8cd17ba220bc940dae",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -25430,7 +25958,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -25518,7 +26046,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/microsoft/Phi-4-reasoning-vision-15B/tree/c3e4fac79ddace21976ced56fbf1564b8bd8c89f",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -25695,7 +26223,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -25745,7 +26273,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/pfnet/plamo-3-nict-2604-31b-base/tree/e26c257e2175b05db69f01b52f4edf6fa4118f53",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -25913,7 +26441,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -25946,7 +26474,7 @@
    },
    "group": "aisingapore",
    "name": "Qwen-SEA-LION-v5-27B",
-   "version": "0b5e21a9a0a9010cda8a3ce2fde1fe9a4c1cf129",
+   "version": "47cf8c8f3a406762c9d0ce2b0615d34855c9131a",
    "description": "Qwen-SEA-LION v5 27B by AI Singapore (SG). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
    "licenses": [
     {
@@ -25955,7 +26483,7 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/aisingapore/Qwen-SEA-LION-v5-27B@0b5e21a9a0a9010cda8a3ce2fde1fe9a4c1cf129",
+   "purl": "pkg:huggingface/aisingapore/Qwen-SEA-LION-v5-27B@47cf8c8f3a406762c9d0ce2b0615d34855c9131a",
    "pedigree": {
     "ancestors": [
      {
@@ -25968,12 +26496,12 @@
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/aisingapore/Qwen-SEA-LION-v5-27B/tree/0b5e21a9a0a9010cda8a3ce2fde1fe9a4c1cf129",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "url": "https://huggingface.co/aisingapore/Qwen-SEA-LION-v5-27B/tree/47cf8c8f3a406762c9d0ce2b0615d34855c9131a",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/aisingapore/Qwen-SEA-LION-v5-27B/blob/0b5e21a9a0a9010cda8a3ce2fde1fe9a4c1cf129/README.md"
+     "url": "https://huggingface.co/aisingapore/Qwen-SEA-LION-v5-27B/blob/47cf8c8f3a406762c9d0ce2b0615d34855c9131a/README.md"
     },
     {
      "type": "evidence",
@@ -26186,7 +26714,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -26227,7 +26755,7 @@
    },
    "group": "aisingapore",
    "name": "Qwen-SEA-LION-v5-397B-A17B-Plus",
-   "version": "90ad7dd868daa710ca21d98ed5cdfbbc9f55786e",
+   "version": "611a0cbea98da16e1b469b441351a5cd9537ea62",
    "description": "Qwen-SEA-LION v5 397B-A17B Plus by AI Singapore (SG). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
    "licenses": [
     {
@@ -26236,7 +26764,7 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus@90ad7dd868daa710ca21d98ed5cdfbbc9f55786e",
+   "purl": "pkg:huggingface/aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus@611a0cbea98da16e1b469b441351a5cd9537ea62",
    "pedigree": {
     "ancestors": [
      {
@@ -26249,12 +26777,12 @@
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus/tree/90ad7dd868daa710ca21d98ed5cdfbbc9f55786e",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "url": "https://huggingface.co/aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus/tree/611a0cbea98da16e1b469b441351a5cd9537ea62",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus/blob/90ad7dd868daa710ca21d98ed5cdfbbc9f55786e/README.md"
+     "url": "https://huggingface.co/aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus/blob/611a0cbea98da16e1b469b441351a5cd9537ea62/README.md"
     },
     {
      "type": "evidence",
@@ -26497,7 +27025,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -26565,7 +27093,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/tokyotech-llm/Qwen3-Swallow-32B-RL-v0.2/tree/23d2fa7d64e60fe693382883537bae5fc892aa36",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -26762,7 +27290,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -26828,7 +27356,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/Qwen/Qwen3.8-27B/tree/37561816e66b5b9153b1b64c10968c18c1e6f4a0",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -26993,7 +27521,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -27035,7 +27563,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/tree/812d96e10a0dd82b69d749e68693698cf6c36daa",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -27195,7 +27723,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -27204,6 +27732,206 @@
     {
      "name": "sovereign-models:flag",
      "value": "custom licence"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "model:raon-1-mini",
+   "supplier": {
+    "name": "KRAFTON, Inc. (KRAFTON AI)",
+    "address": {
+     "country": "KR"
+    }
+   },
+   "manufacturer": {
+    "name": "KRAFTON, Inc. (KRAFTON AI)",
+    "address": {
+     "country": "KR"
+    }
+   },
+   "group": "KRAFTON",
+   "name": "Raon-1-mini",
+   "version": "0e4f53b9a81dd0fac2da1cf0967a8a960b9f7e25",
+   "description": "Raon-1 mini by KRAFTON, Inc. (KRAFTON AI) (KR). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/KRAFTON/Raon-1-mini@0e4f53b9a81dd0fac2da1cf0967a8a960b9f7e25",
+   "pedigree": {
+    "notes": "Origin of the weights: scratch"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/KRAFTON/Raon-1-mini/tree/0e4f53b9a81dd0fac2da1cf0967a8a960b9f7e25",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/KRAFTON/Raon-1-mini/blob/0e4f53b9a81dd0fac2da1cf0967a8a960b9f7e25/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: not in the list of signatories (page last updated 25 November 2026) [issuer: official; checked: yes; scope: provider; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://www.marketscreener.com/quote/stock/KRAFTON-INC-126415385/company-shareholders/",
+     "comment": "notes: shareholders: Chang Byung-gyu about 15%, Tencent (Image Frame Investment (HK)) about 14%, National Pension Service about 6%; aggregator, not checked against the filing [issuer: community; checked: no; scope: provider; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20250401012110/https://www.marketscreener.com/quote/stock/KRAFTON-INC-126415385/company-shareholders/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
+     "comment": "provider_id: designed and trained from scratch by KRAFTON AI [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201115817/https://huggingface.co/KRAFTON/Raon-1-mini]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
+     "comment": "origin: trained from scratch [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201115817/https://huggingface.co/KRAFTON/Raon-1-mini]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
+     "comment": "license_class: license: apache-2.0; weights under Apache 2.0 including commercial use; hosted API and playground under separate terms; no gate [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201115817/https://huggingface.co/KRAFTON/Raon-1-mini]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/KRAFTON/Raon-1-mini/blob/main/LICENSE",
+     "comment": "license_class: unmodified Apache License 2.0 [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201115858/https://huggingface.co/KRAFTON/Raon-1-mini/blob/main/LICENSE]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/KRAFTON/Raon-1-mini/blob/main/LICENSE",
+     "comment": "terms_can_change: Apache-2.0; the separate Hosted Access Terms cover the service, not the weights [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201115858/https://huggingface.co/KRAFTON/Raon-1-mini/blob/main/LICENSE]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
+     "comment": "data: Trained on Korean, English, Japanese, Chinese, Spanish, French, and Thai; no datasets named [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201115817/https://huggingface.co/KRAFTON/Raon-1-mini]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
+     "comment": "recipe: weights with model code and serving forks; no training code or data ('proprietary training datasets, training methodologies' excluded from the licence) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201115817/https://huggingface.co/KRAFTON/Raon-1-mini]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
+     "comment": "languages: Trained on Korean, English, Japanese, Chinese, Spanish, French, and Thai [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201115817/https://huggingface.co/KRAFTON/Raon-1-mini]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "modelArchitecture": "raon1_mini"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "comparison"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "raon-1-mini"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "Raon-1 mini"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "Raon-1"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "KRAFTON, Inc. (KRAFTON AI)"
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "KR"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "non-europe"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "independent"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "scratch"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "osi"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "apache-2.0"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "undisclosed"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "weights"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:languages",
+     "value": "ko;en;ja;zh;es;fr;th"
+    },
+    {
+     "name": "sovereign-models:eu_languages",
+     "value": "3"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-01"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-01"
     }
    ]
   },
@@ -27224,7 +27952,7 @@
    },
    "group": "sarvamai",
    "name": "sarvam-105b-1711-bf16",
-   "version": "fa87a8fd9a418854ce88ceb028c3651d67e35436",
+   "version": "a57c9d7a039433d097809c065ab6e71890950fd5",
    "description": "Sarvam-105B-1711 by Sarvam AI (IN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
    "licenses": [
     {
@@ -27233,19 +27961,19 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/sarvamai/sarvam-105b-1711-bf16@fa87a8fd9a418854ce88ceb028c3651d67e35436",
+   "purl": "pkg:huggingface/sarvamai/sarvam-105b-1711-bf16@a57c9d7a039433d097809c065ab6e71890950fd5",
    "pedigree": {
     "notes": "Origin of the weights: scratch"
    },
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/sarvamai/sarvam-105b-1711-bf16/tree/fa87a8fd9a418854ce88ceb028c3651d67e35436",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "url": "https://huggingface.co/sarvamai/sarvam-105b-1711-bf16/tree/a57c9d7a039433d097809c065ab6e71890950fd5",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/sarvamai/sarvam-105b-1711-bf16/blob/fa87a8fd9a418854ce88ceb028c3651d67e35436/README.md"
+     "url": "https://huggingface.co/sarvamai/sarvam-105b-1711-bf16/blob/a57c9d7a039433d097809c065ab6e71890950fd5/README.md"
     },
     {
      "type": "evidence",
@@ -27429,7 +28157,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -27471,7 +28199,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/sarvamai/sarvam-30b/tree/2784c524a2f2a08f597adc5530d13ec66079e347",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -27639,7 +28367,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -27687,7 +28415,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/upstage/Solar-Open2-250B/tree/9190fbe63a2ad8e17fc766ccceb36de7c66f004b",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
@@ -27864,7 +28592,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -27893,7 +28621,7 @@
    },
    "group": "CohereLabs",
    "name": "tiny-aya-global",
-   "version": "af89d219b53ed9b13b8a4645f9c8028973510324",
+   "version": "4694bd755a1e47bc65376ea9bc8d822d6911f4c1",
    "description": "Tiny Aya Global by Cohere (CA). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
    "licenses": [
     {
@@ -27902,19 +28630,19 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/CohereLabs/tiny-aya-global@af89d219b53ed9b13b8a4645f9c8028973510324",
+   "purl": "pkg:huggingface/CohereLabs/tiny-aya-global@4694bd755a1e47bc65376ea9bc8d822d6911f4c1",
    "pedigree": {
     "notes": "Origin of the weights: scratch"
    },
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/CohereLabs/tiny-aya-global/tree/af89d219b53ed9b13b8a4645f9c8028973510324",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-11-22"
+     "url": "https://huggingface.co/CohereLabs/tiny-aya-global/tree/4694bd755a1e47bc65376ea9bc8d822d6911f4c1",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/CohereLabs/tiny-aya-global/blob/af89d219b53ed9b13b8a4645f9c8028973510324/README.md"
+     "url": "https://huggingface.co/CohereLabs/tiny-aya-global/blob/4694bd755a1e47bc65376ea9bc8d822d6911f4c1/README.md"
     },
     {
      "type": "evidence",
@@ -28103,7 +28831,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-11-22"
+     "value": "2026-12-01"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -28124,6 +28852,221 @@
     {
      "name": "sovereign-models:teacher",
      "value": "Gemma3-27B-It (posttraining, foreign): teacher completions for Fusion-of-N synthetic SFT data"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "model:xing4.1-preview",
+   "supplier": {
+    "name": "China Telecom Artificial Intelligence Technology (Beijing) Co., Ltd. (TeleAI / XingChen AGI)",
+    "address": {
+     "country": "CN"
+    }
+   },
+   "manufacturer": {
+    "name": "China Telecom Artificial Intelligence Technology (Beijing) Co., Ltd. (TeleAI / XingChen AGI)",
+    "address": {
+     "country": "CN"
+    }
+   },
+   "group": "XingChen-AGI",
+   "name": "Xing4.1-Preview",
+   "version": "0b056837dd19d4348e8d71395b340e7af0236382",
+   "description": "Xing4.1-Preview by China Telecom Artificial Intelligence Technology (Beijing) Co., Ltd. (TeleAI / XingChen AGI) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/XingChen-AGI/Xing4.1-Preview@0b056837dd19d4348e8d71395b340e7af0236382",
+   "pedigree": {
+    "notes": "Origin of the weights: unknown"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview/tree/0b056837dd19d4348e8d71395b340e7af0236382",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview/blob/0b056837dd19d4348e8d71395b340e7af0236382/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+     "comment": "provider_id: Xing4.1-Preview is developed by China Telecom Artificial Intelligence Technology (Beijing) Co., Ltd. [issuer: provider; checked: yes; scope: provider; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201115940/https://huggingface.co/XingChen-AGI/Xing4.1-Preview]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: not in the list of signatories (page last updated 25 November 2026) [issuer: official; checked: yes; scope: provider; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://ar2025.chinatelecom-h.com/English/pdfs/other-information.pdf",
+     "comment": "notes: China Telecommunications Corporation, the controlling shareholder, held approximately 63.90% of the issued share capital of China Telecom Corporation Limited as at 31 December 2025 [issuer: official; checked: yes; scope: provider; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201115704/https://ar2025.chinatelecom-h.com/English/pdfs/other-information.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+     "comment": "provider_id: Developed by China Telecom Artificial Intelligence Technology (Beijing) Co., Ltd. [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201115940/https://huggingface.co/XingChen-AGI/Xing4.1-Preview]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+     "comment": "license_class: license: apache-2.0; no gate; the disclaimer on use is part of the card, not of the licence [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201115940/https://huggingface.co/XingChen-AGI/Xing4.1-Preview]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview/blob/main/LICENSE",
+     "comment": "license_class: Apache License 2.0 text with the line 'Copyright (c) 2026 China Telecom AI Technology Co., Ltd.' added at the top [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201120022/https://huggingface.co/XingChen-AGI/Xing4.1-Preview/blob/main/LICENSE]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview/blob/main/LICENSE",
+     "comment": "terms_can_change: Apache-2.0; no use policy [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201120022/https://huggingface.co/XingChen-AGI/Xing4.1-Preview/blob/main/LICENSE]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://arxiv.org/abs/2611.22115",
+     "comment": "origin: technical report: Xing 4 'extends the TeleChat lineage'; pretraining of the 285B member on 8,192 Ascend 910C cards; no statement on initialisation [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261126172239/https://arxiv.org/abs/2611.22115]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://arxiv.org/abs/2611.22115",
+     "comment": "data: technical report covers architecture, training infrastructure and TeleGym; no pre-training data named [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261126172239/https://arxiv.org/abs/2611.22115]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+     "comment": "data: card: vocabulary statistics from agent trajectories, tool calls and code repositories; no training datasets named [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201115940/https://huggingface.co/XingChen-AGI/Xing4.1-Preview]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+     "comment": "training_hardware: 8,192 Ascend 910C chips + MindSpore training framework [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201115940/https://huggingface.co/XingChen-AGI/Xing4.1-Preview]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+     "comment": "recipe: weights (safetensors and MindSpore); training via MindSpore Transformers with a Xing4 training guide; no data [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201115940/https://huggingface.co/XingChen-AGI/Xing4.1-Preview]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+     "comment": "languages: metadata: en, zh; the card names no languages [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-01; snapshot: https://web.archive.org/web/20261201115940/https://huggingface.co/XingChen-AGI/Xing4.1-Preview]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "modelArchitecture": "Xing4.1-Preview"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "comparison"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "xing4.1-preview"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "Xing4.1-Preview"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "Xing4.1"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "China Telecom Artificial Intelligence Technology (Beijing) Co., Ltd. (TeleAI / XingChen AGI)"
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "CN"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "non-europe"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "independent"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "osi"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "apache-2.0"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "undisclosed"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "code"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "other"
+    },
+    {
+     "name": "sovereign-models:languages",
+     "value": "en;zh"
+    },
+    {
+     "name": "sovereign-models:eu_languages",
+     "value": "1"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-01"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-01"
     }
    ]
   },
@@ -28441,6 +29384,19 @@
   },
   {
    "type": "machine-learning-model",
+   "bom-ref": "teacher:deepseek-v4-1-flash-deepseek-r1-deepseek-r1-0528",
+   "name": "DeepSeek-V4.1-Flash, DeepSeek-R1, DeepSeek-R1-0528",
+   "scope": "excluded",
+   "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "teacher"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
    "bom-ref": "teacher:deepseek-v4-1-flash-1017",
    "name": "DeepSeek-V4.1-Flash-1017",
    "scope": "excluded",
@@ -28469,6 +29425,19 @@
    "type": "machine-learning-model",
    "bom-ref": "teacher:deita-quality-scorer",
    "name": "Deita Quality Scorer",
+   "scope": "excluded",
+   "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "teacher"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "teacher:earlier-cvetka-checkpoints",
+   "name": "Earlier Cvetka checkpoints",
    "scope": "excluded",
    "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
    "properties": [
@@ -28573,6 +29542,19 @@
    "type": "machine-learning-model",
    "bom-ref": "teacher:glm-5-2-glm-5-3-qwen3-8-27b",
    "name": "GLM-5.2, GLM-5.3, Qwen3.8-27B",
+   "scope": "excluded",
+   "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "teacher"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "teacher:glm-5-3",
+   "name": "GLM-5.3",
    "scope": "excluded",
    "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
    "properties": [
@@ -28716,6 +29698,19 @@
    "type": "machine-learning-model",
    "bom-ref": "teacher:gpt-5-6-sol",
    "name": "GPT-5.6 Sol",
+   "scope": "excluded",
+   "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "teacher"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "teacher:gpt-6-1-sol-gpt-6-1-terra",
+   "name": "GPT-6.1-Sol, GPT-6.1-Terra",
    "scope": "excluded",
    "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
    "properties": [
@@ -29054,6 +30049,19 @@
    "type": "machine-learning-model",
    "bom-ref": "teacher:kimi-k3-and-k3-v5",
    "name": "Kimi K3 and K3 V5",
+   "scope": "excluded",
+   "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "teacher"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "teacher:kimi-k3-1-pro",
+   "name": "Kimi K3.1 Pro",
    "scope": "excluded",
    "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
    "properties": [
@@ -30685,7 +31693,7 @@
     "model:salamandra-7b",
     "model:tildeopen-30b",
     "model:amalia-9b-0626",
-    "model:bielik-11b-v3.1",
+    "model:bielik-11b-v3.2",
     "model:devstral-small-2",
     "model:domyn-small",
     "model:helium-1-2b",
@@ -30706,6 +31714,7 @@
     "model:bggpt-gemma-3-27b-it",
     "model:borealis2-26b",
     "model:comet-60b",
+    "model:cvetka-r1-27b",
     "model:embla-1",
     "model:eurollm1.5-9b-base",
     "model:gams3-12b-instruct",
@@ -30729,6 +31738,7 @@
     "model:deepseek-v4-pro-0813",
     "model:deepseek-v4.1-flash",
     "model:ernie-5.5-flash-base",
+    "model:ernie-5.5-flash-preview",
     "model:exaone-4.5-33b",
     "model:falcon-h1-34b",
     "model:falcon-h1r-7b",
@@ -30770,10 +31780,12 @@
     "model:qwen3-swallow-32b-rl",
     "model:qwen3.8-27b",
     "model:qwen3.8-flash-next",
+    "model:raon-1-mini",
     "model:sarvam-105b-1711",
     "model:sarvam-30b",
     "model:solar-open2-250b",
-    "model:tiny-aya-global"
+    "model:tiny-aya-global",
+    "model:xing4.1-preview"
    ]
   },
   {
@@ -30974,7 +31986,7 @@
    ]
   },
   {
-   "ref": "model:bielik-11b-v3.1",
+   "ref": "model:bielik-11b-v3.2",
    "dependsOn": [
     "teacher:bielik-11b-v2-6",
     "teacher:deepseek-v3-0324"
@@ -31117,6 +32129,17 @@
    "ref": "model:comet-60b",
    "dependsOn": [
     "teacher:nvidia-nemotron-3-5-super-vl-120b-a12b"
+   ]
+  },
+  {
+   "ref": "model:cvetka-r1-27b",
+   "dependsOn": [
+    "teacher:deepseek-v4-1-flash-deepseek-r1-deepseek-r1-0528",
+    "teacher:earlier-cvetka-checkpoints",
+    "teacher:glm-5-3",
+    "teacher:gpt-6-1-sol-gpt-6-1-terra",
+    "teacher:kimi-k3-1-pro",
+    "teacher:qwen3-8-27b"
    ]
   },
   {
@@ -31265,6 +32288,10 @@
   },
   {
    "ref": "model:ernie-5.5-flash-base",
+   "dependsOn": []
+  },
+  {
+   "ref": "model:ernie-5.5-flash-preview",
    "dependsOn": []
   },
   {
@@ -31589,6 +32616,10 @@
    "dependsOn": []
   },
   {
+   "ref": "model:raon-1-mini",
+   "dependsOn": []
+  },
+  {
    "ref": "model:sarvam-105b-1711",
    "dependsOn": []
   },
@@ -31608,6 +32639,10 @@
     "teacher:deepseek-v3",
     "teacher:gemma3-27b-it"
    ]
+  },
+  {
+   "ref": "model:xing4.1-preview",
+   "dependsOn": []
   },
   {
    "ref": "teacher:alia-40b-instruct-2605-and-internal-alia-checkpoints",
@@ -31706,6 +32741,10 @@
    "dependsOn": []
   },
   {
+   "ref": "teacher:deepseek-v4-1-flash-deepseek-r1-deepseek-r1-0528",
+   "dependsOn": []
+  },
+  {
    "ref": "teacher:deepseek-v4-1-flash-1017",
    "dependsOn": []
   },
@@ -31715,6 +32754,10 @@
   },
   {
    "ref": "teacher:deita-quality-scorer",
+   "dependsOn": []
+  },
+  {
+   "ref": "teacher:earlier-cvetka-checkpoints",
    "dependsOn": []
   },
   {
@@ -31747,6 +32790,10 @@
   },
   {
    "ref": "teacher:glm-5-2-glm-5-3-qwen3-8-27b",
+   "dependsOn": []
+  },
+  {
+   "ref": "teacher:glm-5-3",
    "dependsOn": []
   },
   {
@@ -31791,6 +32838,10 @@
   },
   {
    "ref": "teacher:gpt-5-6-sol",
+   "dependsOn": []
+  },
+  {
+   "ref": "teacher:gpt-6-1-sol-gpt-6-1-terra",
    "dependsOn": []
   },
   {
@@ -31895,6 +32946,10 @@
   },
   {
    "ref": "teacher:kimi-k3-and-k3-v5",
+   "dependsOn": []
+  },
+  {
+   "ref": "teacher:kimi-k3-1-pro",
    "dependsOn": []
   },
   {

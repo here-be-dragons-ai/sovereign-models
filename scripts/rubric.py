@@ -112,7 +112,7 @@ CLUSTERS = {
     "lumi": "FI", "jupiter": "DE", "juwels": "DE", "juwels booster": "DE", "jureca": "DE", "hawk": "DE",
     "alps": "CH", "cscs": "CH", "helios": "PL", "athena": "PL", "deucalion": "PT",
     "karolina": "CZ", "vega": "SI", "meluxina": "LU", "discoverer": "BG", "jean zay": "FR",
-    "adastra": "FR", "dawn": "GB", "isambard-ai": "GB", "mimer": "SE", "olivia": "NO",
+    "adastra": "FR", "dawn": "GB", "isambard-ai": "GB", "mimer": "SE", "arrhenius": "SE", "olivia": "NO",
     "bem2": "PL", "ucloud": "DK", "gefion": "DK", "abci": "JP", "abci 3.0": "JP", "tsubame": "JP",
     "tsubame 4.0": "JP", "prometheus": "US",
 }

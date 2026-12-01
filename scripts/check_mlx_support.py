@@ -222,8 +222,18 @@ def revision():
         rev = subprocess.run(["git", "-C", str(src), "rev-parse", "--short", "HEAD"], capture_output=True, text=True).stdout.strip()
     except OSError:
         rev = ""
-    from importlib.metadata import version
+    from importlib.metadata import distribution, version
 
+    if not rev:
+        # pip records where a package came from: an install from a git URL (a fork, a branch)
+        # carries the release's version number without being the release.
+        try:
+            origin = json.loads(distribution("mlx-vlm").read_text("direct_url.json") or "{}")
+        except (ValueError, OSError):
+            origin = {}
+        rev = (origin.get("vcs_info") or {}).get("commit_id", "")[:7]
+        if not rev and origin.get("url"):
+            rev = "local"
     return f"{version('mlx-vlm')}@{rev}" if rev else version("mlx-vlm")
 
 

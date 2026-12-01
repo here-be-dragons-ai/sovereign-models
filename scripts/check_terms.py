@@ -79,6 +79,15 @@ def documents():
     return sorted(urls)
 
 
+# Bot walls answer with 200 and a page of their own; hashing it would report a changed licence.
+BLOCK_PAGES = ("Attention Required! | Cloudflare", "Sorry, you have been blocked", "Just a moment...",
+               "Enable JavaScript and cookies to continue")
+
+
+class Blocked(OSError):
+    pass
+
+
 def keep_previous(old, error):
     """A fetch that fails (blocked, rate limit, timeout) says nothing about the document:
     keep the hash of the last check. A document that is gone is reported."""
@@ -95,10 +104,12 @@ def main():
             body, ctype = _get(raw_url(url))
             if "html" in ctype:
                 body, row["kind"] = visible_text(body), "html text"
+                if any(m.encode() in body[:2000] for m in BLOCK_PAGES):
+                    raise Blocked("blocked by a bot wall")
             else:
                 row["kind"] = "file"
             row.update(sha256=hashlib.sha256(body).hexdigest(), bytes=len(body))
-        except (urllib.error.URLError, TimeoutError) as e:
+        except (urllib.error.URLError, TimeoutError, Blocked) as e:
             if keep_previous(previous.get(url), e):
                 rows.append(previous[url])
                 print(f"{'kept':12s} {url} (last checked {previous[url]['checked']}; this run: {e})", flush=True)

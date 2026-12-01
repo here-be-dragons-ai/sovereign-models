@@ -243,3 +243,9 @@ kolibri-1.1,posttraining,"Kimi-K2.6, DeepSeek-V4.1-Flash",foreign,synthetic trai
 kolibri-1.1,posttraining,"DeepSeek-V4.1-Flash-Abliterated, Qwen3.8-27B-Uncensored-Heretic",foreign,abliterated community variants of DeepSeek-V4.1-Flash and Qwen3.8-27B: examples of harmful requests that the model is trained to recognise and refuse (AI Act summary 2.5)
 kolibri-1.1,judge,Qwen3-32B,foreign,"annotations for the pre-training quality classifiers of Kolibri 1, whose data pipeline Kolibri 1.1 uses; also listed in the AI Act summary (2.5)"
 kolibri-1.1,judge,Unnamed LLM judge,unknown,"scoring a few open-ended RL environments (card: LLM-as-a-Judge, not named)"
+cvetka-r1,posttraining,Qwen3.8-27B,foreign,the unmodified base model supplied additional answers and reasoning
+cvetka-r1,posttraining,Earlier Cvetka checkpoints,own,on-policy self-distillation outputs (12.48% of the P20 targets)
+cvetka-r1,posttraining,"DeepSeek-V4.1-Flash, DeepSeek-R1, DeepSeek-R1-0528",foreign,"explanations, answers and inherited reasoning; DeepSeek also screened candidates"
+cvetka-r1,posttraining,GLM-5.3,foreign,answers and replacement explanations
+cvetka-r1,posttraining,Kimi K3.1 Pro,foreign,"worked solutions, prompts, prose, translations and edits"
+cvetka-r1,judge,"GPT-6.1-Sol, GPT-6.1-Terra",foreign,"assessing existing outputs for language, grounding and answer quality"

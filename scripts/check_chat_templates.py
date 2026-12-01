@@ -46,11 +46,13 @@ import datetime as dt
 import functools
 import difflib
 import hashlib
+import http.client
 import json
 import os
 import re
 import struct
 import sys
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -90,13 +92,24 @@ def _token():
 TOKEN = _token()
 
 
-def _get(url, headers=None):
+def _get(url, headers=None, tries=4):
     h = {"User-Agent": "sovereign-models/check_chat_templates"}
     if TOKEN:
         h["Authorization"] = f"Bearer {TOKEN}"
     h.update(headers or {})
-    with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=120) as r:
-        return r.read()
+    for attempt in range(tries):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=120) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code < 500 and e.code not in (408, 429) or attempt == tries - 1:
+                raise
+        except (urllib.error.URLError, http.client.HTTPException, ConnectionError, TimeoutError):
+            # A run makes thousands of range requests over two hours: one dropped
+            # connection or read timeout should not end it.
+            if attempt == tries - 1:
+                raise
+        time.sleep(10 * (attempt + 1))
 
 
 def repo_files(repo):
@@ -313,7 +326,7 @@ def check_model(mid, original, builds, today):
     rows = []
     try:
         orig, src = hf_templates(original, repo_files(original))
-    except (urllib.error.URLError, ValueError, KeyError) as e:
+    except (OSError, http.client.HTTPException, ValueError, KeyError) as e:
         orig, src = {}, None
         rows.append(dict(id=mid, repo=original, kind="original", status="not checked",
                          reason=f"download failed: {e}", checked=today))
@@ -338,7 +351,8 @@ def check_model(mid, original, builds, today):
             else:
                 tpl, fname = hf_templates(repo, files)
             row["file"] = fname
-        except (urllib.error.URLError, ValueError, struct.error, KeyError) as e:
+        except (OSError, http.client.HTTPException, ValueError, struct.error, KeyError) as e:
+            # OSError covers URLError, read timeouts and dropped connections.
             rows.append(row | dict(status="not checked", reason=f"download failed: {e}"))
             continue
         if not tpl:

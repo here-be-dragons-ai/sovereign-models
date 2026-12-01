@@ -74,6 +74,9 @@ python3 scripts/publish_hf.py                        # needs huggingface_hub and
 `validate.py` and `build.py` need only the Python standard library.
 `check_mlx_support.py` needs Apple Silicon with mlx installed: set `MLX_PYTHON` to a Python that has
 `mlx` and `mlx-vlm`, and optionally `MLX_VLM_SRC` to an mlx-vlm checkout to test unreleased support.
+The published column describes the release on PyPI: an mlx-vlm installed from a git URL (a fork or a
+branch) carries the release's version number without being the release, and is recorded as
+`<version>@<commit>`.
 `check_chat_templates.py` needs `jinja2`, `verify_quotes.py` needs `pypdf` for PDF sources.
 With `cyclonedx-python-lib[json-validation]` installed, the tests also check
 `dist/scorecard.cdx.json` against the official CycloneDX schema.
