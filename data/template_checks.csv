@@ -67,16 +67,6 @@ helium-1-2b,NikolayKozloff/helium-1-2b-Q8_0-GGUF,gguf,helium-1-2b-q8_0.gguf,not 
 pleias-rag-1b,PleIAs/Pleias-RAG-1B,original,,not checked,no chat template in the repo,,,2026-12-01
 pleias-rag-1b,mlx-community/Pleias-RAG-1B-6-bit,mlx,,not checked,no chat template in the build,,,2026-12-01
 pleias-rag-1b,brendanddev/Pleias-RAG-1B-Q4_K_M-GGUF,gguf,Pleias-RAG-1B-Q4_K_M.gguf,not checked,no chat template in the build,,,2026-12-01
-kolibri-1,Aleph-Alpha/Kolibri-1,original,tokenizer_config.json,reference,,content condition;long string literal,c9b779ae1101b2b8,2026-12-01
-kolibri-1,here-be-dragons-ai/Kolibri-1-MLX-3bit,mlx,chat_template.jinja,equivalent,diff: data/template_diffs/here-be-dragons-ai__Kolibri-1-MLX-3bit.diff,content condition;long string literal,d068b053361e2a8c,2026-12-01
-kolibri-1,Hob-forge/Kolibri-1-GGUF,gguf,Kolibri-1-Q2_K.gguf,equivalent,diff: data/template_diffs/Hob-forge__Kolibri-1-GGUF.diff,content condition;long string literal,d068b053361e2a8c,2026-12-01
-kolibri-1,mudler/Kolibri-1-APEX-GGUF,gguf,Kolibri-1-APEX-I-Micro.gguf,identical,,content condition;long string literal,c9b779ae1101b2b8,2026-12-01
-kolibri-1,webmp3/Sakura-MicroQuality-Kolibri-1-GGUF,gguf,Sakura-Kolibri-1-IQ2_XS-20.94GiB.gguf,equivalent,diff: data/template_diffs/webmp3__Sakura-MicroQuality-Kolibri-1-GGUF.diff,content condition;long string literal,d068b053361e2a8c,2026-12-01
-kolibri-1,Myric/Kolibri-1-APEX-GGUF,gguf,Kolibri-1-APEX-2.4bpw.gguf,equivalent,diff: data/template_diffs/Myric__Kolibri-1-APEX-GGUF.diff,content condition;long string literal,d068b053361e2a8c,2026-12-01
-kolibri-1,aparusel/ds4-kolibri-1-gguf,gguf,Kolibri-1-Q2.gguf,equivalent,diff: data/template_diffs/aparusel__ds4-kolibri-1-gguf.diff,content condition;long string literal,d068b053361e2a8c,2026-12-01
-kolibri-1,webmp3/Sakura-MicroQuality-Kolibri-1-365E-GGUF,gguf,Sakura-Kolibri-1-365E-IQ2_XS-19.99GiB.gguf,equivalent,diff: data/template_diffs/webmp3__Sakura-MicroQuality-Kolibri-1-365E-GGUF.diff,content condition;long string literal,d068b053361e2a8c,2026-12-01
-kolibri-1,Prompt48/Kolibri-1-GGUF,gguf,Q8_0/Kolibri-1-Q8_0-00001-of-00002.gguf,equivalent,diff: data/template_diffs/Prompt48__Kolibri-1-GGUF.diff,content condition;long string literal,d068b053361e2a8c,2026-12-01
-kolibri-1,explodingyesyes/Kolibri1-Q5_K_Mixed-GGUF,gguf,Kolibri-1-Q5_K_M-custom.gguf,identical,,content condition;long string literal,c9b779ae1101b2b8,2026-12-01
 devstral-small-2,mistralai/Devstral-Small-2-24B-Instruct-2512,original,chat_template.jinja,reference,,content condition;long string literal,c9318f6f3d76995e,2026-12-01
 devstral-small-2,mlx-community/Devstral-Small-2-24B-Instruct-2512-8bit,mlx,chat_template.jinja,differs,diff: data/template_diffs/mlx-community__Devstral-Small-2-24B-Instruct-2512-8bit.diff,,3e5d35d182edd751,2026-12-01
 devstral-small-2,mlx-community/Devstral-Small-2-24B-Instruct-2512-4bit,mlx,chat_template.jinja,differs,diff: data/template_diffs/mlx-community__Devstral-Small-2-24B-Instruct-2512-4bit.diff,,3e5d35d182edd751,2026-12-01
@@ -1046,8 +1036,6 @@ gams3-12b-instruct,jg007/GaMS3-12B-Instruct-Q8_0-GGUF,gguf,gams3-12b-instruct-q8
 llama-krikri-8b-instruct-v1.5,ilsp/Llama-Krikri-8B-Instruct-v1.5,original,chat_template.jinja,reference,,,eb49456377a46621,2026-12-01
 llama-krikri-8b-instruct-v1.5,jgchaparro/Llama-Leonida-GGUF,gguf,Llama-Leonida-Q4_K_M.gguf,identical,,,eb49456377a46621,2026-12-01
 llama-krikri-8b-instruct-v1.5,jgchaparro/Llama-Leonida-Beta-2-GGUF,gguf,Llama-Leonida-Q4_K_M.gguf,identical,,,eb49456377a46621,2026-12-01
-llama-3.1-estllm-70b-instruct-0826,tartuNLP/Llama-3.1-EstLLM-70B-Instruct-0826,original,chat_template.jinja,reference,,,eb49456377a46621,2026-12-01
-llama-3.1-estllm-70b-instruct-0826,Dr-sdr/Llama-3.1-EstLLM-70B-Instruct-0826-GGUF,gguf,Llama-3.1-EstLLM-70B-Instruct-0826.gguf,identical,,,eb49456377a46621,2026-12-01
 amalia-9b-0626,amalia-llm/AMALIA-9B-0626-DPO,original,chat_template.jinja,reference,,,7a1628443dc1b30f,2026-12-01
 amalia-9b-0626,layerx-labs/AMALIA-9B-0626-DPO-GGUF,gguf,AMALIA-9B-0626-DPO-Q4_K_S.gguf,differs,diff: data/template_diffs/layerx-labs__AMALIA-9B-0626-DPO-GGUF.diff,,e8a6eae185c01e34,2026-12-01
 amalia-9b-0626,duarteocarmo/AMALIA-9B-0626-DPO-GGUF,gguf,AMALIA-9B-0626-DPO-Q2_K.gguf,differs,diff: data/template_diffs/duarteocarmo__AMALIA-9B-0626-DPO-GGUF.diff,,e8a6eae185c01e34,2026-12-01
@@ -1336,10 +1324,6 @@ aion-1.0-instruct-2.3b,AtomicChat/Aion-1.0-Instruct-2.3B-GGUF,gguf,Aion-1.0-Inst
 aion-1.0-instruct-2.3b,harsh8001/Aion-1.0-Instruct-2.3B-gguf,gguf,microsoft-Aion-1.0-Instruct-2.3B-Q4_K_M.gguf,identical,,content condition;date or time,2fe3a5e2b53b6e6d,2026-12-01
 aion-1.0-instruct-2.3b,oscarwest1/Aion-1.0-Instruct-2.3B-Q6_K-GGUF,gguf,Aion-1.0-Instruct-2.3B-Q6_K.gguf,identical,,content condition;date or time,2fe3a5e2b53b6e6d,2026-12-01
 aion-1.0-instruct-2.3b,timmyboy26/aion-1.0-instruct-2.3b-q4_0-gguf,gguf,Aion-1.0-Instruct-2.3B-Q4_0.gguf,identical,,content condition;date or time,2fe3a5e2b53b6e6d,2026-12-01
-kolibri-1.1,Aleph-Alpha/Kolibri-1.1,original,tokenizer_config.json,reference,,content condition;long string literal,d068b053361e2a8c,2026-12-01
-kolibri-1.1,Aleph-Alpha/Kolibri-1.1-GGUF,gguf,Kolibri-1.1-IQ1_M-GSQ-RCO-1.75bpw.gguf,identical,,content condition;long string literal,d068b053361e2a8c,2026-12-01
-kolibri-1.1,Xylolabs/Kolibri-1.1-GGUF,gguf,Kolibri-1.1-Q5_K_M-00001-of-00002.gguf,identical,,content condition;long string literal,d068b053361e2a8c,2026-12-01
-kolibri-1.1,Harsha001/Kolibri-1.1-ROCmFPX,gguf,Kolibri-1.1-Q4_0_ROCMFP4_STRIX.gguf,identical,,content condition;long string literal,d068b053361e2a8c,2026-12-01
 cvetka-r1-27b,cjvt/Cvetka-R1-27B,original,chat_template.jinja,reference,,,f7893a7ae2800f77,2026-12-01
 cvetka-r1-27b,Bexx1107/Cvetka-R1-27B-GGUF,gguf,cvetka-r1-27b-Q4_K_M.gguf,identical,,,f7893a7ae2800f77,2026-12-01
 ernie-5.5-flash-preview,baidu/ERNIE-5.5-Flash-Preview,original,,not checked,no chat template in the repo,,,2026-12-01
@@ -1358,3 +1342,45 @@ raon-1-mini,DFveloper/Raon-1-mini-nvfp4-gguf,gguf,raon-1-mini-NVFP4.gguf,identic
 raon-1-mini,DFveloper/Raon-1-mini-16GB-gguf,gguf,Raon-1-mini-16GB-KLD-selected.gguf,identical,,content condition,244bee8665faf0b8,2026-12-01
 raon-1-mini,Me-Daniel/Raon-1-mini-11GB-GGUF,gguf,Raon-1-mini-IQ2_XXS.gguf,identical,,content condition,244bee8665faf0b8,2026-12-01
 raon-1-mini,FP8Enjoyer/Raon-1-mini-IQ4_NL-GGUF,gguf,Raon-1-mini.gguf,identical,,content condition,244bee8665faf0b8,2026-12-01
+prelude-9b-base,openeurollm/prelude-base,original,,not checked,no chat template in the repo,,,2026-12-03
+prelude-9b-base,mradermacher/prelude-base-i1-GGUF,gguf,prelude-base.i1-IQ1_S.gguf,not checked,no chat template in the build,,,2026-12-03
+prelude-9b-base,mradermacher/prelude-base-GGUF,gguf,prelude-base.Q2_K.gguf,not checked,no chat template in the build,,,2026-12-03
+ergo,Amazon-FMR/Ergo,original,chat_template.jinja,reference,,content condition,9fd841da3ce73ee6,2026-12-03
+ergo,antirez/ergo-gguf,gguf,Ergo-IQ2_XXS-Q2_K.gguf,identical,,content condition,9fd841da3ce73ee6,2026-12-03
+ergo,Firworks/Ergo-IQ2_S-GGUF,gguf,Ergo-IQ2_S-00001-of-00009.gguf,identical,,content condition,9fd841da3ce73ee6,2026-12-03
+ergo,magnitudedev/Ergo-GGUF,gguf,Ergo-DSpark-BF16.gguf,not checked,no chat template in the build,,,2026-12-03
+ergo,Volko76/ergo-gguf,gguf,Ergo-IQ2_XXS-Q2_K.gguf,identical,,content condition,9fd841da3ce73ee6,2026-12-03
+ergo,jelegend/AMZN-Ergo-Research,gguf,Ergo-Abliterated-v1-LoRA-F32.gguf,not checked,no chat template in the build,,,2026-12-03
+flint-v1.1,RecursiveSI/flint-v1.1,original,chat_template.jinja,reference,,,6462adcde1788939,2026-12-03
+flint-v1.1,lmstudio-community/flint-v1.1-MLX-8bit,mlx,chat_template.jinja,identical,,,6462adcde1788939,2026-12-03
+flint-v1.1,lmstudio-community/flint-v1.1-MLX-4bit,mlx,chat_template.jinja,identical,,,6462adcde1788939,2026-12-03
+flint-v1.1,ggml-org/Flint-v1.1-GGUF,gguf,Flint-v1.1-NVFP4.gguf,identical,,,6462adcde1788939,2026-12-03
+flint-v1.1,webmp3/Sakura-Flint-v1.1-GGUF,gguf,Sakura-Flint-v1.1-Q4_K_M.gguf,identical,,,6462adcde1788939,2026-12-03
+flint-v1.1,unsloth/flint-v1.1-GGUF,gguf,BF16/flint-v1.1-BF16-00001-of-00003.gguf,identical,,,6462adcde1788939,2026-12-03
+flint-v1.1,prithivMLmods/flint-v1.1-GGUF,gguf,flint-v1.1.IQ4_XS.gguf,identical,,,6462adcde1788939,2026-12-03
+flint-v1.1,AtomicChat/Flint-v1.1-GGUF,gguf,Flint-v1.1-AD-IQ1_M.gguf,identical,,,6462adcde1788939,2026-12-03
+flint-v1.1,lmstudio-community/flint-v1.1-GGUF,gguf,flint-v1.1-Q4_K_M.gguf,identical,,,6462adcde1788939,2026-12-03
+flint-v1.1,IsValorum/Flint-v1.1-APEX-I-MiniPlus-V2.1-GGUF,gguf,Flint-v1.1-APEX-I-MiniPlus-V2.1.gguf,identical,,,6462adcde1788939,2026-12-03
+flint-v1.1,IsValorum/Flint-v1.1-APEX-I-NanoPlus-V2.1-GGUF,gguf,Flint-v1.1-APEX-I-NanoPlus-V2.1.gguf,identical,,,6462adcde1788939,2026-12-03
+flint-v1.1,bartowski/flint-v1.1-GGUF,gguf,flint-v1.1-IQ2_XXS.gguf,identical,,,6462adcde1788939,2026-12-03
+flint-v1.1,Xylolabs/flint-v1.1-GGUF,gguf,flint-v1.1-Q2_K.gguf,identical,,,6462adcde1788939,2026-12-03
+flint-v1.1,mradermacher/flint-v1.1-GGUF,gguf,flint-v1.1.Q2_K.gguf,identical,,,6462adcde1788939,2026-12-03
+kolibri-1,Aleph-Alpha/Bienenelfe-1,original,tokenizer_config.json,reference,,content condition;long string literal,c9b779ae1101b2b8,2026-12-03
+kolibri-1,here-be-dragons-ai/Kolibri-1-MLX-3bit,mlx,chat_template.jinja,equivalent,diff: data/template_diffs/here-be-dragons-ai__Kolibri-1-MLX-3bit.diff,content condition;long string literal,d068b053361e2a8c,2026-12-03
+kolibri-1,Hob-forge/Kolibri-1-GGUF,gguf,Kolibri-1-Q2_K.gguf,equivalent,diff: data/template_diffs/Hob-forge__Kolibri-1-GGUF.diff,content condition;long string literal,d068b053361e2a8c,2026-12-03
+kolibri-1,mudler/Kolibri-1-APEX-GGUF,gguf,Kolibri-1-APEX-I-Micro.gguf,identical,,content condition;long string literal,c9b779ae1101b2b8,2026-12-03
+kolibri-1,webmp3/Sakura-MicroQuality-Kolibri-1-GGUF,gguf,Sakura-Kolibri-1-IQ2_XS-20.94GiB.gguf,equivalent,diff: data/template_diffs/webmp3__Sakura-MicroQuality-Kolibri-1-GGUF.diff,content condition;long string literal,d068b053361e2a8c,2026-12-03
+kolibri-1,Myric/Kolibri-1-APEX-GGUF,gguf,Kolibri-1-APEX-2.4bpw.gguf,equivalent,diff: data/template_diffs/Myric__Kolibri-1-APEX-GGUF.diff,content condition;long string literal,d068b053361e2a8c,2026-12-03
+kolibri-1,aparusel/ds4-kolibri-1-gguf,gguf,Kolibri-1-Q2.gguf,equivalent,diff: data/template_diffs/aparusel__ds4-kolibri-1-gguf.diff,content condition;long string literal,d068b053361e2a8c,2026-12-03
+kolibri-1,webmp3/Sakura-MicroQuality-Kolibri-1-365E-GGUF,gguf,Sakura-Kolibri-1-365E-IQ2_XS-19.99GiB.gguf,equivalent,diff: data/template_diffs/webmp3__Sakura-MicroQuality-Kolibri-1-365E-GGUF.diff,content condition;long string literal,d068b053361e2a8c,2026-12-03
+kolibri-1,Prompt48/Kolibri-1-GGUF,gguf,Q8_0/Kolibri-1-Q8_0-00001-of-00002.gguf,equivalent,diff: data/template_diffs/Prompt48__Kolibri-1-GGUF.diff,content condition;long string literal,d068b053361e2a8c,2026-12-03
+kolibri-1,explodingyesyes/Kolibri1-Q5_K_Mixed-GGUF,gguf,Kolibri-1-Q5_K_M-custom.gguf,identical,,content condition;long string literal,c9b779ae1101b2b8,2026-12-03
+kolibri-1.1,Aleph-Alpha/Bienenelfe-1.1,original,tokenizer_config.json,reference,,content condition;long string literal,d068b053361e2a8c,2026-12-03
+kolibri-1.1,Aleph-Alpha/Bienenelfe-1.1-GGUF,gguf,Kolibri-1.1-IQ1_M-GSQ-RCO-1.75bpw.gguf,identical,,content condition;long string literal,d068b053361e2a8c,2026-12-03
+kolibri-1.1,Xylolabs/Kolibri-1.1-GGUF,gguf,Kolibri-1.1-Q5_K_M-00001-of-00002.gguf,identical,,content condition;long string literal,d068b053361e2a8c,2026-12-03
+kolibri-1.1,Harsha001/Kolibri-1.1-ROCmFPX,gguf,Kolibri-1.1-Q4_0_ROCMFP4_STRIX.gguf,identical,,content condition;long string literal,d068b053361e2a8c,2026-12-03
+llama-3.1-estllm-70b-instruct-1126,tartuNLP/Llama-3.1-EstLLM-70B-Instruct-1126,original,chat_template.jinja,reference,,,eb49456377a46621,2026-12-03
+llama-3.1-estllm-70b-instruct-1126,mradermacher/Llama-3.1-EstLLM-70B-Instruct-1126-GGUF,gguf,Llama-3.1-EstLLM-70B-Instruct-1126.Q2_K.gguf,identical,,,eb49456377a46621,2026-12-03
+llama-3.1-estllm-70b-instruct-1126,mradermacher/Llama-3.1-EstLLM-70B-Instruct-1126-i1-GGUF,gguf,Llama-3.1-EstLLM-70B-Instruct-1126.i1-IQ2_M.gguf,identical,,,eb49456377a46621,2026-12-03
+embla-1.1,sevren-ai/Embla1-1-4bit,original,chat_template.jinja,reference,,content condition;long string literal,c781bee9460996bd,2026-12-03
+embla-1.1,sevren-ai/Embla1-1-4bit,mlx,chat_template.jinja,identical,,content condition;long string literal,c781bee9460996bd,2026-12-03

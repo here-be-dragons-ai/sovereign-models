@@ -2,10 +2,10 @@
  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
  "bomFormat": "CycloneDX",
  "specVersion": "1.6",
- "serialNumber": "urn:uuid:a5a5bab9-27c8-58ca-96c7-9aada7c21f6e",
+ "serialNumber": "urn:uuid:2931a948-d89b-5b92-83a8-08f9b7b7c2ec",
  "version": 1,
  "metadata": {
-  "timestamp": "2026-12-01T00:00:00Z",
+  "timestamp": "2026-12-03T00:00:00Z",
   "component": {
    "type": "data",
    "bom-ref": "sovereign-models-scorecard",
@@ -19,7 +19,7 @@
     ]
    },
    "name": "sovereign-models-scorecard",
-   "version": "2026-12-01",
+   "version": "2026-12-03",
    "description": "Open-weight language models rated on sovereignty from a European point of view: provider and control, origin of the weights, licence, training data and compute. Tiers are computed by rules; every fact has a source.",
    "licenses": [
     {
@@ -4792,6 +4792,258 @@
   },
   {
    "type": "machine-learning-model",
+   "bom-ref": "model:prelude-9b-base",
+   "supplier": {
+    "name": "OpenEuroLLM consortium (coordinated by Charles University; co-led by AMD Silo AI)",
+    "address": {
+     "country": "CZ"
+    }
+   },
+   "manufacturer": {
+    "name": "OpenEuroLLM consortium (coordinated by Charles University; co-led by AMD Silo AI)",
+    "address": {
+     "country": "CZ"
+    }
+   },
+   "group": "openeurollm",
+   "name": "prelude-base",
+   "version": "e0166e2f7bfdf83eec5c46f8004dd65c30003bb8",
+   "description": "Prelude 9B Base by OpenEuroLLM consortium (coordinated by Charles University; co-led by AMD Silo AI) (CZ). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/openeurollm/prelude-base@e0166e2f7bfdf83eec5c46f8004dd65c30003bb8",
+   "pedigree": {
+    "notes": "Origin of the weights: scratch"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/openeurollm/prelude-base/tree/e0166e2f7bfdf83eec5c46f8004dd65c30003bb8",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-03"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/openeurollm/prelude-base/blob/e0166e2f7bfdf83eec5c46f8004dd65c30003bb8/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: not listed (list last updated 2026-10-07) [issuer: official; checked: yes; scope: provider; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://www.mff.cuni.cz/en/public/news/charles-university-as-the-main-coordinator-of-the-openeurollm-project",
+     "comment": "control: Charles University main coordinator of the EU-funded OpenEuroLLM consortium [issuer: provider; checked: yes; scope: provider; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261011055532/https://www.mff.cuni.cz/en/public/news/charles-university-as-the-main-coordinator-of-the-openeurollm-project]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/openeurollm/prelude-base",
+     "comment": "provider_id: Developed by: OpenEuroLLM; first of a model family series [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203184125/https://huggingface.co/openeurollm/prelude-base]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/openeurollm/prelude-base/blob/main/figures/Prelude-9b-Public_Summary_of_Training_Content_for_GeneralPurpose_AI_models.docx.pdf",
+     "comment": "provider_id: AI Act summary: Provider OpenEuroLLM consortium, authorised representative Jan Hajič [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203184126/https://huggingface.co/openeurollm/prelude-base/blob/main/figures/Prelude-9b-Public_Summary_of_Training_Content_for_GeneralPurpose_AI_models.docx.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/openeurollm/prelude-base/blob/main/figures/Prelude-9b-Public_Summary_of_Training_Content_for_GeneralPurpose_AI_models.docx.pdf",
+     "comment": "origin: Model dependencies: N/A [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203184126/https://huggingface.co/openeurollm/prelude-base/blob/main/figures/Prelude-9b-Public_Summary_of_Training_Content_for_GeneralPurpose_AI_models.docx.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/openeurollm/prelude-base",
+     "comment": "license_class: license: apache-2.0; 'It is shared under the Apache 2 licence'; no gate [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203184125/https://huggingface.co/openeurollm/prelude-base]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://openeurollm.eu/blog/prelude-announcement",
+     "comment": "license_class: model, checkpoints, data, code, logs and scores, all under Apache 2.0 [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203173510/https://openeurollm.eu/blog/prelude-announcement]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/openeurollm/prelude-base",
+     "comment": "terms_can_change: Apache-2.0; no use policy [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203184125/https://huggingface.co/openeurollm/prelude-base]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/openeurollm/prelude-base",
+     "comment": "data: datasets with token counts (DCLM 3.5T, Nemotron-CC 2.5T, FinePDFs 1.3T, HPLT 3.0 980B, MultiSynt/MT 811B, ...); 80% English, math and code; annealing data still being packed [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203184125/https://huggingface.co/openeurollm/prelude-base]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/openeurollm/prelude-base/blob/main/figures/Prelude-9b-Public_Summary_of_Training_Content_for_GeneralPurpose_AI_models.docx.pdf",
+     "comment": "data: AI Act summary lists the same datasets with token counts; 10 trillion tokens [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203184126/https://huggingface.co/openeurollm/prelude-base/blob/main/figures/Prelude-9b-Public_Summary_of_Training_Content_for_GeneralPurpose_AI_models.docx.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/openeurollm/prelude-base",
+     "comment": "compute: 256 nodes / 1024 GPUs, Leonardo (CINECA) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203184125/https://huggingface.co/openeurollm/prelude-base]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://openeurollm.eu/blog/prelude-announcement",
+     "comment": "compute: trained on the European supercomputer Leonardo (CINECA) with 1,024 GPUs on approximately 10 trillion tokens [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203173510/https://openeurollm.eu/blog/prelude-announcement]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/openeurollm/prelude-base",
+     "comment": "training_hardware: 1,024 GPUs on Leonardo (CINECA), whose Booster partition runs NVIDIA GPUs; the card does not name the type [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203184125/https://huggingface.co/openeurollm/prelude-base]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/openeurollm/prelude-base",
+     "comment": "recipe: base model, intermediate checkpoints, training data (pre-annealing), training configuration, code (oellm-autoexp), W&B logs and evaluation results published [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203184125/https://huggingface.co/openeurollm/prelude-base]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/openeurollm/prelude-base",
+     "comment": "languages: 35 languages listed on the card; 41 language/script codes in the data mix [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203184125/https://huggingface.co/openeurollm/prelude-base]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/openeurollm/prelude-base/blob/main/figures/Prelude-9b-Public_Summary_of_Training_Content_for_GeneralPurpose_AI_models.docx.pdf",
+     "comment": "ai_act_summary: Public summary in the Commission template, last update 2 December 2026 [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203184126/https://huggingface.co/openeurollm/prelude-base/blob/main/figures/Prelude-9b-Public_Summary_of_Training_Content_for_GeneralPurpose_AI_models.docx.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/openeurollm/prelude-base/blob/main/figures/Prelude-9b-Public_Summary_of_Training_Content_for_GeneralPurpose_AI_models.docx.pdf",
+     "comment": "teacher_status: 2.5 synthetic data: Tower+ 9B, OpusMT models and HPLT models [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203184126/https://huggingface.co/openeurollm/prelude-base/blob/main/figures/Prelude-9b-Public_Summary_of_Training_Content_for_GeneralPurpose_AI_models.docx.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/openeurollm/prelude-base/blob/main/figures/Prelude-9b-Public_Summary_of_Training_Content_for_GeneralPurpose_AI_models.docx.pdf",
+     "comment": "teacher:Tower+ 9B: Tower+ 9B model: https://huggingface.co/Unbabel/Tower-Plus-9B (synthetic translations) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203184126/https://huggingface.co/openeurollm/prelude-base/blob/main/figures/Prelude-9b-Public_Summary_of_Training_Content_for_GeneralPurpose_AI_models.docx.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/openeurollm/prelude-base/blob/main/figures/Prelude-9b-Public_Summary_of_Training_Content_for_GeneralPurpose_AI_models.docx.pdf",
+     "comment": "teacher:OpusMT and HPLT translation models: OpusMT models and HPLT models (nemotron-cc-translated) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203184126/https://huggingface.co/openeurollm/prelude-base/blob/main/figures/Prelude-9b-Public_Summary_of_Training_Content_for_GeneralPurpose_AI_models.docx.pdf]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "modelArchitecture": "qwen3"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "A"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "prelude-9b-base"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "Prelude 9B Base"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "Prelude"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "OpenEuroLLM consortium (coordinated by Charles University; co-led by AMD Silo AI)"
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "CZ"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "eu"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "independent"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "scratch"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "osi"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "apache-2.0"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "documented"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "eu"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "yes"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "full"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "european"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "nvidia"
+    },
+    {
+     "name": "sovereign-models:languages",
+     "value": "en;es;fr;de;pt;it;pl;el;nl;tr;ro;hu;uk;cs;sv;bg;fi;ca;hr;sk;da;lt;bs;sl;nb;sr;sq;lv;mk;is;mt;gl;eu;et;ga;nn"
+    },
+    {
+     "name": "sovereign-models:eu_languages",
+     "value": "24"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-03"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-03"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Tower+ 9B (pretraining, european): machine translation for the MultiSynt synthetic data"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "OpusMT and HPLT translation models (pretraining, european): machine translation (nemotron-cc-translated)"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
    "bom-ref": "model:salamandra-7b",
    "supplier": {
     "name": "Barcelona Supercomputing Center (BSC)",
@@ -6444,9 +6696,9 @@
     }
    },
    "group": "Aleph-Alpha",
-   "name": "Kolibri-1",
-   "version": "59859a13334b0de9ba328799db7ea49f5161f460",
-   "description": "Kolibri 1 by Aleph Alpha (DE). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "name": "Bienenelfe-1",
+   "version": "deb4690352c32cea6d8e6c8d95a19b9330ee17a0",
+   "description": "Bienenelfe 1 by Aleph Alpha (DE). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
    "licenses": [
     {
      "license": {
@@ -6454,19 +6706,19 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/Aleph-Alpha/Kolibri-1@59859a13334b0de9ba328799db7ea49f5161f460",
+   "purl": "pkg:huggingface/Aleph-Alpha/Bienenelfe-1@deb4690352c32cea6d8e6c8d95a19b9330ee17a0",
    "pedigree": {
     "notes": "Origin of the weights: scratch"
    },
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1/tree/59859a13334b0de9ba328799db7ea49f5161f460",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
+     "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/tree/deb4690352c32cea6d8e6c8d95a19b9330ee17a0",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-03"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1/blob/59859a13334b0de9ba328799db7ea49f5161f460/README.md"
+     "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/deb4690352c32cea6d8e6c8d95a19b9330ee17a0/README.md"
     },
     {
      "type": "evidence",
@@ -6580,11 +6832,11 @@
     },
     {
      "name": "sovereign-models:name",
-     "value": "Kolibri 1"
+     "value": "Bienenelfe 1"
     },
     {
      "name": "sovereign-models:family",
-     "value": "Kolibri 1"
+     "value": "Bienenelfe 1 (formerly Kolibri 1)"
     },
     {
      "name": "sovereign-models:provider",
@@ -6668,7 +6920,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-12-01"
+     "value": "2026-12-03"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -6728,9 +6980,9 @@
     }
    },
    "group": "Aleph-Alpha",
-   "name": "Kolibri-1.1",
-   "version": "bfc33150d363f55a86cd4f0f7f79711deb9e0361",
-   "description": "Kolibri 1.1 by Aleph Alpha (DE). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "name": "Bienenelfe-1.1",
+   "version": "bedf8f6910453e42025b63ce207366ecd13b8609",
+   "description": "Bienenelfe 1.1 by Aleph Alpha (DE). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
    "licenses": [
     {
      "license": {
@@ -6738,12 +6990,12 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/Aleph-Alpha/Kolibri-1.1@bfc33150d363f55a86cd4f0f7f79711deb9e0361",
+   "purl": "pkg:huggingface/Aleph-Alpha/Bienenelfe-1.1@bedf8f6910453e42025b63ce207366ecd13b8609",
    "pedigree": {
     "ancestors": [
      {
       "type": "machine-learning-model",
-      "name": "Kolibri 1 (mid-training checkpoint)"
+      "name": "Bienenelfe 1 (formerly Kolibri 1) (mid-training checkpoint)"
      }
     ],
     "notes": "Origin of the weights: continued-own"
@@ -6751,12 +7003,12 @@
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1.1/tree/bfc33150d363f55a86cd4f0f7f79711deb9e0361",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
+     "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/tree/bedf8f6910453e42025b63ce207366ecd13b8609",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-03"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1.1/blob/bfc33150d363f55a86cd4f0f7f79711deb9e0361/README.md"
+     "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md"
     },
     {
      "type": "evidence",
@@ -6935,11 +7187,11 @@
     },
     {
      "name": "sovereign-models:name",
-     "value": "Kolibri 1.1"
+     "value": "Bienenelfe 1.1"
     },
     {
      "name": "sovereign-models:family",
-     "value": "Kolibri 1.1"
+     "value": "Bienenelfe 1.1 (formerly Kolibri 1.1)"
     },
     {
      "name": "sovereign-models:provider",
@@ -6967,7 +7219,7 @@
     },
     {
      "name": "sovereign-models:base_model",
-     "value": "Kolibri 1 (mid-training checkpoint)"
+     "value": "Bienenelfe 1 (formerly Kolibri 1) (mid-training checkpoint)"
     },
     {
      "name": "sovereign-models:license_class",
@@ -7023,7 +7275,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-12-01"
+     "value": "2026-12-03"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -11051,7 +11303,7 @@
     {
      "type": "evidence",
      "url": "https://www.proff.dk/firma/sevren-aps/k%C3%B8benhavn-%C3%B8/internetdesign-og-programmering/0RT1HCI0C2C",
-     "comment": "notes: business directory with CVR data: Sevren ApS, CVR 46704576, start date 13.08.2026, Øster Allé 56, 2100 København Ø; founder (stifter) Monthio ApS; director Mads Aarup Pedersen; legal owners not shown without a subscription [issuer: community; checked: yes; scope: provider; retrieved: 2026-11-21]"
+     "comment": "notes: business directory with CVR data: Sevren ApS, CVR 46704576, start date 13.08.2026, Øster Allé 56, 2100 København Ø; founder (stifter) Monthio ApS; director Mads Aarup Pedersen; legal owners not shown without a subscription [issuer: community; checked: yes; scope: provider; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261203184606/https://www.proff.dk/firma/sevren-aps/k%C3%B8benhavn-%C3%B8/internetdesign-og-programmering/0RT1HCI0C2C]"
     },
     {
      "type": "evidence",
@@ -11147,6 +11399,21 @@
      "type": "evidence",
      "url": "https://sevren.ai/blog/embla-1",
      "comment": "teacher:gpt-oss-120b: Another 200 steps add knowledge questions judged by gpt-oss-120b [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121212617/https://sevren.ai/blog/embla-1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/sevren-ai/Embla1-1-4bit",
+     "comment": "license_class: License: MIT (Embla 1.1 4-bit repo) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203190917/https://huggingface.co/sevren-ai/Embla1-1-4bit]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/blog/embla-1-1",
+     "comment": "teacher:Unnamed open model (Embla 1.1 environments): an open model generates each synthetic environment's tool schemas, SQLite world, tasks and verifier [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203191056/https://sevren.ai/blog/embla-1-1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/blog/embla-1-1",
+     "comment": "teacher:gpt-oss-120b: The simulated user (as in τ²-bench) and the judge are gpt-oss-120b (Embla 1.1) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203191056/https://sevren.ai/blog/embla-1-1]"
     }
    ],
    "modelCard": {
@@ -11250,7 +11517,7 @@
     },
     {
      "name": "sovereign-models:last_reviewed",
-     "value": "2026-11-21"
+     "value": "2026-12-03"
     },
     {
      "name": "sovereign-models:flag",
@@ -11279,6 +11546,334 @@
     {
      "name": "sovereign-models:teacher",
      "value": "gpt-oss-120b (judge, foreign): judging knowledge questions in GRPO (+1 correct, 0 abstain, -1 wrong)"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Unnamed open model (Embla 1.1 environments) (posttraining, unknown): generated tool schemas, SQLite worlds, tasks and verifiers of 68 synthetic RL environments for Embla 1.1"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "model:embla-1.1",
+   "supplier": {
+    "name": "Sevren",
+    "address": {
+     "country": "DK"
+    }
+   },
+   "manufacturer": {
+    "name": "Sevren",
+    "address": {
+     "country": "DK"
+    }
+   },
+   "group": "sevren-ai",
+   "name": "Embla1-1-4bit",
+   "version": "02539e5c056212ef570d76fc4bd8edb940e235e7",
+   "description": "Embla 1.1 by Sevren (DK). Tier C: European provider, but a non-European base model or a custom licence",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/sevren-ai/Embla1-1-4bit@02539e5c056212ef570d76fc4bd8edb940e235e7",
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "name": "Qwen3.5-35B-A3B-Base (Alibaba, CN): embeddings and output head start from its top principal components"
+     }
+    ],
+    "notes": "Origin of the weights: continued-foreign"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/sevren-ai/Embla1-1-4bit/tree/02539e5c056212ef570d76fc4bd8edb940e235e7",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-03"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/sevren-ai/Embla1-1-4bit/blob/02539e5c056212ef570d76fc4bd8edb940e235e7/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: not listed (list last updated 2026-10-07; read 2026-11-21) [issuer: official; checked: yes; scope: provider; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/privacy.html",
+     "comment": "notes: 'The data controller for this website is Sevren ApS, Copenhagen, Denmark'; footer: 'Copenhagen, Denmark · © 2026 Sevren · CVR 46704576' [issuer: provider; checked: yes; scope: provider; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121212717/https://sevren.ai/privacy.html]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/news.html",
+     "comment": "notes: launch press release 2026-08-26: built on research at the Danish fintech Monthio; 'Sevren will operate as an independent AI lab while maintaining close ties with Monthio'; named backers from Danish industry and international finance; internal tests on DCAI's Gefion supercomputer [issuer: provider; checked: yes; scope: provider; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121212647/https://sevren.ai/news.html]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://www.proff.dk/firma/sevren-aps/k%C3%B8benhavn-%C3%B8/internetdesign-og-programmering/0RT1HCI0C2C",
+     "comment": "notes: business directory with CVR data: Sevren ApS, CVR 46704576, start date 13.08.2026, Øster Allé 56, 2100 København Ø; founder (stifter) Monthio ApS; director Mads Aarup Pedersen; legal owners not shown without a subscription [issuer: community; checked: yes; scope: provider; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261203184606/https://www.proff.dk/firma/sevren-aps/k%C3%B8benhavn-%C3%B8/internetdesign-og-programmering/0RT1HCI0C2C]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/sevren-ai/Embla1-bf16",
+     "comment": "provider_id: 'Embla 1 (sevren.ai) is a mixture-of-experts language model designed for phones'; LICENSE: Copyright (c) 2026 Sevren ApS [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121210953/https://huggingface.co/sevren-ai/Embla1-bf16]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/blog/embla-1",
+     "comment": "origin: 'From the first step the model distils from Qwen3.5-35B-A3B-Base ... Its embeddings and output head start from the teacher's top principal components'; pre-trained on 1.4T tokens, then 20B tokens to 256K context [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121212617/https://sevren.ai/blog/embla-1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/",
+     "comment": "origin: 'reengineer the world's leading open-source models'; 'Sovereign by construction, on the way to sovereign by origin': 'models that start here rather than rebuilds of somebody else's models' are named as the destination [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121212542/https://sevren.ai/#welcome]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://oresundstartups.com/sevren-releases-embla-its-most-efficient-ai-model-that-runs-on-a-phone/",
+     "comment": "origin: 'Embla was trained from scratch' [review: relays Sevren's announcement; Sevren's own technical post describes distillation from Qwen3.5 and embeddings initialised from it, so this does not back the stored value] [issuer: press; checked: no; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121212404/https://oresundstartups.com/sevren-releases-embla-its-most-efficient-ai-model-that-runs-on-a-phone/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/sevren-ai/Embla1-bf16/blob/main/LICENSE",
+     "comment": "license_class: MIT License, Copyright (c) 2026 Sevren ApS; card metadata: license: mit [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121211032/https://huggingface.co/sevren-ai/Embla1-bf16/blob/main/LICENSE]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/blog/embla-1",
+     "comment": "data: category shares per pre-training phase and for SFT (web text, filtered and synthetic 50%/43%; code 19%; synthetic STEM, reasoning and QA 10%; math 9%/8%; PDFs 8%/14%; multilingual web 5%); no datasets named [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121212617/https://sevren.ai/blog/embla-1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://oresundstartups.com/sevren-releases-embla-its-most-efficient-ai-model-that-runs-on-a-phone/",
+     "comment": "compute: 'It was trained on 1.5 trillion tokens using the Gefion supercomputer, in Denmark's largest AI training project to date' (regional startup news site, following Sevren's announcement) [issuer: press; checked: yes; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121212404/https://oresundstartups.com/sevren-releases-embla-its-most-efficient-ai-model-that-runs-on-a-phone/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/blog/embla-1",
+     "comment": "compute: hardware only: 'trained it on 16 nodes of 8× H100'; no site or country named [issuer: provider; checked: no; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121212617/https://sevren.ai/blog/embla-1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/",
+     "comment": "compute: press list on the home page mentions Sevren's 'access to the Gefion supercomputer'; does not say Embla 1 was trained there [issuer: provider; checked: no; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121212542/https://sevren.ai/#welcome]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/blog/embla-1",
+     "comment": "training_hardware: 'trained it on 16 nodes of 8× H100' [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121212617/https://sevren.ai/blog/embla-1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/sevren-ai/Embla1-bf16",
+     "comment": "ai_act_summary: not stated (no AI Act training summary in the cards, the repos or on sevren.ai) [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121210953/https://huggingface.co/sevren-ai/Embla1-bf16]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/sevren-ai/Embla1-bf16",
+     "comment": "recipe: weights with reference model code; no training code or data (the embla-metal runtime is on GitHub) [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121210953/https://huggingface.co/sevren-ai/Embla1-bf16]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/blog/embla-1",
+     "comment": "languages: not named: card and post list no languages; 5% of pre-training is 'Multilingual web (10 European languages)' [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121212617/https://sevren.ai/blog/embla-1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/blog/embla-1",
+     "comment": "teacher_status: 'Every stage before GRPO distils from a larger model'; table of teachers per stage [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121212617/https://sevren.ai/blog/embla-1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/blog/embla-1",
+     "comment": "teacher:Qwen3.5-35B-A3B-Base: From the first step the model distils from Qwen3.5-35B-A3B-Base with 0.9 × KL on its top-256 logits plus 0.1 × cross-entropy [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121212617/https://sevren.ai/blog/embla-1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/blog/embla-1",
+     "comment": "teacher:Qwen3.5-35B-A3B: extend the context to 256K over 20B tokens with Qwen3.5-35B-A3B Instruct as teacher; SFT on 123B tokens with Qwen3.5-35B-A3B Instruct as teacher on assistant tokens [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121212617/https://sevren.ai/blog/embla-1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/blog/embla-1",
+     "comment": "teacher:Qwen3.8-27B: Qwen3.8-27B and Qwen3.5-35B-A3B score each answer token by token [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121212617/https://sevren.ai/blog/embla-1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/blog/embla-1",
+     "comment": "teacher:GRPO-trained Embla domain specialists: We run 300 steps with GRPO-trained specialists as teachers for four domains [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121212617/https://sevren.ai/blog/embla-1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/blog/embla-1",
+     "comment": "teacher:gpt-oss-120b: Another 200 steps add knowledge questions judged by gpt-oss-120b [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-21; snapshot: https://web.archive.org/web/20261121212617/https://sevren.ai/blog/embla-1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/blog/embla-1-1",
+     "comment": "origin: Embla 1.1 is forked from Embla 1's pretraining at 1.32T tokens; trained to 1.54T tokens, then SFT on 100B tokens, DPO and GRPO [issuer: provider; checked: yes; scope: model; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203191056/https://sevren.ai/blog/embla-1-1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/blog/embla-1-1",
+     "comment": "data: prompt pool by category (tool calling, abstention, instruction following, maths and STEM, structured outputs, web search); environments described; no datasets named [issuer: provider; checked: yes; scope: model; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203191056/https://sevren.ai/blog/embla-1-1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/sevren-ai/Embla1-1-4bit",
+     "comment": "license_class: License: MIT (Embla 1.1 4-bit repo) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203190917/https://huggingface.co/sevren-ai/Embla1-1-4bit]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/blog/embla-1-1",
+     "comment": "teacher:Unnamed open model (Embla 1.1 environments): an open model generates each synthetic environment's tool schemas, SQLite world, tasks and verifier [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203191056/https://sevren.ai/blog/embla-1-1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://sevren.ai/blog/embla-1-1",
+     "comment": "teacher:gpt-oss-120b: The simulated user (as in τ²-bench) and the judge are gpt-oss-120b (Embla 1.1) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203191056/https://sevren.ai/blog/embla-1-1]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "modelArchitecture": "embla"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "C"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "embla-1.1"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "Embla 1.1"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "Embla 1"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "Sevren"
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "DK"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "eu"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "independent"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "continued-foreign"
+    },
+    {
+     "name": "sovereign-models:base_model",
+     "value": "Qwen3.5-35B-A3B-Base (Alibaba, CN): embeddings and output head start from its top principal components"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "osi"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "mit"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "documented"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "eu"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "weights"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "foreign"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "nvidia"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-03"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-03"
+    },
+    {
+     "name": "sovereign-models:flag",
+     "value": "non-European base model"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Qwen3.5-35B-A3B-Base (pretraining, foreign): logit distillation from the first step (0.9 KL on its top-256 logits); embeddings and output head start from its top principal components"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Qwen3.5-35B-A3B (midtraining, foreign): teacher for the 20B-token extension to 256K context"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Qwen3.5-35B-A3B (posttraining, foreign): teacher on assistant tokens in SFT (123B tokens); token-level scoring in on-policy distillation"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Qwen3.8-27B (posttraining, foreign): token-level scoring of answers in on-policy distillation (100 steps)"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "GRPO-trained Embla domain specialists (posttraining, own): teachers in multi-teacher on-policy distillation (tool use, instruction following, math, abstention)"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "gpt-oss-120b (judge, foreign): judging knowledge questions in GRPO (+1 correct, 0 abstain, -1 wrong)"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Unnamed open model (Embla 1.1 environments) (posttraining, unknown): generated tool schemas, SQLite worlds, tasks and verifiers of 68 synthetic RL environments for Embla 1.1"
     }
    ]
   },
@@ -12719,7 +13314,7 @@
   },
   {
    "type": "machine-learning-model",
-   "bom-ref": "model:llama-3.1-estllm-70b-instruct-0826",
+   "bom-ref": "model:llama-3.1-estllm-70b-instruct-1126",
    "supplier": {
     "name": "University of Tartu (TartuNLP), with TalTech (TalTechNLP)",
     "address": {
@@ -12733,9 +13328,9 @@
     }
    },
    "group": "tartuNLP",
-   "name": "Llama-3.1-EstLLM-70B-Instruct-0826",
-   "version": "bfc6af20a636092d51e5131fa31d96c6f23ca716",
-   "description": "Llama 3.1 EstLLM 70B Instruct 0826 by University of Tartu (TartuNLP), with TalTech (TalTechNLP) (EE). Tier C: European provider, but a non-European base model or a custom licence",
+   "name": "Llama-3.1-EstLLM-70B-Instruct-1126",
+   "version": "87d10975e54773d0ccdfebf57dd4daf6f661b825",
+   "description": "Llama 3.1 EstLLM 70B Instruct 1126 by University of Tartu (TartuNLP), with TalTech (TalTechNLP) (EE). Tier C: European provider, but a non-European base model or a custom licence",
    "licenses": [
     {
      "license": {
@@ -12743,7 +13338,7 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/tartuNLP/Llama-3.1-EstLLM-70B-Instruct-0826@bfc6af20a636092d51e5131fa31d96c6f23ca716",
+   "purl": "pkg:huggingface/tartuNLP/Llama-3.1-EstLLM-70B-Instruct-1126@87d10975e54773d0ccdfebf57dd4daf6f661b825",
    "pedigree": {
     "ancestors": [
      {
@@ -12756,12 +13351,12 @@
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/tartuNLP/Llama-3.1-EstLLM-70B-Instruct-0826/tree/bfc6af20a636092d51e5131fa31d96c6f23ca716",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
+     "url": "https://huggingface.co/tartuNLP/Llama-3.1-EstLLM-70B-Instruct-1126/tree/87d10975e54773d0ccdfebf57dd4daf6f661b825",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-03"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/tartuNLP/Llama-3.1-EstLLM-70B-Instruct-0826/blob/bfc6af20a636092d51e5131fa31d96c6f23ca716/README.md"
+     "url": "https://huggingface.co/tartuNLP/Llama-3.1-EstLLM-70B-Instruct-1126/blob/87d10975e54773d0ccdfebf57dd4daf6f661b825/README.md"
     },
     {
      "type": "evidence",
@@ -12847,6 +13442,21 @@
      "type": "evidence",
      "url": "https://aial.ie/research/gpai-training-transparency/",
      "comment": "ai_act_summary: EstLLM / University of Tartu not listed [issuer: academic; checked: yes; scope: family; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20260923170646/https://aial.ie/research/gpai-training-transparency/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/tartuNLP/Llama-3.1-EstLLM-70B-Instruct-1126",
+     "comment": "provider_id: Developed by: TartuNLP and TalTechNLP research groups [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203191001/https://huggingface.co/tartuNLP/Llama-3.1-EstLLM-70B-Instruct-1126]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/tartuNLP/Llama-3.1-EstLLM-70B-Instruct-1126",
+     "comment": "origin: continuous pre-training starting from meta-llama/Llama-3.1-70B on approximately 60B tokens, which resulted in Llama-3.1-EstLLM-70B-0826, then supervised fine-tuning and direct preference optimization [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203191001/https://huggingface.co/tartuNLP/Llama-3.1-EstLLM-70B-Instruct-1126]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/tartuNLP/Llama-3.1-EstLLM-70B-Instruct-1126",
+     "comment": "license_class: License: Llama 3.1 Community License Agreement; LICENSE.txt and USE_POLICY.md in the repo [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203191001/https://huggingface.co/tartuNLP/Llama-3.1-EstLLM-70B-Instruct-1126]"
     }
    ],
    "modelCard": {
@@ -12866,11 +13476,11 @@
     },
     {
      "name": "sovereign-models:id",
-     "value": "llama-3.1-estllm-70b-instruct-0826"
+     "value": "llama-3.1-estllm-70b-instruct-1126"
     },
     {
      "name": "sovereign-models:name",
-     "value": "Llama 3.1 EstLLM 70B Instruct 0826"
+     "value": "Llama 3.1 EstLLM 70B Instruct 1126"
     },
     {
      "name": "sovereign-models:family",
@@ -12954,11 +13564,11 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-12-01"
+     "value": "2026-12-03"
     },
     {
      "name": "sovereign-models:last_reviewed",
-     "value": "2026-10-10"
+     "value": "2026-12-03"
     },
     {
      "name": "sovereign-models:flag",
@@ -16500,6 +17110,243 @@
   },
   {
    "type": "machine-learning-model",
+   "bom-ref": "model:ergo",
+   "supplier": {
+    "name": "Amazon (Frontier Model Research)",
+    "address": {
+     "country": "US"
+    }
+   },
+   "manufacturer": {
+    "name": "Amazon (Frontier Model Research)",
+    "address": {
+     "country": "US"
+    }
+   },
+   "group": "Amazon-FMR",
+   "name": "Ergo",
+   "version": "746d7568105afa62f08e88f7632cef007897e1be",
+   "description": "Amazon Ergo by Amazon (Frontier Model Research) (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "licenses": [
+    {
+     "license": {
+      "name": "amazon-ergo-open-weight-license (custom or additional terms)"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/Amazon-FMR/Ergo@746d7568105afa62f08e88f7632cef007897e1be",
+   "pedigree": {
+    "notes": "Origin of the weights: scratch"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo/tree/746d7568105afa62f08e88f7632cef007897e1be",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-03"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/746d7568105afa62f08e88f7632cef007897e1be/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: Amazon in the list of signatories (page last updated 25 November 2026) [issuer: official; checked: yes; scope: provider; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf",
+     "comment": "cop_signatory: Are you a Signatory to the Code of Practice ...? Yes [issuer: provider; checked: yes; scope: provider; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183800/https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf",
+     "comment": "notes: Provider: Amazon Media EU S.à r.l., Luxembourg; authorised representative N/A (provider established in the Union) [issuer: provider; checked: yes; scope: provider; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183800/https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo",
+     "comment": "provider_id: Developer: Amazon Frontier Model Research (FMR) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183717/https://huggingface.co/Amazon-FMR/Ergo]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf",
+     "comment": "origin: Model dependencies: N/A [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183800/https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+     "comment": "license_class: Amazon Ergo Open-Weights License: use must adhere to the Acceptable Use Policy attached as Exhibit A; Model-as-a-Service business above USD 20M revenue needs a separate agreement [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183841/https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo",
+     "comment": "license_class: license: other (amazon-ergo-open-weight-license); no gate [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183717/https://huggingface.co/Amazon-FMR/Ergo]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+     "comment": "terms_can_change: the AUP is attached as Exhibit A (dated December 1, 2026); no reference to later versions [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183841/https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf",
+     "comment": "data: categories only: public web data, licensed and private datasets (confidential), Amazonbot crawl, synthetic data; no datasets named [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183800/https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf",
+     "comment": "ai_act_summary: Public Summary of Training Content: Amazon Ergo, version 1.0, 29 November 2026 [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183800/https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo",
+     "comment": "recipe: weights in three precisions; no training code or data [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183717/https://huggingface.co/Amazon-FMR/Ergo]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo",
+     "comment": "languages: metadata: en; the AI Act summary calls the training data multilingual, covering a broad range of EU official languages [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183717/https://huggingface.co/Amazon-FMR/Ergo]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf",
+     "comment": "teacher_status: 2.5: synthetic data from own and third-party models, including Amazon Nova 2 Lite and Amazon Nova Premier [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183800/https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf",
+     "comment": "teacher:Amazon Nova 2 Lite, Amazon Nova Premier: Amazon generated synthetic data using its own and third-party general-purpose AI models, including Amazon Nova 2 Lite and Amazon Nova Premier [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183800/https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf",
+     "comment": "teacher:Unnamed third-party models: own and third-party general-purpose AI models; Amazon may use internal models or third-party models to generate or to augment training data [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183800/https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "modelArchitecture": "ergo"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "comparison"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "ergo"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "Amazon Ergo"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "Ergo"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "Amazon (Frontier Model Research)"
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "US"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "non-europe"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "independent"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "scratch"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "custom"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "amazon-ergo-open-weight-license"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "undisclosed"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "yes"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "yes"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "weights"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:languages",
+     "value": "en"
+    },
+    {
+     "name": "sovereign-models:eu_languages",
+     "value": "1"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-03"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-03"
+    },
+    {
+     "name": "sovereign-models:flag",
+     "value": "custom licence"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Amazon Nova 2 Lite, Amazon Nova Premier (posttraining, own): synthetic training data (AI Act summary 2.5; stage not stated)"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Unnamed third-party models (posttraining, unknown): synthetic or augmented training data (AI Act summary 2.5; not named)"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
    "bom-ref": "model:ernie-5.5-flash-base",
    "supplier": {
     "name": "Baidu, Inc. (ERNIE team)",
@@ -17622,6 +18469,218 @@
     {
      "name": "sovereign-models:flag",
      "value": "custom licence"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "model:flint-v1.1",
+   "supplier": {
+    "name": "Recursive (Recursive Superintelligence, Inc.)",
+    "address": {
+     "country": "US"
+    }
+   },
+   "manufacturer": {
+    "name": "Recursive (Recursive Superintelligence, Inc.)",
+    "address": {
+     "country": "US"
+    }
+   },
+   "group": "RecursiveSI",
+   "name": "flint-v1.1",
+   "version": "db1fdc0fbffecf3b1df4fa2b0d44b75e5237e469",
+   "description": "Flint 1.1 by Recursive (Recursive Superintelligence, Inc.) (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/RecursiveSI/flint-v1.1@db1fdc0fbffecf3b1df4fa2b0d44b75e5237e469",
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "name": "Flint (pretrained base)"
+     }
+    ],
+    "notes": "Origin of the weights: scratch"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/RecursiveSI/flint-v1.1/tree/db1fdc0fbffecf3b1df4fa2b0d44b75e5237e469",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-03"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/RecursiveSI/flint-v1.1/blob/db1fdc0fbffecf3b1df4fa2b0d44b75e5237e469/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+     "comment": "provider_id: Developer: Recursive [issuer: provider; checked: yes; scope: provider; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183956/https://huggingface.co/RecursiveSI/flint-v1.1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://www.recursive.com/updates/introducing-recursive-flint",
+     "comment": "notes: © 2026 Recursive Superintelligence, Inc. [issuer: provider; checked: yes; scope: provider; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261129040839/https://recursive.com/updates/introducing-recursive-flint]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://dealroom.co/companies/recursive-superintelligence/",
+     "comment": "notes: HQ London, Recursive Superintelligence Ltd registered 31 December 2025 (aggregator, not checked) [issuer: community; checked: no; scope: provider; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183629/https://dealroom.co/companies/recursive-superintelligence/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+     "comment": "provider_id: Developer: Recursive [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183956/https://huggingface.co/RecursiveSI/flint-v1.1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+     "comment": "origin: Flint 1.1 uses the same pretrained base model as Flint and is a newly post-trained model [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183956/https://huggingface.co/RecursiveSI/flint-v1.1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/RecursiveSI/flint",
+     "comment": "origin: Flint was trained from scratch through pretraining, mid-training, supervised fine-tuning, and reinforcement learning [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203175456/https://huggingface.co/RecursiveSI/flint]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+     "comment": "license_class: license: apache-2.0; hosted API terms are separate from the weight license; no gate [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183956/https://huggingface.co/RecursiveSI/flint-v1.1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/RecursiveSI/flint-v1.1/blob/main/LICENSE",
+     "comment": "license_class: Apache License 2.0 [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203184040/https://huggingface.co/RecursiveSI/flint-v1.1/blob/main/LICENSE]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/RecursiveSI/flint-v1.1/blob/main/LICENSE",
+     "comment": "terms_can_change: Apache-2.0; no use policy [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203184040/https://huggingface.co/RecursiveSI/flint-v1.1/blob/main/LICENSE]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/RecursiveSI/flint",
+     "comment": "data: Training includes text and code, instruction following, and agentic tasks; no datasets named [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203175456/https://huggingface.co/RecursiveSI/flint]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+     "comment": "recipe: BF16 weights, tokenizer, chat template and SGLang serving kit; no training code or data [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183956/https://huggingface.co/RecursiveSI/flint-v1.1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+     "comment": "languages: not named: the cards list no languages [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-03; snapshot: https://web.archive.org/web/20261203183956/https://huggingface.co/RecursiveSI/flint-v1.1]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "modelArchitecture": "flint"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "comparison"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "flint-v1.1"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "Flint 1.1"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "Flint"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "Recursive (Recursive Superintelligence, Inc.)"
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "US"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "non-europe"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "independent"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "scratch"
+    },
+    {
+     "name": "sovereign-models:base_model",
+     "value": "Flint (pretrained base)"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "osi"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "apache-2.0"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "undisclosed"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "weights"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-03"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-03"
     }
    ]
   },
@@ -29085,6 +30144,19 @@
   },
   {
    "type": "machine-learning-model",
+   "bom-ref": "teacher:amazon-nova-2-lite-amazon-nova-premier",
+   "name": "Amazon Nova 2 Lite, Amazon Nova Premier",
+   "scope": "excluded",
+   "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "teacher"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
    "bom-ref": "teacher:armorm",
    "name": "ArmoRM",
    "scope": "excluded",
@@ -30593,6 +31665,19 @@
   },
   {
    "type": "machine-learning-model",
+   "bom-ref": "teacher:opusmt-and-hplt-translation-models",
+   "name": "OpusMT and HPLT translation models",
+   "scope": "excluded",
+   "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "teacher"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
    "bom-ref": "teacher:pllum-12b-chat",
    "name": "PLLuM-12B-chat",
    "scope": "excluded",
@@ -31321,6 +32406,19 @@
   },
   {
    "type": "machine-learning-model",
+   "bom-ref": "teacher:tower-9b",
+   "name": "Tower+ 9B",
+   "scope": "excluded",
+   "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "teacher"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
    "bom-ref": "teacher:towerinstruct-mistral-7b-v0-2",
    "name": "TowerInstruct-Mistral-7B-v0.2",
    "scope": "excluded",
@@ -31388,6 +32486,19 @@
    "type": "machine-learning-model",
    "bom-ref": "teacher:unnamed-models-via-nemotron-cc-v2-synthetic-subsets",
    "name": "Unnamed models (via Nemotron-CC v2 synthetic subsets)",
+   "scope": "excluded",
+   "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "teacher"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "teacher:unnamed-open-model-embla-1-1-environments",
+   "name": "Unnamed open model (Embla 1.1 environments)",
    "scope": "excluded",
    "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
    "properties": [
@@ -31690,6 +32801,7 @@
     "model:oellm-9b-256k-sft",
     "model:olala-v1.0-mini",
     "model:pleias-rag-1b",
+    "model:prelude-9b-base",
     "model:salamandra-7b",
     "model:tildeopen-30b",
     "model:amalia-9b-0626",
@@ -31716,13 +32828,14 @@
     "model:comet-60b",
     "model:cvetka-r1-27b",
     "model:embla-1",
+    "model:embla-1.1",
     "model:eurollm1.5-9b-base",
     "model:gams3-12b-instruct",
     "model:gervasio-70b-ptpt",
     "model:holo4-35b-a3b",
     "model:latxa-3-122b-a10b",
     "model:latxa-3.1-70b-v2",
-    "model:llama-3.1-estllm-70b-instruct-0826",
+    "model:llama-3.1-estllm-70b-instruct-1126",
     "model:llama-krikri-8b-instruct-v1.5",
     "model:llama-pllum-70b-chat-2512",
     "model:mistral-large-4",
@@ -31737,11 +32850,13 @@
     "model:command-a-plus",
     "model:deepseek-v4-pro-0813",
     "model:deepseek-v4.1-flash",
+    "model:ergo",
     "model:ernie-5.5-flash-base",
     "model:ernie-5.5-flash-preview",
     "model:exaone-4.5-33b",
     "model:falcon-h1-34b",
     "model:falcon-h1r-7b",
+    "model:flint-v1.1",
     "model:gemma-4-26b-a4b",
     "model:gemma-4-31b",
     "model:glm-5.3",
@@ -31962,6 +33077,13 @@
    ]
   },
   {
+   "ref": "model:prelude-9b-base",
+   "dependsOn": [
+    "teacher:opusmt-and-hplt-translation-models",
+    "teacher:tower-9b"
+   ]
+  },
+  {
    "ref": "model:salamandra-7b",
    "dependsOn": [
     "teacher:gpt-via-openorca",
@@ -32149,7 +33271,19 @@
     "teacher:grpo-trained-embla-domain-specialists",
     "teacher:qwen3-5-35b-a3b",
     "teacher:qwen3-5-35b-a3b-base",
-    "teacher:qwen3-8-27b"
+    "teacher:qwen3-8-27b",
+    "teacher:unnamed-open-model-embla-1-1-environments"
+   ]
+  },
+  {
+   "ref": "model:embla-1.1",
+   "dependsOn": [
+    "teacher:gpt-oss-120b",
+    "teacher:grpo-trained-embla-domain-specialists",
+    "teacher:qwen3-5-35b-a3b",
+    "teacher:qwen3-5-35b-a3b-base",
+    "teacher:qwen3-8-27b",
+    "teacher:unnamed-open-model-embla-1-1-environments"
    ]
   },
   {
@@ -32186,7 +33320,7 @@
    "dependsOn": []
   },
   {
-   "ref": "model:llama-3.1-estllm-70b-instruct-0826",
+   "ref": "model:llama-3.1-estllm-70b-instruct-1126",
    "dependsOn": []
   },
   {
@@ -32287,6 +33421,13 @@
    ]
   },
   {
+   "ref": "model:ergo",
+   "dependsOn": [
+    "teacher:amazon-nova-2-lite-amazon-nova-premier",
+    "teacher:unnamed-third-party-models"
+   ]
+  },
+  {
    "ref": "model:ernie-5.5-flash-base",
    "dependsOn": []
   },
@@ -32304,6 +33445,10 @@
   },
   {
    "ref": "model:falcon-h1r-7b",
+   "dependsOn": []
+  },
+  {
+   "ref": "model:flint-v1.1",
    "dependsOn": []
   },
   {
@@ -32646,6 +33791,10 @@
   },
   {
    "ref": "teacher:alia-40b-instruct-2605-and-internal-alia-checkpoints",
+   "dependsOn": []
+  },
+  {
+   "ref": "teacher:amazon-nova-2-lite-amazon-nova-premier",
    "dependsOn": []
   },
   {
@@ -33113,6 +34262,10 @@
    "dependsOn": []
   },
   {
+   "ref": "teacher:opusmt-and-hplt-translation-models",
+   "dependsOn": []
+  },
+  {
    "ref": "teacher:pllum-12b-chat",
    "dependsOn": []
   },
@@ -33337,6 +34490,10 @@
    "dependsOn": []
   },
   {
+   "ref": "teacher:tower-9b",
+   "dependsOn": []
+  },
+  {
    "ref": "teacher:towerinstruct-mistral-7b-v0-2",
    "dependsOn": []
   },
@@ -33358,6 +34515,10 @@
   },
   {
    "ref": "teacher:unnamed-models-via-nemotron-cc-v2-synthetic-subsets",
+   "dependsOn": []
+  },
+  {
+   "ref": "teacher:unnamed-open-model-embla-1-1-environments",
    "dependsOn": []
   },
   {

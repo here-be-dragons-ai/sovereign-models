@@ -24,3 +24,6 @@ comet-60b,hermitdave/Comet-60B-LLM-MLX-rtn-4bit-grafted,4,RTN; LLM backbone with
 olala-v1.0-mini,OVHaiLLM/Olala-v1.0-mini-7A1B-MLX,5.76,"official; one repo with four folders: bf16 (16), q8 (8.56), q5e6 (5.76, experts 5-bit, rest 6-bit; the card's default) and q4e8 (5.75); needs the provider's mlx-engine fork (olala is not in upstream mlx-lm or mlx-vlm); chat templates sit in the folders, none at the repo root"
 embla-1,sevren-ai/Embla1-4bit,4,"official; the format the model was trained for (QAT, affine, group size 64); mlx-lm does not load the embla architecture, Sevren's embla-metal runtime does"
 raon-1-mini,KRAFTON/Raon-1-mini-mlx,4,"NVFP4 experts, MXFP8 head; needs the bundled raon_mlx_model.py or mlx-lm"
+flint-v1.1,lmstudio-community/flint-v1.1-MLX-8bit,8,
+flint-v1.1,lmstudio-community/flint-v1.1-MLX-4bit,4,
+embla-1.1,sevren-ai/Embla1-1-4bit,4,official; the original release itself (QAT 4 bit); needs embla-metal

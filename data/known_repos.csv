@@ -2536,3 +2536,17 @@ speakleash/Bielik-SPLADE-50M-v1.0-ONNX-INT8,speakleash,2026-11-24,2026-12-01
 speakleash/Bielik-SPLADE-82M-v1.0,speakleash,2026-11-24,2026-12-01
 speakleash/Bielik-SPLADE-82M-v1.0-ONNX-INT8,speakleash,2026-11-25,2026-12-01
 speakleash/Bielik-SPLADE-static-v1.0,speakleash,2026-11-24,2026-12-01
+Aleph-Alpha/Bienenelfe-1,aleph-alpha,2026-10-02,2026-12-03
+Aleph-Alpha/Bienenelfe-1-BF16,aleph-alpha,2026-10-02,2026-12-03
+Aleph-Alpha/Bienenelfe-1.1,aleph-alpha,2026-11-20,2026-12-03
+Aleph-Alpha/Bienenelfe-1.1-GGUF,aleph-alpha,2026-11-20,2026-12-03
+NbAiLab/nordlyd-asr-qwen06B-dec26preview,nb,2026-12-01,2026-12-03
+NbAiLab/nordlyd-asr-qwen17B-dec26preview,nb,2026-12-01,2026-12-03
+domyn/Domyn-Edge-Teacher-IF-GGUF,domyn,2026-11-23,2026-12-03
+domyn/Domyn-Edge-Teacher-IF-delooped,domyn,2026-11-30,2026-12-03
+openeurollm/prelude-dpo-ablation-all-data,openeurollm,2026-12-01,2026-12-03
+openeurollm/prelude-dpo-ablation-minus-dolci-instruct,openeurollm,2026-12-01,2026-12-03
+openeurollm/prelude-dpo-ablation-minus-dolci-instruct-antidegen,openeurollm,2026-12-01,2026-12-03
+openeurollm/prelude-dpo-ablation-minus-dolci-think,openeurollm,2026-12-01,2026-12-03
+sevren-ai/Embla1-1-4bit,sevren,2026-12-01,2026-12-03
+tartuNLP/Llama-3.1-EstLLM-70B-Instruct-1126,tartunlp,2026-12-01,2026-12-03
