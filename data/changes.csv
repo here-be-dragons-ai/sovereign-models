@@ -352,3 +352,14 @@ date,model,field,old,new,reason
 2026-12-01,mistral-large-4,template_check,identical,differs,"Mistral changed the original's chat template (new commit of the repo); the builds still carry the earlier one"
 2026-12-01,sarvam-105b-1711,llama_cpp,unsupported,fork only,A GGUF build exists although llama.cpp v1.1.0 does not register the architecture
 2026-12-01,sarvam-105b-1711,template_check,,identical,
+2026-12-03,ergo,model,,listed,"New comparison provider (Amazon, US), found in the review of 2026-12-03"
+2026-12-03,flint-v1.1,model,,listed,"New comparison provider (Recursive, US), found in the review of 2026-12-03"
+2026-12-03,kolibri-1,name,Kolibri 1,Bienenelfe 1,"Aleph Alpha renamed Kolibri to Bienenelfe on 2026-12-03 (repos moved, weights unchanged)"
+2026-12-03,kolibri-1,hf_repo,Aleph-Alpha/Kolibri-1,Aleph-Alpha/Bienenelfe-1,"Aleph Alpha renamed Kolibri to Bienenelfe on 2026-12-03 (repos moved, weights unchanged)"
+2026-12-03,kolibri-1.1,name,Kolibri 1.1,Bienenelfe 1.1,"Aleph Alpha renamed Kolibri to Bienenelfe on 2026-12-03 (repos moved, weights unchanged)"
+2026-12-03,kolibri-1.1,hf_repo,Aleph-Alpha/Kolibri-1.1,Aleph-Alpha/Bienenelfe-1.1,"Aleph Alpha renamed Kolibri to Bienenelfe on 2026-12-03 (repos moved, weights unchanged)"
+2026-12-03,kolibri-1.1,base_model,Kolibri 1 (mid-training checkpoint),Bienenelfe 1 (formerly Kolibri 1) (mid-training checkpoint),Base renamed with the family (Kolibri 1 is now Bienenelfe 1)
+2026-12-03,prelude-9b-base,model,,listed,"First official OpenEuroLLM model (Prelude 9B base, announced 2026-12-02); tier A: trained from scratch on Leonardo, datasets with token counts, Apache-2.0"
+2026-12-03,embla-1.1,model,,listed,"New release found in the review of 2026-12-03, listed next to Embla 1"
+2026-12-03,llama-3.1-estllm-70b-instruct-0826,model,listed,,Replaced by Llama 3.1 EstLLM 70B Instruct 1126 (current release of the family)
+2026-12-03,llama-3.1-estllm-70b-instruct-1126,model,,listed,New release found in the review of 2026-12-03

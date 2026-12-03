@@ -17,6 +17,8 @@ dfm-mimir-1.8,loads,hrm_text,,2026-12-01,0.8.1
 domyn-edge-sft,unsupported,domynedge,model type not in mlx-vlm,2026-12-01,0.8.1
 domyn-small,loads,nemotron,,2026-12-01,0.8.1
 embla-1,unsupported,embla,model type not in mlx-vlm,2026-12-01,0.8.1
+embla-1.1,unsupported,embla,model type not in mlx-vlm,2026-12-03,0.8.1
+ergo,unsupported,ergo,model type not in mlx-vlm,2026-12-03,0.8.1
 ernie-5.5-flash-base,not checked,ernie5_5_moe,FP8 scale layout not handled by the check: ValueError: FP8 weight without its scale: model.layers.0.mlp.down_proj.weight,2026-12-01,0.8.1
 ernie-5.5-flash-preview,not checked,ernie5_5_moe,FP8 scale layout not handled by the check: ValueError: FP8 weight without its scale: model.layers.0.mlp.down_proj.weight,2026-12-01,0.8.1
 eurollm-22b,loads,llama,,2026-12-01,0.8.1
@@ -26,6 +28,7 @@ exaone-4.5-33b,unsupported,exaone4_5,model type not in mlx-vlm,2026-12-01,0.8.1
 falcon-h1-34b,loads,falcon_h1,,2026-12-01,0.8.1
 falcon-h1r-7b,loads,falcon_h1,,2026-12-01,0.8.1
 fastwebmiia-7b,not checked,,config.json: HTTP 403 (gated?),2026-12-01,0.8.1
+flint-v1.1,loads,flint,,2026-12-03,0.8.1
 gams3-12b-instruct,loads,gemma3_text,,2026-12-01,0.8.1
 gemma-4-26b-a4b,loads,gemma4,,2026-12-01,0.8.1
 gemma-4-31b,loads,gemma4,,2026-12-01,0.8.1
@@ -50,13 +53,13 @@ k-exaone-2.0-750b,fails,exaone_moe,model init: TypeError: ModelConfig.__init__()
 k2-horizon-32b,loads,k2_horizon,,2026-12-01,0.8.1
 k2-horizon-375b,fails,k2_horizon,"174 missing, e.g. language_model.model.layers.3.mlp.gate_proj.weight; 33698 unexpected, e.g. language_model.model.layers.3.mlp.experts.0.down_proj.weight",2026-12-01,0.8.1
 kimi-k3.1-pro,unsupported,kimi_k31,model type not in mlx-vlm,2026-12-01,0.8.1
-kolibri-1,loads,kolibri1,"FP8 release, scales not checked",2026-12-01,0.8.1
-kolibri-1.1,unsupported,kolibri1_1,model type not in mlx-vlm,2026-12-01,0.8.1
+kolibri-1,loads,kolibri1,"FP8 release, scales not checked",2026-12-03,0.8.1
+kolibri-1.1,unsupported,kolibri1_1,model type not in mlx-vlm,2026-12-03,0.8.1
 lara-mini-base,not checked,,config.json: HTTP 403 (gated?),2026-12-01,0.8.1
 latxa-3-122b-a10b,loads,qwen3_5_moe,,2026-12-01,0.8.1
 latxa-3.1-70b-v2,loads,llama,,2026-12-01,0.8.1
 ling-3.1-flash-1019,loads,bailing_hybrid,"FP8 release, scales not checked",2026-12-01,0.8.1
-llama-3.1-estllm-70b-instruct-0826,loads,llama,,2026-12-01,0.8.1
+llama-3.1-estllm-70b-instruct-1126,loads,llama,,2026-12-03,0.8.1
 llama-krikri-8b-instruct-v1.5,loads,llama,,2026-12-01,0.8.1
 llama-pllum-70b-chat-2512,loads,llama,,2026-12-01,0.8.1
 llm-jp-4.1-32b-a3b-thinking,loads,qwen3_moe,,2026-12-01,0.8.1
@@ -90,6 +93,7 @@ plamo-3-nict-2604-31b-base,not checked,,config.json: HTTP 403 (gated?),2026-12-0
 pleias-rag-1b,loads,llama,,2026-12-01,0.8.1
 pllum-12b-chat-2512,loads,mistral,,2026-12-01,0.8.1
 poro-2-8b,loads,llama,,2026-12-01,0.8.1
+prelude-9b-base,loads,qwen3,,2026-12-03,0.8.1
 qwen-sea-lion-v5-27b,loads,qwen3_5,,2026-12-01,0.8.1
 qwen-sea-lion-v5-397b-a17b-plus,loads,qwen4_exp,,2026-12-01,0.8.1
 qwen3-swallow-32b-rl,loads,qwen3,,2026-12-01,0.8.1

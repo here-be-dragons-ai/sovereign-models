@@ -1395,3 +1395,38 @@ family,raon-1,noncommercial,no,https://huggingface.co/KRAFTON/Raon-1-mini,,2026-
 family,raon-1,use_policy_binding,no,https://huggingface.co/KRAFTON/Raon-1-mini,,2026-12-01,claude-opus-5-5
 family,raon-1,inherited_terms,no,https://huggingface.co/KRAFTON/Raon-1-mini,,2026-12-01,claude-opus-5-5
 family,raon-1,policy_updatable,no,https://huggingface.co/KRAFTON/Raon-1-mini,,2026-12-01,claude-opus-5-5
+family,prelude,base_model,none,https://huggingface.co/openeurollm/prelude-base/blob/main/figures/Prelude-9b-Public_Summary_of_Training_Content_for_GeneralPurpose_AI_models.docx.pdf,Model dependencies: N/A,2026-12-03,claude-opus-5-5
+family,prelude,data_downloadable,part,https://huggingface.co/openeurollm/prelude-base,"Data available for warmup-stable (pre-annealing) phase, still being packed for the decay (annealing) phase",2026-12-03,claude-opus-5-5
+family,prelude,datasets_named,yes,https://huggingface.co/openeurollm/prelude-base,"The datasets contributing to the Prelude datamix are: DCLM (3.5 trillion tokens), Nemotron-CC (2.5 trillion tokens)",2026-12-03,claude-opus-5-5
+family,prelude,data_shares,yes,https://huggingface.co/openeurollm/prelude-base,"The datasets contributing to the Prelude datamix are: DCLM (3.5 trillion tokens), Nemotron-CC (2.5 trillion tokens)",2026-12-03,claude-opus-5-5
+family,prelude,pretraining_site,Leonardo,https://huggingface.co/openeurollm/prelude-base,"Hardware | 256 nodes / 1024 GPUs, Leonardo (CINECA)",2026-12-03,claude-opus-5-5
+family,prelude,pretraining_site,Leonardo,https://openeurollm.eu/blog/prelude-announcement,"It was trained on the European supercomputer Leonardo (CINECA) with 1,024 GPUs",2026-12-03,claude-opus-5-5
+family,prelude,licence_text,apache-2.0,https://huggingface.co/openeurollm/prelude-base,License: Apache 2.0,2026-12-03,claude-opus-5-5
+family,prelude,licence_modified,no,https://huggingface.co/openeurollm/prelude-base,,2026-12-03,claude-opus-5-5
+family,prelude,noncommercial,no,https://huggingface.co/openeurollm/prelude-base,,2026-12-03,claude-opus-5-5
+family,prelude,use_policy_binding,no,https://huggingface.co/openeurollm/prelude-base,,2026-12-03,claude-opus-5-5
+family,prelude,inherited_terms,no,https://huggingface.co/openeurollm/prelude-base,,2026-12-03,claude-opus-5-5
+family,prelude,policy_updatable,no,https://huggingface.co/openeurollm/prelude-base,,2026-12-03,claude-opus-5-5
+family,ergo,base_model,none,https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf,Model dependencies: N/A,2026-12-03,claude-opus-5-5
+family,ergo,data_downloadable,none,https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf,,2026-12-03,claude-opus-5-5
+family,ergo,datasets_named,no,https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf,,2026-12-03,claude-opus-5-5
+family,ergo,data_shares,no,https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf,,2026-12-03,claude-opus-5-5
+family,ergo,pretraining_site,not stated,https://huggingface.co/Amazon-FMR/Ergo/blob/main/Amazon_Ergo_Public_Summary_of_Training_Content.pdf,,2026-12-03,claude-opus-5-5
+family,ergo,licence_text,custom,https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md,Amazon Ergo Open-Weights License,2026-12-03,claude-opus-5-5
+family,ergo,licence_modified,yes,https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md,Licensee must enter into a separate written agreement with Amazon before offering the Model,2026-12-03,claude-opus-5-5
+family,ergo,use_policy_binding,yes,https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md,adhere to the Acceptable Use Policy attached as Exhibit A,2026-12-03,claude-opus-5-5
+family,ergo,noncommercial,no,https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md,,2026-12-03,claude-opus-5-5
+family,ergo,inherited_terms,no,https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md,,2026-12-03,claude-opus-5-5
+family,ergo,policy_updatable,no,https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md,,2026-12-03,claude-opus-5-5
+family,flint,init_random,yes,https://huggingface.co/RecursiveSI/flint,"Flint was trained from scratch through pretraining, mid-training, supervised fine-tuning, and reinforcement learning",2026-12-03,claude-opus-5-5
+family,flint,data_downloadable,not stated,https://huggingface.co/RecursiveSI/flint,,2026-12-03,claude-opus-5-5
+family,flint,datasets_named,no,https://huggingface.co/RecursiveSI/flint,,2026-12-03,claude-opus-5-5
+family,flint,data_shares,no,https://huggingface.co/RecursiveSI/flint,,2026-12-03,claude-opus-5-5
+family,flint,pretraining_site,not stated,https://huggingface.co/RecursiveSI/flint,,2026-12-03,claude-opus-5-5
+family,flint,licence_text,apache-2.0,https://huggingface.co/RecursiveSI/flint-v1.1,license: apache-2.0,2026-12-03,claude-opus-5-5
+family,flint,licence_text,apache-2.0,https://huggingface.co/RecursiveSI/flint-v1.1/blob/main/LICENSE,Apache License,2026-12-03,claude-opus-5-5
+family,flint,licence_modified,no,https://huggingface.co/RecursiveSI/flint-v1.1,,2026-12-03,claude-opus-5-5
+family,flint,noncommercial,no,https://huggingface.co/RecursiveSI/flint-v1.1,,2026-12-03,claude-opus-5-5
+family,flint,use_policy_binding,no,https://huggingface.co/RecursiveSI/flint-v1.1,,2026-12-03,claude-opus-5-5
+family,flint,inherited_terms,no,https://huggingface.co/RecursiveSI/flint-v1.1,,2026-12-03,claude-opus-5-5
+family,flint,policy_updatable,no,https://huggingface.co/RecursiveSI/flint-v1.1,,2026-12-03,claude-opus-5-5

@@ -249,3 +249,8 @@ cvetka-r1,posttraining,"DeepSeek-V4.1-Flash, DeepSeek-R1, DeepSeek-R1-0528",fore
 cvetka-r1,posttraining,GLM-5.3,foreign,answers and replacement explanations
 cvetka-r1,posttraining,Kimi K3.1 Pro,foreign,"worked solutions, prompts, prose, translations and edits"
 cvetka-r1,judge,"GPT-6.1-Sol, GPT-6.1-Terra",foreign,"assessing existing outputs for language, grounding and answer quality"
+prelude,pretraining,Tower+ 9B,european,machine translation for the MultiSynt synthetic data
+prelude,pretraining,OpusMT and HPLT translation models,european,machine translation (nemotron-cc-translated)
+ergo,posttraining,"Amazon Nova 2 Lite, Amazon Nova Premier",own,synthetic training data (AI Act summary 2.5; stage not stated)
+ergo,posttraining,Unnamed third-party models,unknown,synthetic or augmented training data (AI Act summary 2.5; not named)
+embla-1,posttraining,Unnamed open model (Embla 1.1 environments),unknown,"generated tool schemas, SQLite worlds, tasks and verifiers of 68 synthetic RL environments for Embla 1.1"
