@@ -114,3 +114,5 @@ prelude-9b-base,supported,Qwen3ForCausalLM,,2026-12-03,v1.1.0
 ergo,unsupported,ErgoForCausalLM,architecture not registered in the converter,2026-12-03,v1.1.0
 flint-v1.1,supported,FlintForCausalLM,,2026-12-03,v1.1.0
 embla-1.1,unsupported,EmblaForCausalLM,architecture not registered in the converter,2026-12-03,v1.1.0
+flung-8b,unsupported,FlungModel,architecture not registered in the converter,2026-12-07,v1.1.1
+qwen4-35b-a3b,supported,Qwen4MoeForConditionalGeneration,,2026-12-07,v1.1.1

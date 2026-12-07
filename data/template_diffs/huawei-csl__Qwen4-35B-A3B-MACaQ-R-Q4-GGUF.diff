@@ -1,0 +1,67 @@
+--- original/default
++++ build/default
+@@ -1,17 +1,4 @@
+-{#- Qwen4 Jinja chat template for compatibility only. Deliberate omissions:
+-    - tool-result ordering is limited to text-only runs with explicit tool_call_id.
+-      Media runs keep input order: HF collects media before rendering this template.
+-      Missing/null tool_call_id never falls back to id: newer HF versions strip null
+-      fields before rendering, so these cases cannot be distinguished here.
+-      For full Python ordering semantics, reorder messages before media collection.
+-    - tool_calls[].function.arguments is only read as a dict; other types cause exceptions.
+-    - no anti-injection: the encoder tokenizes data with allow_special=false, so message
+-      text can never become a control token. A flat string cannot express that, and
+-      re-tokenizing it does not reproduce the encoder's token ids -- use the Qwen4
+-      tokenizer's apply_chat_template(tokenize=True) for exact ids.
+-    - the generation blocks (return_assistant_tokens_mask) cover a whole assistant
+-      body; the encoder additionally masks out media placeholders inside it.
+--#}
++{#- -#}
+ {%- macro render_content(content) -%}
+     {%- if content is string -%}
+         {{- content -}}
+@@ -123,7 +110,7 @@
+     {{- render_tools(tools) -}}
+ {%- endif -%}
+ {{- '<|im_end|>\n' -}}
+-{#- Sort text-only tool-result runs only when every explicit tool_call_id resolves. -#}
++{#- -#}
+ {%- set order = namespace(messages=[], call_ids=[], pending=[], unresolved=false) -%}
+ {%- for message in messages + [none] -%}
+     {%- if message is none or message.get('role') != 'tool' -%}
+@@ -147,7 +134,7 @@
+             {%- set order.messages = order.messages + [message] -%}
+         {%- endif -%}
+     {%- else -%}
+-        {#- Do not reorder media independently of the processor's already-collected inputs. -#}
++        {#- -#}
+         {%- set content = message.get('content') -%}
+         {%- if content is iterable and content is not string and content is not mapping -%}
+             {%- for part in content -%}
+@@ -172,7 +159,7 @@
+     {%- endif -%}
+ {%- endfor -%}
+ {%- set messages = order.messages -%}
+-{#- with preserve_thinking=false, reasoning survives only on and after the last user turn -#}
++{#- -#}
+ {%- set ns = namespace(last_user=-1) -%}
+ {%- if not preserve_thinking -%}
+     {%- for message in messages -%}
+@@ -196,16 +183,9 @@
+             {%- set reasoning = '' -%}
+         {%- endif -%}
+         {%- set content = render_content(message.get('content')) | trim -%}
+-        {{- '<|im_start|>assistant\n<think>' -}}
+-        {#- Keep prefilled tags outside the assistant loss mask. -#}
+-        {%- if effort == 'off' and not reasoning -%}
+-            {{- '</think>' -}}
+-            {%- set think_completion = '' -%}
+-        {%- else -%}
+-            {%- set think_completion = reasoning + '</think>' -%}
+-        {%- endif -%}
++        {{- '<|im_start|>assistant\n' -}}
+         {%- generation -%}
+-        {{- think_completion + content -}}
++        {{- '<think>' + reasoning + '</think>' + content -}}
+         {%- if message.get('tool_calls') -%}
+             {{- render_tool_calls(message['tool_calls']) -}}
+         {%- endif -%}

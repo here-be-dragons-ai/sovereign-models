@@ -2,10 +2,10 @@
  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
  "bomFormat": "CycloneDX",
  "specVersion": "1.6",
- "serialNumber": "urn:uuid:2931a948-d89b-5b92-83a8-08f9b7b7c2ec",
+ "serialNumber": "urn:uuid:361d4052-4c20-5697-b566-2e127edfbdf0",
  "version": 1,
  "metadata": {
-  "timestamp": "2026-12-03T00:00:00Z",
+  "timestamp": "2026-12-07T00:00:00Z",
   "component": {
    "type": "data",
    "bom-ref": "sovereign-models-scorecard",
@@ -19,7 +19,7 @@
     ]
    },
    "name": "sovereign-models-scorecard",
-   "version": "2026-12-03",
+   "version": "2026-12-07",
    "description": "Open-weight language models rated on sovereignty from a European point of view: provider and control, origin of the weights, licence, training data and compute. Tiers are computed by rules; every fact has a source.",
    "licenses": [
     {
@@ -2586,7 +2586,7 @@
    },
    "group": "OpenLLM-France",
    "name": "Luciole-23B-Instruct-1.1",
-   "version": "770af27b30611fc513d41cae28cb45e3ad9a79b3",
+   "version": "5b9bd1d7ab3033bb80c35a9bf95143ffdb16463f",
    "description": "Luciole 23B Instruct 1.1 by OpenLLM-France / LINAGORA (FR). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
    "licenses": [
     {
@@ -2595,7 +2595,7 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/OpenLLM-France/Luciole-23B-Instruct-1.1@770af27b30611fc513d41cae28cb45e3ad9a79b3",
+   "purl": "pkg:huggingface/OpenLLM-France/Luciole-23B-Instruct-1.1@5b9bd1d7ab3033bb80c35a9bf95143ffdb16463f",
    "pedigree": {
     "ancestors": [
      {
@@ -2608,12 +2608,12 @@
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/OpenLLM-France/Luciole-23B-Instruct-1.1/tree/770af27b30611fc513d41cae28cb45e3ad9a79b3",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
+     "url": "https://huggingface.co/OpenLLM-France/Luciole-23B-Instruct-1.1/tree/5b9bd1d7ab3033bb80c35a9bf95143ffdb16463f",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-07"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/OpenLLM-France/Luciole-23B-Instruct-1.1/blob/770af27b30611fc513d41cae28cb45e3ad9a79b3/README.md"
+     "url": "https://huggingface.co/OpenLLM-France/Luciole-23B-Instruct-1.1/blob/5b9bd1d7ab3033bb80c35a9bf95143ffdb16463f/README.md"
     },
     {
      "type": "evidence",
@@ -2836,7 +2836,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-12-01"
+     "value": "2026-12-07"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -2897,7 +2897,7 @@
    },
    "group": "OpenLLM-France",
    "name": "Luciole-23B-Thinking-1.1",
-   "version": "685043b3320bebe4490ba55d625420ad57f3abb0",
+   "version": "6eb237af4fdec686714b511e3e3916d17ed7f47b",
    "description": "Luciole 23B Thinking 1.1 by OpenLLM-France / LINAGORA (FR). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
    "licenses": [
     {
@@ -2906,7 +2906,7 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/OpenLLM-France/Luciole-23B-Thinking-1.1@685043b3320bebe4490ba55d625420ad57f3abb0",
+   "purl": "pkg:huggingface/OpenLLM-France/Luciole-23B-Thinking-1.1@6eb237af4fdec686714b511e3e3916d17ed7f47b",
    "pedigree": {
     "ancestors": [
      {
@@ -2919,12 +2919,12 @@
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/OpenLLM-France/Luciole-23B-Thinking-1.1/tree/685043b3320bebe4490ba55d625420ad57f3abb0",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
+     "url": "https://huggingface.co/OpenLLM-France/Luciole-23B-Thinking-1.1/tree/6eb237af4fdec686714b511e3e3916d17ed7f47b",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-07"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/OpenLLM-France/Luciole-23B-Thinking-1.1/blob/685043b3320bebe4490ba55d625420ad57f3abb0/README.md"
+     "url": "https://huggingface.co/OpenLLM-France/Luciole-23B-Thinking-1.1/blob/6eb237af4fdec686714b511e3e3916d17ed7f47b/README.md"
     },
     {
      "type": "evidence",
@@ -3146,7 +3146,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-12-01"
+     "value": "2026-12-07"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -3207,7 +3207,7 @@
    },
    "group": "OpenLLM-France",
    "name": "Luciole-8B-Instruct-1.1",
-   "version": "7dd985cf64aa23e6bcc38799f089f610b8150163",
+   "version": "885d19beb8c7e64f3e8638657de31878da11c9db",
    "description": "Luciole 8B Instruct 1.1 by OpenLLM-France / LINAGORA (FR). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
    "licenses": [
     {
@@ -3216,7 +3216,7 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/OpenLLM-France/Luciole-8B-Instruct-1.1@7dd985cf64aa23e6bcc38799f089f610b8150163",
+   "purl": "pkg:huggingface/OpenLLM-France/Luciole-8B-Instruct-1.1@885d19beb8c7e64f3e8638657de31878da11c9db",
    "pedigree": {
     "ancestors": [
      {
@@ -3229,12 +3229,12 @@
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/OpenLLM-France/Luciole-8B-Instruct-1.1/tree/7dd985cf64aa23e6bcc38799f089f610b8150163",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
+     "url": "https://huggingface.co/OpenLLM-France/Luciole-8B-Instruct-1.1/tree/885d19beb8c7e64f3e8638657de31878da11c9db",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-07"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/OpenLLM-France/Luciole-8B-Instruct-1.1/blob/7dd985cf64aa23e6bcc38799f089f610b8150163/README.md"
+     "url": "https://huggingface.co/OpenLLM-France/Luciole-8B-Instruct-1.1/blob/885d19beb8c7e64f3e8638657de31878da11c9db/README.md"
     },
     {
      "type": "evidence",
@@ -3457,7 +3457,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-12-01"
+     "value": "2026-12-07"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -4807,7 +4807,7 @@
    },
    "group": "openeurollm",
    "name": "prelude-base",
-   "version": "e0166e2f7bfdf83eec5c46f8004dd65c30003bb8",
+   "version": "a33d6928281001ff4bbd3abd33d4ccf8b75547df",
    "description": "Prelude 9B Base by OpenEuroLLM consortium (coordinated by Charles University; co-led by AMD Silo AI) (CZ). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
    "licenses": [
     {
@@ -4816,19 +4816,19 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/openeurollm/prelude-base@e0166e2f7bfdf83eec5c46f8004dd65c30003bb8",
+   "purl": "pkg:huggingface/openeurollm/prelude-base@a33d6928281001ff4bbd3abd33d4ccf8b75547df",
    "pedigree": {
     "notes": "Origin of the weights: scratch"
    },
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/openeurollm/prelude-base/tree/e0166e2f7bfdf83eec5c46f8004dd65c30003bb8",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-03"
+     "url": "https://huggingface.co/openeurollm/prelude-base/tree/a33d6928281001ff4bbd3abd33d4ccf8b75547df",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-07"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/openeurollm/prelude-base/blob/e0166e2f7bfdf83eec5c46f8004dd65c30003bb8/README.md"
+     "url": "https://huggingface.co/openeurollm/prelude-base/blob/a33d6928281001ff4bbd3abd33d4ccf8b75547df/README.md"
     },
     {
      "type": "evidence",
@@ -5026,7 +5026,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-12-03"
+     "value": "2026-12-07"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -6697,7 +6697,7 @@
    },
    "group": "Aleph-Alpha",
    "name": "Bienenelfe-1",
-   "version": "deb4690352c32cea6d8e6c8d95a19b9330ee17a0",
+   "version": "89dc958db810bb8d6371403b129b246d88095ddb",
    "description": "Bienenelfe 1 by Aleph Alpha (DE). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
    "licenses": [
     {
@@ -6706,19 +6706,19 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/Aleph-Alpha/Bienenelfe-1@deb4690352c32cea6d8e6c8d95a19b9330ee17a0",
+   "purl": "pkg:huggingface/Aleph-Alpha/Bienenelfe-1@89dc958db810bb8d6371403b129b246d88095ddb",
    "pedigree": {
     "notes": "Origin of the weights: scratch"
    },
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/tree/deb4690352c32cea6d8e6c8d95a19b9330ee17a0",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-03"
+     "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/tree/89dc958db810bb8d6371403b129b246d88095ddb",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-07"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/deb4690352c32cea6d8e6c8d95a19b9330ee17a0/README.md"
+     "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md"
     },
     {
      "type": "evidence",
@@ -6920,7 +6920,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-12-03"
+     "value": "2026-12-07"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -15653,6 +15653,250 @@
   },
   {
    "type": "machine-learning-model",
+   "bom-ref": "model:flung-8b",
+   "supplier": {
+    "name": "Black Forest Labs (BFL GmbH)",
+    "address": {
+     "country": "DE"
+    }
+   },
+   "manufacturer": {
+    "name": "Black Forest Labs (BFL GmbH)",
+    "address": {
+     "country": "DE"
+    }
+   },
+   "group": "black-forest-labs",
+   "name": "flung-8b",
+   "version": "38e2406e4850e04e78f2032a7ad4c07e57ce81fe",
+   "description": "FLUNG 8B by Black Forest Labs (BFL GmbH) (DE). Excluded: Non-commercial licence",
+   "licenses": [
+    {
+     "license": {
+      "id": "CC-BY-NC-4.0"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/black-forest-labs/flung-8b@38e2406e4850e04e78f2032a7ad4c07e57ce81fe",
+   "pedigree": {
+    "notes": "Origin of the weights: scratch"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/black-forest-labs/flung-8b/tree/38e2406e4850e04e78f2032a7ad4c07e57ce81fe",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-07"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/black-forest-labs/flung-8b/blob/38e2406e4850e04e78f2032a7ad4c07e57ce81fe/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/black-forest-labs/flung-8b",
+     "comment": "provider_id: official black-forest-labs Hub org; Black Forest Labs authors [issuer: provider; checked: yes; scope: provider; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207070317/https://huggingface.co/black-forest-labs/flung-8b]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://bfl.ai/legal/imprint",
+     "comment": "notes: Company: BFL GmbH, Freiburg im Breisgau; HRB 291820, Amtsgericht München [issuer: provider; checked: yes; scope: provider; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207070158/https://bfl.ai/legal/imprint]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://www.sec.gov/Archives/edgar/data/2109710/000210971026000002/xslFormDX01/primary_doc.xml",
+     "comment": "notes: Form D: Black Forest Labs Inc., jurisdiction of incorporation Delaware, principal place of business Freiburg im Breisgau [issuer: official; checked: yes; scope: provider; retrieved: 2026-12-07]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: Black Forest Labs in the list of signatories (checked 2026-12-07) [issuer: official; checked: yes; scope: provider; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/black-forest-labs/flung-8b",
+     "comment": "provider_id: FLUNG 8B, Black Forest Labs; paper by Abdessaied et al., Black Forest Labs [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207070317/https://huggingface.co/black-forest-labs/flung-8b]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://arxiv.org/html/2612.06003v1",
+     "comment": "origin: we train exclusively on open-source data and rely on no external pre-trained models (only the Qwen3 tokenizer) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207070127/https://arxiv.org/html/2612.06003v1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/black-forest-labs/flung-8b",
+     "comment": "origin: trained from scratch on open-source data only [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207070317/https://huggingface.co/black-forest-labs/flung-8b]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/black-forest-labs/flung-8b",
+     "comment": "license_class: license: cc-by-nc-4.0; non-commercial research release [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207070317/https://huggingface.co/black-forest-labs/flung-8b]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/black-forest-labs/flung-8b/blob/main/LICENSE",
+     "comment": "terms_can_change: CC BY-NC 4.0, fixed licence text [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207070346/https://huggingface.co/black-forest-labs/flung-8b/blob/main/LICENSE]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/black-forest-labs/flung-8b",
+     "comment": "data: main data sources named; full list with mixture weights in the paper's data appendix; no data redistributed [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207070317/https://huggingface.co/black-forest-labs/flung-8b]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://arxiv.org/html/2612.06003v1",
+     "comment": "data: appendix: data mixture of FLUNG 8B with shares per dataset for pre-training, mid-training and SFT [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207070127/https://arxiv.org/html/2612.06003v1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://arxiv.org/html/2612.06003v1",
+     "comment": "compute: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207070127/https://arxiv.org/html/2612.06003v1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://arxiv.org/html/2612.06003v1",
+     "comment": "training_hardware: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207070127/https://arxiv.org/html/2612.06003v1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/black-forest-labs/flung-8b",
+     "comment": "languages: trained mostly on English text and code; other languages are not evaluated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207070317/https://huggingface.co/black-forest-labs/flung-8b]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/black-forest-labs/flung-8b",
+     "comment": "recipe: weights and inference code; training recipe described in the paper, no training code or data release [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207070317/https://huggingface.co/black-forest-labs/flung-8b]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/black-forest-labs/flung-8b",
+     "comment": "ai_act_summary: not stated (no AI Act training summary in card or repo) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207070317/https://huggingface.co/black-forest-labs/flung-8b]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://arxiv.org/html/2612.06003v1",
+     "comment": "teacher_status: Qwen3.5-122B-A10B rates chat completions (DPO) and is the RL judge [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207070127/https://arxiv.org/html/2612.06003v1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://arxiv.org/html/2612.06003v1",
+     "comment": "teacher:Qwen3.5-122B-A10B: chat completions are rated by Qwen3.5-122B-A10B; The judge is Qwen3.5-122B-A10B [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207070127/https://arxiv.org/html/2612.06003v1]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "modelArchitecture": "flung"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "excluded"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "flung-8b"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "FLUNG 8B"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "FLUNG (Black Forest Labs language flow models)"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "Black Forest Labs (BFL GmbH)"
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "DE"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "eu"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "independent"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "scratch"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "nc"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "cc-by-nc-4.0"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "documented"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "yes"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "weights"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "judges only"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:languages",
+     "value": "en"
+    },
+    {
+     "name": "sovereign-models:eu_languages",
+     "value": "1"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-07"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-07"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Qwen3.5-122B-A10B (judge, foreign): rates chat completions for the DPO pairs and judges general chat and instruction following in RL"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
    "bom-ref": "model:lara-mini-base",
    "supplier": {
     "name": "Translated",
@@ -16178,7 +16422,7 @@
    },
    "group": "microsoft",
    "name": "Aion-1.0-Instruct-2.3B",
-   "version": "28902cbfd9f4e0347d6c853aa1301f5d559b2fc0",
+   "version": "c29e95f3e7ad3df7f539aba7c362d3f654091563",
    "description": "Aion 1.0 Instruct 2.3B by Microsoft Corporation (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
    "licenses": [
     {
@@ -16187,19 +16431,19 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/microsoft/Aion-1.0-Instruct-2.3B@28902cbfd9f4e0347d6c853aa1301f5d559b2fc0",
+   "purl": "pkg:huggingface/microsoft/Aion-1.0-Instruct-2.3B@c29e95f3e7ad3df7f539aba7c362d3f654091563",
    "pedigree": {
     "notes": "Origin of the weights: unknown"
    },
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B/tree/28902cbfd9f4e0347d6c853aa1301f5d559b2fc0",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
+     "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B/tree/c29e95f3e7ad3df7f539aba7c362d3f654091563",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-07"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B/blob/28902cbfd9f4e0347d6c853aa1301f5d559b2fc0/README.md"
+     "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B/blob/c29e95f3e7ad3df7f539aba7c362d3f654091563/README.md"
     },
     {
      "type": "evidence",
@@ -16398,7 +16642,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-12-01"
+     "value": "2026-12-07"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -17125,7 +17369,7 @@
    },
    "group": "Amazon-FMR",
    "name": "Ergo",
-   "version": "746d7568105afa62f08e88f7632cef007897e1be",
+   "version": "6c3135eb42c8ef2ae46eb693e1a503f57432ff26",
    "description": "Amazon Ergo by Amazon (Frontier Model Research) (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
    "licenses": [
     {
@@ -17134,19 +17378,19 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/Amazon-FMR/Ergo@746d7568105afa62f08e88f7632cef007897e1be",
+   "purl": "pkg:huggingface/Amazon-FMR/Ergo@6c3135eb42c8ef2ae46eb693e1a503f57432ff26",
    "pedigree": {
     "notes": "Origin of the weights: scratch"
    },
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/Amazon-FMR/Ergo/tree/746d7568105afa62f08e88f7632cef007897e1be",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-03"
+     "url": "https://huggingface.co/Amazon-FMR/Ergo/tree/6c3135eb42c8ef2ae46eb693e1a503f57432ff26",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-07"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/746d7568105afa62f08e88f7632cef007897e1be/README.md"
+     "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md"
     },
     {
      "type": "evidence",
@@ -17325,7 +17569,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-12-03"
+     "value": "2026-12-07"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -17591,7 +17835,7 @@
    },
    "group": "baidu",
    "name": "ERNIE-5.5-Flash-Preview",
-   "version": "ace1100dcde7bf4eb06add6ae11ce4f43a11ddfe",
+   "version": "32b76b6af10728554292bfc0f53e5dbb827109b4",
    "description": "ERNIE 5.5 Flash Preview by Baidu, Inc. (ERNIE team) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
    "licenses": [
     {
@@ -17600,7 +17844,7 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/baidu/ERNIE-5.5-Flash-Preview@ace1100dcde7bf4eb06add6ae11ce4f43a11ddfe",
+   "purl": "pkg:huggingface/baidu/ERNIE-5.5-Flash-Preview@32b76b6af10728554292bfc0f53e5dbb827109b4",
    "pedigree": {
     "ancestors": [
      {
@@ -17613,12 +17857,12 @@
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/tree/ace1100dcde7bf4eb06add6ae11ce4f43a11ddfe",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
+     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/tree/32b76b6af10728554292bfc0f53e5dbb827109b4",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-07"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/blob/ace1100dcde7bf4eb06add6ae11ce4f43a11ddfe/README.md"
+     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/blob/32b76b6af10728554292bfc0f53e5dbb827109b4/README.md"
     },
     {
      "type": "evidence",
@@ -17796,7 +18040,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-12-01"
+     "value": "2026-12-07"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -28796,6 +29040,208 @@
   },
   {
    "type": "machine-learning-model",
+   "bom-ref": "model:qwen4-35b-a3b",
+   "supplier": {
+    "name": "Alibaba Cloud (Qwen team)",
+    "address": {
+     "country": "CN"
+    }
+   },
+   "manufacturer": {
+    "name": "Alibaba Cloud (Qwen team)",
+    "address": {
+     "country": "CN"
+    }
+   },
+   "group": "Qwen",
+   "name": "Qwen4-35B-A3B",
+   "version": "849378c8db0d4537b7c6731738147378729d8920",
+   "description": "Qwen4-35B-A3B by Alibaba Cloud (Qwen team) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/Qwen/Qwen4-35B-A3B@849378c8db0d4537b7c6731738147378729d8920",
+   "pedigree": {
+    "notes": "Origin of the weights: scratch"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/849378c8db0d4537b7c6731738147378729d8920",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-07"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/849378c8db0d4537b7c6731738147378729d8920/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: Alibaba not listed (page last updated 2026-10-07) [issuer: official; checked: yes; scope: provider; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://github.com/QwenLM",
+     "comment": "notes: GitHub org QwenLM: \"Alibaba Cloud's general-purpose AI models\" [issuer: provider; checked: yes; scope: provider; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261004121001/https://github.com/QwenLM]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "comment": "provider_id: official Qwen org [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207055033/https://huggingface.co/Qwen/Qwen4-35B-A3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/LICENSE",
+     "comment": "license_class: Apache License Version 2.0 [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207070247/https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/LICENSE]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/LICENSE",
+     "comment": "terms_can_change: plain Apache-2.0, no update clause [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207070247/https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/LICENSE]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "comment": "origin: rubric (base_model=none): \"Training Stage: Pre-training & Post-training\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207055033/https://huggingface.co/Qwen/Qwen4-35B-A3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "comment": "data: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207055033/https://huggingface.co/Qwen/Qwen4-35B-A3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "comment": "compute: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207055033/https://huggingface.co/Qwen/Qwen4-35B-A3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "comment": "training_hardware: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207055033/https://huggingface.co/Qwen/Qwen4-35B-A3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "comment": "languages: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207055033/https://huggingface.co/Qwen/Qwen4-35B-A3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "comment": "recipe: \"model weights and configuration files for the post-trained model\"; no training code or data [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20261207055033/https://huggingface.co/Qwen/Qwen4-35B-A3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://aial.ie/research/gpai-training-transparency/",
+     "comment": "ai_act_summary: no Alibaba/Qwen summary in AI Accountability Lab tracker (checked 2026-12-07) [issuer: academic; checked: yes; scope: family; retrieved: 2026-12-07; snapshot: https://web.archive.org/web/20260923170646/https://aial.ie/research/gpai-training-transparency/]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "image-text-to-text",
+     "modelArchitecture": "qwen4_moe"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "comparison"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "qwen4-35b-a3b"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "Qwen4-35B-A3B"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "Qwen4 (Apache-2.0 open models)"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "Alibaba Cloud (Qwen team)"
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "CN"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "non-europe"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "independent"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "scratch"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "osi"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "apache-2.0"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "undisclosed"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "weights"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text,image"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-07"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
    "bom-ref": "model:raon-1-mini",
    "supplier": {
     "name": "KRAFTON, Inc. (KRAFTON AI)",
@@ -32844,6 +33290,7 @@
     "model:poro-2-8b",
     "model:xlstm-7b",
     "model:fastwebmiia-7b",
+    "model:flung-8b",
     "model:lara-mini-base",
     "model:teuken-7b-instruct-0.6",
     "model:aion-1.0-instruct-2.3b",
@@ -32895,6 +33342,7 @@
     "model:qwen3-swallow-32b-rl",
     "model:qwen3.8-27b",
     "model:qwen3.8-flash-next",
+    "model:qwen4-35b-a3b",
     "model:raon-1-mini",
     "model:sarvam-105b-1711",
     "model:sarvam-30b",
@@ -33382,6 +33830,12 @@
    ]
   },
   {
+   "ref": "model:flung-8b",
+   "dependsOn": [
+    "teacher:qwen3-5-122b-a10b"
+   ]
+  },
+  {
    "ref": "model:lara-mini-base",
    "dependsOn": [
     "teacher:deepseek-models-via-nemotron-cc-v2-and-nemotron-pretraining-collections",
@@ -33758,6 +34212,10 @@
   },
   {
    "ref": "model:qwen3.8-flash-next",
+   "dependsOn": []
+  },
+  {
+   "ref": "model:qwen4-35b-a3b",
    "dependsOn": []
   },
   {

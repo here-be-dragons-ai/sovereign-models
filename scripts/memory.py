@@ -100,6 +100,8 @@ def cache_layout(arch):
         out["kind"] = f"sliding window ({window}) in all layers"
         return out
 
+    if not (layers and heads and head_dim):
+        return None  # no attention layout in the config (e.g. a flow model): no estimate
     out["growing"] = layers * 2 * heads * head_dim * BYTES_F16
     return out
 

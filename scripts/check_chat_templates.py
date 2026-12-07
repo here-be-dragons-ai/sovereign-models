@@ -15,7 +15,9 @@ that differs, a unified diff in data/template_diffs/<repo>.diff.
 
 WHERE THE TEMPLATE IS. Originals and MLX builds: chat_template.jinja,
 chat_template.json, tokenizer_config.json or processor_config.json, in that
-order; named templates (e.g. tool_use) are compared too. GGUF builds: the
+order, then the same files in tokenizer-compat/ (where Qwen4 keeps its Jinja
+template next to a code tokenizer); named templates (e.g. tool_use) are
+compared too. GGUF builds: the
 tokenizer.chat_template* keys of the GGUF header, read with HTTP range
 requests from the smallest .gguf file (the first shard of split files), so
 no weights are downloaded.
@@ -65,6 +67,7 @@ REVIEWS = DATA / "template_reviews.csv"  # by hand: builds looked at and found b
 FIELDS = ["id", "repo", "kind", "file", "status", "reason", "findings", "sha256", "checked"]
 TEMPLATE_FILES = ("chat_template.jinja", "chat_template.json", "tokenizer_config.json",
                   "processor_config.json")
+TEMPLATE_DIRS = ("tokenizer-compat/",)
 CHUNK = 4 << 20
 MAX_HEADER = 64 << 20
 
@@ -119,7 +122,10 @@ def repo_files(repo):
 
 def hf_templates(repo, files):
     """Named templates of a transformers-style repo: {'default': ..., 'tool_use': ...}."""
-    for name in TEMPLATE_FILES:
+    # Top level first; then folders where a release keeps a Jinja template beside a
+    # code tokenizer (Qwen4: tokenizer-compat/, "for backward compatibility only").
+    names = list(TEMPLATE_FILES) + [d + n for d in TEMPLATE_DIRS for n in TEMPLATE_FILES]
+    for name in names:
         if name not in files:
             continue
         raw = _get(f"https://huggingface.co/{repo}/resolve/main/{name}").decode("utf-8")

@@ -17,6 +17,10 @@ class TestMemory(unittest.TestCase):
              "num_attention_heads": 32, "head_dim": 128}
         self.assertEqual(cache_layout(a)["growing"], 128 * KIB)
 
+    def test_no_attention_layout_gives_no_estimate(self):
+        # FLUNG 8B, a language flow model: the config names no heads or layers.
+        self.assertIsNone(cache_layout({"model_type": "flung", "outer_model_type": "flung"}))
+
     def test_sliding_window_layers_are_capped(self):
         # Kolibri 1: only the 10 full-attention layers grow (20 KiB/token)
         a = {"model_type": "kolibri1", "num_hidden_layers": 50, "num_key_value_heads": 4, "head_dim": 128,

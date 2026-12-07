@@ -1384,3 +1384,74 @@ llama-3.1-estllm-70b-instruct-1126,mradermacher/Llama-3.1-EstLLM-70B-Instruct-11
 llama-3.1-estllm-70b-instruct-1126,mradermacher/Llama-3.1-EstLLM-70B-Instruct-1126-i1-GGUF,gguf,Llama-3.1-EstLLM-70B-Instruct-1126.i1-IQ2_M.gguf,identical,,,eb49456377a46621,2026-12-03
 embla-1.1,sevren-ai/Embla1-1-4bit,original,chat_template.jinja,reference,,content condition;long string literal,c781bee9460996bd,2026-12-03
 embla-1.1,sevren-ai/Embla1-1-4bit,mlx,chat_template.jinja,identical,,content condition;long string literal,c781bee9460996bd,2026-12-03
+flung-8b,black-forest-labs/flung-8b,original,tokenizer_config.json,reference,,content condition,87db0025d9d708c2,2026-12-07
+flung-8b,Xylolabs/flung-8b-MLX-4bit,mlx,tokenizer_config.json,identical,,content condition,87db0025d9d708c2,2026-12-07
+qwen4-35b-a3b,Qwen/Qwen4-35B-A3B,original,tokenizer-compat/chat_template.jinja,reference,,content condition,85af613ba1062b97,2026-12-07
+qwen4-35b-a3b,mlx-community/Qwen4-35B-A3B-4bit,mlx,chat_template.jinja,identical,,content condition,85af613ba1062b97,2026-12-07
+qwen4-35b-a3b,mlx-community/Qwen4-35B-A3B-8bit,mlx,chat_template.jinja,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,unsloth/Qwen4-35B-A3B-GGUF,gguf,MTP/mtp-Qwen4-35B-A3B-Q8_0.gguf,equivalent,diff: data/template_diffs/unsloth__Qwen4-35B-A3B-GGUF.diff,content condition,9205693683705853,2026-12-07
+qwen4-35b-a3b,ggml-org/Qwen4-35B-A3B-GGUF,gguf,Qwen4-35B-A3B-Q4_K-00001-of-00003.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,strata-engine/Qwen4-35B-A3B-Strata,gguf,Qwen4-35B-A3B-PLE-Q4.gguf,not checked,no chat template in the build,,,2026-12-07
+qwen4-35b-a3b,lmstudio-community/Qwen4-35B-A3B-GGUF,gguf,Qwen4-35B-A3B-Q4_K_M.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,ggml-org/Qwen4-35B-A3B-GGUF-old,gguf,mtp-Qwen4-35B-A3B-Q4_K_M.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,bartowski/Qwen4-35B-A3B-GGUF,gguf,Qwen4-35B-A3B-bf16/Qwen4-35B-A3B-bf16-00001-of-00004.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,AtomicChat/Qwen4-35B-A3B-GGUF,gguf,split-ple/AD-IQ1-PLE4-Mixed-v1/Qwen4-35B-A3B-AD-IQ1-PLE4-Mixed-v1-00001-of-00002.gguf,equivalent,diff: data/template_diffs/AtomicChat__Qwen4-35B-A3B-GGUF.diff,content condition,9205693683705853,2026-12-07
+qwen4-35b-a3b,OBLITERATUS/Qwen4-35B-A3B-OBLITERATED,gguf,gguf/Qwen4-35B-A3B-OBLITERATED-Q4_K_M.gguf,differs,diff: data/template_diffs/OBLITERATUS__Qwen4-35B-A3B-OBLITERATED.diff,,68ded30df51c4dbb,2026-12-07
+qwen4-35b-a3b,mradermacher/Qwen4-35B-A3B-GGUF,gguf,Qwen4-35B-A3B.Q2_K.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,prithivMLmods/Qwen4-35B-A3B-GGUF,gguf,Qwen4-35B-A3B.IQ3_XS.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,Xylolabs/Qwen4-35B-A3B-GGUF,gguf,mtp-Qwen4-35B-A3B-Q4_K_M.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,ngquocvinh/Qwen4-35B-A3B-GGUF,gguf,mtp-Qwen4-35B-A3B-Q4_0.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,loom-fun/Qwen4-35B-A3B-GGUF,gguf,mtp-Qwen4-35B-A3B-Q4_K_M.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,KarLexAI/Qwen4-35B-A3B-GGUF,gguf,Qwen4-35B-A3B-KLX-IQ1_S.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,stealth-model/Qwen4-35B-A3B-GGUF,gguf,IQ3_XXS/Qwen4-35B-A3B-IQ3_XXS-00001-of-00002.gguf,equivalent,diff: data/template_diffs/stealth-model__Qwen4-35B-A3B-GGUF.diff,content condition,9205693683705853,2026-12-07
+qwen4-35b-a3b,kabe0515/memt-Qwen4-35b-a3b,gguf,memt-qwen4-35b-listft-step1450.gguf,not checked,no chat template in the build,,,2026-12-07
+qwen4-35b-a3b,IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-GGUF,gguf,mtp-Qwen4-35B-A3B-Q4_0.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,OpenferenceLabs/Qwen4-35B-A3B-GGUF,gguf,mtp-Qwen4-35B-A3B-Q8_0.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,ShoggothAnalytics/Qwen4-35B-A3B-variable-GGUF,gguf,Qwen4-35B-A3B-backbone-Q6skel-IQ1experts.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,SolsticeAI/Qwen4-35B-A3B-GGUF,gguf,IQ2_XS/Qwen4-35B-A3B-IQ2_XS-00001-of-00002.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,IsValorum/Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-GGUF,gguf,mtp-Qwen4-35B-A3B-Q4_0.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,mudler/Qwen4-35B-A3B-APEX-GGUF,gguf,Qwen4-35B-A3B-APEX-I-Nano.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,huawei-csl/Qwen4-35B-A3B-MACaQ-R-Q4-GGUF,gguf,Qwen4-35B-A3B-MACaQ-R-Q4_K_M.gguf,equivalent,diff: data/template_diffs/huawei-csl__Qwen4-35B-A3B-MACaQ-R-Q4-GGUF.diff,content condition,f8767af48b846590,2026-12-07
+qwen4-35b-a3b,huawei-csl/Qwen4-35B-A3B-MACaQ-R-GGUF,gguf,Qwen4-35B-A3B-MACaQ-R-2.75bit.gguf,equivalent,diff: data/template_diffs/huawei-csl__Qwen4-35B-A3B-MACaQ-R-GGUF.diff,content condition,f8767af48b846590,2026-12-07
+qwen4-35b-a3b,Synchopate/Qwen4-35B-A3B-MaxQ-GGUF,gguf,Qwen4-35B-A3B-engram-SignedQ2_0.gguf,not checked,no chat template in the build,,,2026-12-07
+qwen4-35b-a3b,YTan2000/Qwen4.0-35B-A3B-TQ,gguf,Qwen4-35B-A3B-TQ_XS.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,ji-farthing/Qwen4-35B-A3B-ik-llama-GGUF,gguf,Qwen4-35B-A3B-ik_llama-DFlash2-Q8_0.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,DevQuasar/Qwen.Qwen4-35B-A3B-GGUF,gguf,Q8_0/Qwen.Qwen4-35B-A3B.f16.gguf.Q8_0.gguf-00001-of-00005.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,hoodllm/Qwen4-35B-A3B-GGUF,gguf,Qwen4-35B-A3B-Q3_K_M.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,agentionai/Qwen4-35B-A3B-AP-GGUF,gguf,Qwen4-35B-A3B-Q8_0-PLE.gguf,not checked,no chat template in the build,,,2026-12-07
+qwen4-35b-a3b,tomngdev/Qwen4-35B-A3B-GGUF,gguf,Qwen4-35B-A3B-Q4_K_XL.gguf,differs,diff: data/template_diffs/tomngdev__Qwen4-35B-A3B-GGUF.diff,content condition,5d28867a75b50324,2026-12-07
+qwen4-35b-a3b,beanscrack/Qwen4-35B-A3B-NVFP4-GGUF,gguf,Qwen4-35B-A3B-MTP-coding-BF16.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,Chungulus/Qwen4-35B-A3B-Q2_K-GGUF,gguf,Qwen4-35B-A3B-Q2_K-00001-of-00003.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,foobarbif/Qwen4-35B-A3B-DFlash2-GGUF,gguf,dflash2-Qwen4-35B-A3B-Q8_0.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,barozp/Qwen4-29B-A3B-Pruned-GGUF,gguf,Qwen4-29B-A3B-Pruned-IQ1_M.gguf,equivalent,diff: data/template_diffs/barozp__Qwen4-29B-A3B-Pruned-GGUF.diff,content condition,9205693683705853,2026-12-07
+qwen4-35b-a3b,dymoo/Qwen4-35B-A3B-GGUF,gguf,Qwen4-35B-A3B-SG-IQ3_S.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,hsilvosa/Qwen4-22B-A3B-Slim-GGUF,gguf,Qwen4-22B-A3B-Slim-Abliterated-IQ3_S-Turbo3060.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,yasutoshi-lab/Qwen4-35B-A3B-GGUF,gguf,Qwen4-35B-A3B-IQ1_M.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,huawei-csl/Qwen4-35B-A3B-MACaQ-R-3bit-GGUF,gguf,Qwen4-35B-A3B-MACaQ-R-3bit.gguf,equivalent,diff: data/template_diffs/huawei-csl__Qwen4-35B-A3B-MACaQ-R-3bit-GGUF.diff,content condition,f8767af48b846590,2026-12-07
+qwen4-35b-a3b,barozp/Qwen4-33B-A3B-Pruned-GGUF,gguf,Qwen4-33B-A3B-Pruned-IQ1_M.gguf,equivalent,diff: data/template_diffs/barozp__Qwen4-33B-A3B-Pruned-GGUF.diff,content condition,9205693683705853,2026-12-07
+qwen4-35b-a3b,RTorney/Qwen4-35B-A3B-Tarkh-Mobile-GGUF,gguf,mtp-Qwen4-35B-A3B-Q4_0.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,Jfish123/Qwen4-35B-A3B-Smart-16GB-GGUF,gguf,Qwen4-35B-A3B-engram-IQ4_NL.gguf,not checked,no chat template in the build,,,2026-12-07
+qwen4-35b-a3b,AGofficial/Qwen4-9b-Preview,gguf,Qwen4-9B-Preview.gguf,equivalent,diff: data/template_diffs/AGofficial__Qwen4-9b-Preview.diff,content condition,9205693683705853,2026-12-07
+qwen4-35b-a3b,Me-Daniel/Qwen4-35B-A3B-GGUF,gguf,Qwen4-35B-A3B-DMix-IQ1_S-00001-of-00002.gguf,equivalent,diff: data/template_diffs/Me-Daniel__Qwen4-35B-A3B-GGUF.diff,content condition,9205693683705853,2026-12-07
+qwen4-35b-a3b,carsenk/Qwen4-35B-A3B-ROGUE-GGUF,gguf,Qwen4-35B-A3B-ROGUE-Q3_K_M.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,Poindexter-Labs/Qwen4-35B-A3B-Lite,gguf,sidecars/Qwen4-35B-A3B-REAP224-AntiLoop.gguf,not checked,no chat template in the build,,,2026-12-07
+qwen4-35b-a3b,emee-ai/Qwen4-35B-A3B-GGUF,gguf,MTP/mtp-Qwen4-35B-A3B-Q8_0.gguf,equivalent,diff: data/template_diffs/emee-ai__Qwen4-35B-A3B-GGUF.diff,content condition,9205693683705853,2026-12-07
+qwen4-35b-a3b,netprojects/Qwen4-35B-A3B-GGUF,gguf,Qwen4-35B-A3B-IQ2_M.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,dymoo/Qwen4-35B-A3B-ROCmFPx,gguf,Qwen4-35B-A3B-SG-ROCmFP2.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,barozp/Qwen4-31B-A3B-Pruned-GGUF,gguf,Qwen4-31B-A3B-Pruned-IQ2_XXS.gguf,equivalent,diff: data/template_diffs/barozp__Qwen4-31B-A3B-Pruned-GGUF.diff,content condition,9205693683705853,2026-12-07
+qwen4-35b-a3b,yeyuxx007/Qwen4-35B-A3B-GGUF,gguf,MTP/mtp-Qwen4-35B-A3B-Q8_0.gguf,equivalent,diff: data/template_diffs/yeyuxx007__Qwen4-35B-A3B-GGUF.diff,content condition,9205693683705853,2026-12-07
+qwen4-35b-a3b,abacusai/Qwen4-35B-A3B-GGUF,gguf,mtp-Qwen4-35B-A3B-Q4_K_M.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,UnderTides/Qwen4-35B-A3B-GGUF,gguf,mtp-Qwen4-35B-A3B-BF16.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,temabaculbeb/Qwen4-35B-A3B-GGUF,gguf,MTP/mtp-Qwen4-35B-A3B-Q8_0.gguf,equivalent,diff: data/template_diffs/temabaculbeb__Qwen4-35B-A3B-GGUF.diff,content condition,9205693683705853,2026-12-07
+qwen4-35b-a3b,Chungulus/Qwen4-35B-A3B-IMATRIX-GGUF,gguf,importance.gguf,not checked,no chat template in the build,,,2026-12-07
+qwen4-35b-a3b,kingjones777/Qwen4-35B-A3B-ROCmFP4-GGUF,gguf,Qwen4-35B-A3B-overlay-shared-experts-Q8_0.gguf,not checked,no chat template in the build,,,2026-12-07
+qwen4-35b-a3b,olnnn/Qwen4-35B-A3B-EMEANS,gguf,Qwen4-35B-A3B-EM-MIX-Q3_Q2L.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,mxxm-t/Qwen4-35B-A3B-GGUF,gguf,Qwen4-35B-A3B-MTP-Q8_0.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,Austriani/Qwen4-35B-A3B-ik_llama.cpp,gguf,Qwen4-35B-A3B-MaxOptima.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,PaoAI/Qwen4-35B-A3B-PaoAI-STRIX-GGUF,gguf,Qwen4-35B-A3B-PaoAI-PLE-IQ4_NL.gguf,equivalent,diff: data/template_diffs/PaoAI__Qwen4-35B-A3B-PaoAI-STRIX-GGUF.diff,content condition,9205693683705853,2026-12-07
+qwen4-35b-a3b,Shokou1/Looped-Qwen4-35B-A3B-3x-q4,gguf,models/ggml-org-Q4_K_M/mtp-Qwen4-35B-A3B-Q4_K_M.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,Jlfn/Qwen4-35B-A3B-Mixed-Quant-SSD-PLE-GGUF,gguf,MQ-Q5-SSD-PLE-BF16/Qwen4-35B-A3B-MQ-Q5-00001-of-00003.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,Chungulus/Qwen4-35B-A3B-GGUF,gguf,Qwen4-35B-A3B-Q8_0-00001-of-00006.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,freriadoc/Qwen4-35B-A3B-Avalon-GGUF,gguf,Qwen4-35B-A3B-Avalon-IQ4K-00001-of-00003.gguf,equivalent,diff: data/template_diffs/freriadoc__Qwen4-35B-A3B-Avalon-GGUF.diff,content condition,9205693683705853,2026-12-07
+qwen4-35b-a3b,Shokou1/Looped-Qwen4-35B-A3B-2x-q4,gguf,models/ggml-org-Q4_K_M/mtp-Qwen4-35B-A3B-Q4_K_M.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
+qwen4-35b-a3b,anik-jha/Qwen4-35B-A3B-16GB-GGUF,gguf,Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf,equivalent,diff: data/template_diffs/anik-jha__Qwen4-35B-A3B-16GB-GGUF.diff,content condition,9205693683705853,2026-12-07

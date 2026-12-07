@@ -29,6 +29,7 @@ falcon-h1-34b,loads,falcon_h1,,2026-12-01,0.8.1
 falcon-h1r-7b,loads,falcon_h1,,2026-12-01,0.8.1
 fastwebmiia-7b,not checked,,config.json: HTTP 403 (gated?),2026-12-01,0.8.1
 flint-v1.1,loads,flint,,2026-12-03,0.8.1
+flung-8b,unsupported,flung,model type not in mlx-vlm,2026-12-07,0.8.3
 gams3-12b-instruct,loads,gemma3_text,,2026-12-01,0.8.1
 gemma-4-26b-a4b,loads,gemma4,,2026-12-01,0.8.1
 gemma-4-31b,loads,gemma4,,2026-12-01,0.8.1
@@ -99,6 +100,7 @@ qwen-sea-lion-v5-397b-a17b-plus,loads,qwen4_exp,,2026-12-01,0.8.1
 qwen3-swallow-32b-rl,loads,qwen3,,2026-12-01,0.8.1
 qwen3.8-27b,loads,qwen3_5,,2026-12-01,0.8.1
 qwen3.8-flash-next,loads,qwen4_exp,,2026-12-01,0.8.1
+qwen4-35b-a3b,loads,qwen4_moe,,2026-12-07,0.8.3
 raon-1-mini,not checked,raon1_mini,mxfp8 release: the load check covers bf16 and FP8 weights only,2026-12-01,0.8.1
 salamandra-7b,loads,llama,,2026-12-01,0.8.1
 sarvam-105b-1711,unsupported,sarvam_mla,model type not in mlx-vlm,2026-12-01,0.8.1
