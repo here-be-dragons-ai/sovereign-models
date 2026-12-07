@@ -27,3 +27,6 @@ raon-1-mini,KRAFTON/Raon-1-mini-mlx,4,"NVFP4 experts, MXFP8 head; needs the bund
 flint-v1.1,lmstudio-community/flint-v1.1-MLX-8bit,8,
 flint-v1.1,lmstudio-community/flint-v1.1-MLX-4bit,4,
 embla-1.1,sevren-ai/Embla1-1-4bit,4,official; the original release itself (QAT 4 bit); needs embla-metal
+qwen4-35b-a3b,mlx-community/Qwen4-35B-A3B-4bit,4,
+qwen4-35b-a3b,mlx-community/Qwen4-35B-A3B-8bit,8,
+flung-8b,Xylolabs/flung-8b-MLX-4bit,4,"standalone flung_mlx.py runtime, not mlx-lm or mlx-vlm"

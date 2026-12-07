@@ -254,3 +254,4 @@ prelude,pretraining,OpusMT and HPLT translation models,european,machine translat
 ergo,posttraining,"Amazon Nova 2 Lite, Amazon Nova Premier",own,synthetic training data (AI Act summary 2.5; stage not stated)
 ergo,posttraining,Unnamed third-party models,unknown,synthetic or augmented training data (AI Act summary 2.5; not named)
 embla-1,posttraining,Unnamed open model (Embla 1.1 environments),unknown,"generated tool schemas, SQLite worlds, tasks and verifiers of 68 synthetic RL environments for Embla 1.1"
+flung,judge,Qwen3.5-122B-A10B,foreign,rates chat completions for the DPO pairs and judges general chat and instruction following in RL

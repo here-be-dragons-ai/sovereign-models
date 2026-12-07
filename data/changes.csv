@@ -363,3 +363,5 @@ date,model,field,old,new,reason
 2026-12-03,embla-1.1,model,,listed,"New release found in the review of 2026-12-03, listed next to Embla 1"
 2026-12-03,llama-3.1-estllm-70b-instruct-0826,model,listed,,Replaced by Llama 3.1 EstLLM 70B Instruct 1126 (current release of the family)
 2026-12-03,llama-3.1-estllm-70b-instruct-1126,model,,listed,New release found in the review of 2026-12-03
+2026-12-07,flung-8b,model,,listed,"New: FLUNG 8B, Black Forest Labs' first language model (a language flow model, trained from scratch); excluded for its non-commercial licence (CC BY-NC 4.0)"
+2026-12-07,qwen4-35b-a3b,model,,listed,"New comparison model: Qwen4-35B-A3B, the first open Qwen4 release (Apache-2.0)"

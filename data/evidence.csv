@@ -1430,3 +1430,26 @@ family,flint,noncommercial,no,https://huggingface.co/RecursiveSI/flint-v1.1,,202
 family,flint,use_policy_binding,no,https://huggingface.co/RecursiveSI/flint-v1.1,,2026-12-03,claude-opus-5-5
 family,flint,inherited_terms,no,https://huggingface.co/RecursiveSI/flint-v1.1,,2026-12-03,claude-opus-5-5
 family,flint,policy_updatable,no,https://huggingface.co/RecursiveSI/flint-v1.1,,2026-12-03,claude-opus-5-5
+family,flung,init_random,yes,https://arxiv.org/html/2612.06003v1,we train exclusively on open-source data and rely on no external pre-trained models,2026-12-07,claude-opus-5-5
+family,flung,base_model,none,https://arxiv.org/html/2612.06003v1,we train exclusively on open-source data and rely on no external pre-trained models,2026-12-07,claude-opus-5-5
+family,flung,data_downloadable,part,https://huggingface.co/black-forest-labs/flung-8b,No training data is redistributed with this model.,2026-12-07,claude-opus-5-5
+family,flung,datasets_named,yes,https://huggingface.co/black-forest-labs/flung-8b,"Main data sources: Nemotron-CC, Nemotron pre-training code and math, FinePDFs-Edu, FineMath, Dolma 3 Dolmino",2026-12-07,claude-opus-5-5
+family,flung,data_shares,yes,https://arxiv.org/html/2612.06003v1,"Nemotron-CC v2, high quality ( NVIDIA, 2025a ) 36 %",2026-12-07,claude-opus-5-5
+family,flung,pretraining_site,not stated,https://arxiv.org/html/2612.06003v1,,2026-12-07,claude-opus-5-5
+family,flung,licence_text,cc-by-nc-4.0,https://huggingface.co/black-forest-labs/flung-8b,license: cc-by-nc-4.0,2026-12-07,claude-opus-5-5
+family,flung,licence_modified,no,https://huggingface.co/black-forest-labs/flung-8b,,2026-12-07,claude-opus-5-5
+family,flung,noncommercial,yes,https://huggingface.co/black-forest-labs/flung-8b,non-commercial research on language flow models and non-autoregressive generation,2026-12-07,claude-opus-5-5
+family,flung,use_policy_binding,no,https://huggingface.co/black-forest-labs/flung-8b,,2026-12-07,claude-opus-5-5
+family,flung,inherited_terms,no,https://huggingface.co/black-forest-labs/flung-8b,,2026-12-07,claude-opus-5-5
+family,flung,policy_updatable,no,https://huggingface.co/black-forest-labs/flung-8b/blob/main/LICENSE,,2026-12-07,claude-opus-5-5
+family,qwen4,base_model,none,https://huggingface.co/Qwen/Qwen4-35B-A3B,Training Stage: Pre-training & Post-training,2026-12-07,claude-opus-5-5
+family,qwen4,data_downloadable,not stated,https://huggingface.co/Qwen/Qwen4-35B-A3B,,2026-12-07,claude-opus-5-5
+family,qwen4,datasets_named,no,https://huggingface.co/Qwen/Qwen4-35B-A3B,,2026-12-07,claude-opus-5-5
+family,qwen4,data_shares,no,https://huggingface.co/Qwen/Qwen4-35B-A3B,,2026-12-07,claude-opus-5-5
+family,qwen4,pretraining_site,not stated,https://huggingface.co/Qwen/Qwen4-35B-A3B,,2026-12-07,claude-opus-5-5
+family,qwen4,licence_text,apache-2.0,https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/LICENSE,Apache License Version 2.0,2026-12-07,claude-opus-5-5
+family,qwen4,licence_modified,no,https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/LICENSE,,2026-12-07,claude-opus-5-5
+family,qwen4,noncommercial,no,https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/LICENSE,,2026-12-07,claude-opus-5-5
+family,qwen4,use_policy_binding,no,https://huggingface.co/Qwen/Qwen4-35B-A3B,,2026-12-07,claude-opus-5-5
+family,qwen4,inherited_terms,no,https://huggingface.co/Qwen/Qwen4-35B-A3B,,2026-12-07,claude-opus-5-5
+family,qwen4,policy_updatable,no,https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/LICENSE,,2026-12-07,claude-opus-5-5

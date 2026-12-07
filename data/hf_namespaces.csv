@@ -4,6 +4,7 @@ namespace,kind,verified,fullname,checked
 1bit-MONSTER,org,false,1bit-MONSTER,2026-12-03
 6block,org,true,6block,2026-12-03
 899400HS,user,false,tech,2026-12-03
+AGofficial,user,false,AGGG,2026-12-07
 AMAImedia,user,false,amaimediacom,2026-12-03
 AXERA-TECH,org,false,AXERA,2026-12-03
 AXONVERTEX-AI-RESEARCH,user,false,KRISHNENDU DASGUPTA,2026-12-03
@@ -105,6 +106,7 @@ IsValorum,user,false,IsValorum,2026-12-03
 Ishowbackup,user,false,Nguyễn Minh Tâm,2026-12-03
 Jamphus,user,false,Chih-Hsueh Huang,2026-12-03
 Jerzman,user,false,Paweł Jerzmanowski,2026-12-03
+Jfish123,user,false,jack fish,2026-12-07
 Jlfn,user,false,JLFN,2026-12-03
 Joakimpalm-Zen,user,false,Joakim Palm,2026-12-03
 John1604,user,false,"John1604 -- Applied LLM, AML2 Lab",2026-12-03
@@ -170,6 +172,7 @@ OfflineBase,user,false,Offline Base,2026-12-03
 Omega-Factory,org,false,Omega Factory,2026-12-03
 OnlyTextLLMs,org,false,OnlyTextLLMs,2026-12-03
 OpenLLM-France,org,false,OpenLLM France,2026-12-03
+OpenferenceLabs,user,false,Openference Labs,2026-12-07
 Openintelligent123,user,false,Open intelligent,2026-12-03
 PORTULAN,org,false,PORTULAN,2026-12-03
 PaddlePaddle,org,true,PaddlePaddle,2026-12-03
@@ -178,6 +181,7 @@ Pauliehedron,user,false,Pauliehedron,2026-12-03
 PleIAs,org,false,PleIAs,2026-12-03
 Pleasegodnomorestop,user,false,J Rock,2026-12-03
 PocketWeights,org,false,PocketWeights,2026-12-03
+Poindexter-Labs,org,false,Poindexter Labs,2026-12-07
 Prompt48,user,false,Prompt Engineer,2026-12-03
 ProprietaryLegal,user,false,Nick Mermiges,2026-12-03
 QQZ2026,user,false,WilsonZ,2026-12-03
@@ -196,6 +200,8 @@ SciTools,org,false,"Scientific Toolworks, Inc.",2026-12-03
 Scientist42,user,false,Scientist42,2026-12-03
 Sciguy429,user,false,Namy Mc Nameface,2026-12-03
 Serveurperso,user,false,Serveurperso,2026-12-03
+ShoggothAnalytics,org,false,Shoggoth Analytics,2026-12-07
+Shokou1,user,false,Shokou,2026-12-07
 Shrijanagain,user,false,SHRIJAN KUMAR TIWARI,2026-12-03
 Sin0n0me,user,false,nano sinonome,2026-12-03
 SixVolts,user,false,SixVolts,2026-12-03
@@ -203,6 +209,7 @@ Smnbrzq,user,false,Simin barazandeh,2026-12-03
 Smoffyy,user,false,Smoffyy,2026-12-03
 Snowsh1ne,user,false,Snowsh1ne,2026-12-03
 SoAIHQ,user,false,SoAI,2026-12-03
+SolsticeAI,user,false,SolsticeAI,2026-12-07
 SpeederX,user,false,Federico Piana,2026-12-03
 SpermAI,user,false,Spermial The Second,2026-12-03
 StickyWorm,user,false,Joel,2026-12-03
@@ -218,6 +225,7 @@ Tianming6233,user,false,天命,2026-12-03
 TildeAI,org,false,Tilde,2026-12-03
 TribeBlend,org,false,TribeBlend,2026-12-03
 Tsunderee,user,false,Tsunderka,2026-12-03
+UnderTides,user,false,UnderTides,2026-12-07
 UnitGrief,user,false,Oleg Gusev,2026-12-03
 Uzbekswe,user,false,Mukhammadali,2026-12-03
 VECTORVV1,user,false,RAIDERONV1,2026-12-03
@@ -244,6 +252,7 @@ ZERO-POINT-AI,org,true,ZERO-POINT-INTELLIGENCE,2026-12-03
 Zir0n666,user,false,Артем Султанов,2026-12-03
 aaa2015,user,false,aaa2015,2026-12-03
 aaardpark,user,false,Andrew P,2026-12-03
+abacusai,org,true,"Abacus.AI, Inc.",2026-12-07
 abenzerps,user,false,Ahmet Benzer,2026-12-03
 achu00,user,false,Achu Mukundan,2026-12-03
 aclava,user,false,Mike,2026-12-03
@@ -280,12 +289,15 @@ axteam,org,false,WINSTECHNET_AX,2026-12-03
 baa-ai,org,false,baa.ai,2026-12-03
 backpack-run,org,false,Backpack,2026-12-03
 baidu,org,true,BAIDU,2026-12-03
+barozp,user,false,barozp,2026-12-07
 bartowski,user,false,Bartowski,2026-12-03
 basecompute,org,true,Base Compute,2026-12-03
 batiai,org,false,BatiAI,2026-12-03
+beanscrack,user,false,Xiutong Wu,2026-12-07
 beleata74,user,false,none,2026-12-03
 bipul22,user,false,kumar bipul,2026-12-03
 bjivanovich,user,false,Alejandro Melo,2026-12-03
+black-forest-labs,org,true,Black Forest Labs,2026-12-07
 bluevoid-pl,user,false,Blue Void,2026-12-03
 bobchenyx,user,false,Bobchenyx,2026-12-03
 bowmanslayer,user,false,libo,2026-12-03
@@ -333,6 +345,7 @@ drluoto,user,false,Johannes Luoto,2026-12-03
 drofn,user,false,drofn,2026-12-03
 duarteocarmo,user,false,Duarte O.Carmo,2026-12-03
 dustin2050,user,false,Dustin,2026-12-03
+dymoo,user,false,Dylan Moore,2026-12-07
 dzannotti,user,false,Daniele Zannotti,2026-12-03
 eaddario,user,false,Ed Addario,2026-12-03
 ebircak,user,false,Erik Bircak,2026-12-03
@@ -341,6 +354,7 @@ ellamind,org,false,ellamind,2026-12-03
 elsatch,user,false,elsatch,2026-12-03
 elvezjp,org,false,ELVEZ Inc. / 株式会社 エルブズ,2026-12-03
 emariefl,user,false,Emily Faust,2026-12-03
+emee-ai,user,false,emeeai,2026-12-07
 empero-ai,user,false,Empero,2026-12-03
 ericrisco,user,false,Eric,2026-12-03
 erics465,user,false,Eric S,2026-12-03
@@ -354,6 +368,7 @@ faruk-zahiragic,user,false,Faruk Zahiragic,2026-12-03
 fenyo,user,false,Alexandre Fenyo,2026-12-03
 fernandoruiz,user,false,Fernando Ruiz,2026-12-03
 flaviodelgrosso,user,false,Flavio Del Grosso,2026-12-03
+foobarbif,user,false,foobar biff,2026-12-07
 fraQtl,org,false,fraQtl AI Research ,2026-12-03
 fractaldactal,user,false,Ryan Davis,2026-12-03
 frankmorales2020,user,false,Frank Morales,2026-12-03
@@ -387,6 +402,8 @@ hermitdave,user,false,Hermit Dave,2026-12-03
 hoodllm,user,false,HoodLLM,2026-12-03
 hridya423,user,false,Hridya Agrawal,2026-12-03
 hrm-labs,user,false,HRM,2026-12-03
+hsilvosa,user,false,Hugo Silvosa Cuervo,2026-12-07
+huawei-csl,org,true,HUAWEI Computing Systems Lab,2026-12-07
 hydaitw,user,false,hydai,2026-12-03
 hyukudan,user,false,Sergio Carrasco,2026-12-03
 iasarkar,user,false,Sam,2026-12-03
@@ -459,6 +476,7 @@ llmware,org,false,llmware,2026-12-03
 lmcoleman,user,false,Lucas Coleman,2026-12-03
 lmsolo-community,org,false,lmsolo-community,2026-12-03
 lmstudio-community,org,false,LM Studio Community,2026-12-03
+loom-fun,org,false,Loom Fun,2026-12-07
 lxe,user,false,Aleksey Smolenchuk,2026-12-03
 m-polignano,user,false,Marco Polignano,2026-12-03
 magnitudedev,org,false,Magnitude,2026-12-03
@@ -513,7 +531,9 @@ naver-hyperclovax,org,false,HyperCLOVA X,2026-12-03
 nazeshinjite,user,false,nazeshinjite,2026-12-03
 needmorevramog,user,false,Need More VRAM,2026-12-03
 neopolita,user,false,neopolita,2026-12-03
+netprojects,org,false,NetProjects,2026-12-07
 neuralll,user,false,neuralll,2026-12-03
+ngquocvinh,user,false,Nguyen Quoc Vinh,2026-12-07
 nguyenthilaitrieulong,user,false,Lai Nguyen,2026-12-03
 ngxson,user,false,Xuan-Son Nguyen,2026-12-03
 nhay103,user,false,Elliott,2026-12-03
@@ -529,6 +549,7 @@ nvidia,org,true,NVIDIA,2026-12-03
 nwtgck,user,false,Ryo Ota,2026-12-03
 oki0ki,user,false,oki0ki@hotmail.com,2026-12-03
 oki692,user,false,oki,2026-12-03
+olnnn,user,false,huh,2026-12-07
 omegabasel,user,false,Omegabasel,2026-12-03
 omersx,user,false,omer salam,2026-12-03
 omko-ai,org,false,Omko AI,2026-12-03
@@ -599,6 +620,7 @@ stefan-terdell-cleura,user,false,Stefan Terdell,2026-12-03
 stefancosma,user,false,Stefan Cosma,2026-12-03
 stepii,user,false,Stepan Klymonchuk,2026-12-03
 stevelikesrhino,user,false,Steve,2026-12-03
+strata-engine,user,false,Niko Veit,2026-12-07
 sweetand,user,false,Druzd,2026-12-03
 swiss-ai,org,false,Swiss AI Initiative,2026-12-03
 tablinum,org,false,tablinum,2026-12-03
@@ -610,6 +632,7 @@ taurusduan,user,false,taurus,2026-12-03
 technicallyAnnoyed,user,false,DeezNuts,2026-12-03
 teex-pt,org,false,TEEX,2026-12-03
 teleprint-me,org,true,teleprint-me,2026-12-03
+temabaculbeb,user,false,Артемий Васильев,2026-12-07
 tencent,org,true,Tencent,2026-12-03
 tensorblock,org,false,TensorBlock,2026-12-03
 thecodehaider,user,false,Muhammad Haider,2026-12-03
@@ -620,6 +643,7 @@ timidan,user,false,timi x,2026-12-03
 timmyboy26,user,false,timmy,2026-12-03
 tjusto2409,user,false,sxthumb,2026-12-03
 tokyotech-llm,org,false,tokyotech-llm,2026-12-03
+tomngdev,user,false,Tom,2026-12-07
 tonidurans,user,false,Antonio Jose Duran Sanchez,2026-12-03
 tooltd,user,false,Tuan,2026-12-03
 topabaem,user,false,pabaem,2026-12-03
@@ -655,6 +679,7 @@ wyrmiyu,user,false,Sandi Wallendahl,2026-12-03
 xCloudinfo,org,false,xCloudinfo Corp.Limited,2026-12-03
 xautonomics,user,false,Constantine Andreev,2026-12-03
 yasutoshi-lab,user,false,yasutoshi-lab,2026-12-03
+yeyuxx007,user,false,yeyuxx008,2026-12-07
 ygoayu,user,false,ayu go,2026-12-03
 yogeshjog,user,false,yogesh jog,2026-12-03
 z-lab,org,true,Z Lab,2026-12-03
