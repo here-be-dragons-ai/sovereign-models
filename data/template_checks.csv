@@ -13,21 +13,6 @@ lucie-7b,mradermacher/Lucie-7B-Instruct-v1.1-GGUF,gguf,Lucie-7B-Instruct-v1.1.Q2
 lucie-7b,DevQuasar-9/OpenLLM-France.Lucie-7B-Instruct-v1.1-GGUF,gguf,OpenLLM-France.Lucie-7B-Instruct-v1.1.Q2_K.gguf,identical,,,22f812b8dce1664c,2026-12-01
 lucie-7b,tensorblock/Lucie-7B-Instruct-v1.1-GGUF,gguf,Lucie-7B-Instruct-v1.1-Q2_K.gguf,identical,,,22f812b8dce1664c,2026-12-01
 lucie-7b,keisuke-miyako/Lucie-7B-Instruct-v1.1-gguf-q4_k_m,gguf,Lucie-7B-Instruct-v1.1-Q4_k_m.gguf,identical,,,22f812b8dce1664c,2026-12-01
-eurollm-22b,utter-project/EuroLLM-22B-Instruct-2512,original,tokenizer_config.json,reference,,,bec7b0d3706bc383,2026-12-01
-eurollm-22b,mlx-community/EuroLLM-22B-Instruct-2512-mlx-8bit,mlx,chat_template.jinja,identical,,,bec7b0d3706bc383,2026-12-01
-eurollm-22b,mlx-community/EuroLLM-22B-Instruct-2512-mlx-4bit,mlx,chat_template.jinja,identical,,,bec7b0d3706bc383,2026-12-01
-eurollm-22b,bartowski/utter-project_EuroLLM-22B-Instruct-2512-GGUF,gguf,utter-project_EuroLLM-22B-Instruct-2512-IQ2_XS.gguf,identical,,,bec7b0d3706bc383,2026-12-01
-eurollm-22b,mradermacher/EuroLLM-22B-Instruct-2512-GGUF,gguf,EuroLLM-22B-Instruct-2512.Q2_K.gguf,identical,,,bec7b0d3706bc383,2026-12-01
-eurollm-22b,mradermacher/EuroLLM-22B-Instruct-2512-i1-GGUF,gguf,EuroLLM-22B-Instruct-2512.i1-IQ1_S.gguf,identical,,,bec7b0d3706bc383,2026-12-01
-eurollm-22b,MichaelJ2026/EuroLLM-22B-Instruct-2512-Q4_K_M-GGUF,gguf,eurollm-22b-instruct-2512-q4_k_m.gguf,identical,,,bec7b0d3706bc383,2026-12-01
-eurollm-22b,DevQuasar/utter-project.EuroLLM-22B-Instruct-2512-GGUF,gguf,utter-project.EuroLLM-22B-Instruct-2512.Q2_K.gguf,identical,,,bec7b0d3706bc383,2026-12-01
-eurollm-22b,peekman/EuroLLM-22B-Instruct-2512-Q5_K_M-GGUF,gguf,eurollm-22b-instruct-2512-q5_k_m.gguf,identical,,,bec7b0d3706bc383,2026-12-01
-eurollm-22b,sixelasacul/EuroLLM-22B-it-GGUF,gguf,eurollm-22b-it-Q2_K.gguf,identical,,,bec7b0d3706bc383,2026-12-01
-eurollm-9b,utter-project/EuroLLM-9B-Instruct-2512,original,chat_template.jinja,reference,,,bec7b0d3706bc383,2026-12-01
-eurollm-9b,mradermacher/EuroLLM-9B-Instruct-2512-GGUF,gguf,EuroLLM-9B-Instruct-2512.Q2_K.gguf,identical,,,bec7b0d3706bc383,2026-12-01
-eurollm-9b,mradermacher/EuroLLM-9B-Instruct-2512-i1-GGUF,gguf,EuroLLM-9B-Instruct-2512.i1-IQ1_S.gguf,identical,,,bec7b0d3706bc383,2026-12-01
-eurollm-9b,stefancosma/EuroLLM-9B-Instruct-2512-Q4_K_M-GGUF,gguf,eurollm-9b-instruct-2512-q4_k_m.gguf,not checked,no chat template in the build,,,2026-12-01
-eurollm-9b,keisuke-miyako/EuroLLM-9B-Instruct-2512-gguf-q4_k_m,gguf,EuroLLM-9B-Instruct-2512-Q4_k_m.gguf,identical,,,bec7b0d3706bc383,2026-12-01
 alia-40b,BSC-LT/ALIA-40b-instruct-2606,original,chat_template.jinja,reference,,,6b960bf989ea4c88,2026-12-01
 alia-40b,tonidurans/ALIA-40b-instruct-2605-mlx-q4,mlx,chat_template.jinja,differs,diff: data/template_diffs/tonidurans__ALIA-40b-instruct-2605-mlx-q4.diff,,4dc4f644f5283366,2026-12-01
 alia-40b,BSC-LT/ALIA-40b-instruct-2606-GGUF,gguf,ALIA-40b-instruct-2606-Q8_0.gguf,identical,,,6b960bf989ea4c88,2026-12-01
@@ -1196,9 +1181,6 @@ latxa-3-122b-a10b,mradermacher/Latxa-3-122B-A10B-i1-GGUF,gguf,Latxa-3-122B-A10B.
 latxa-3-122b-a10b,bartowski/HiTZ_Latxa-3-122B-A10B-GGUF,gguf,HiTZ_Latxa-3-122B-A10B-IQ1_S.gguf,identical,,content condition;date or time;long string literal,1c045368fc826cf6,2026-12-01
 latxa-3-122b-a10b,mradermacher/Latxa-3-122B-A10B-GGUF,gguf,Latxa-3-122B-A10B.Q2_K.gguf,identical,,content condition;date or time;long string literal,1c045368fc826cf6,2026-12-01
 latxa-3-122b-a10b,itzune/Latxa-3-122B-A10B-GGUF,gguf,HiTZ-Latxa-3-122B-A10B-Q4_K_M-00001-of-00002.gguf,identical,,content condition;date or time;long string literal,1c045368fc826cf6,2026-12-01
-eurollm1.5-9b-base,utter-project/EuroLLM1.5-9B-Base,original,,not checked,no chat template in the repo,,,2026-12-01
-eurollm1.5-9b-base,mradermacher/EuroLLM1.5-9B-Base-i1-GGUF,gguf,EuroLLM1.5-9B-Base.i1-IQ1_S.gguf,not checked,no chat template in the build,,,2026-12-01
-eurollm1.5-9b-base,mradermacher/EuroLLM1.5-9B-Base-GGUF,gguf,EuroLLM1.5-9B-Base.Q2_K.gguf,not checked,no chat template in the build,,,2026-12-01
 villanova2-15b-a3b,VillanovaAI/Villanova2-15B-A3B,original,,not checked,download failed: HTTP Error 403: Forbidden,,,2026-12-01
 villanova2-15b-a3b,VillanovaAI/Villanova2-15B-A3B-GGUF,gguf,,not checked,download failed: HTTP Error 403: Forbidden,,,2026-12-01
 embla-1,sevren-ai/Embla1-bf16,original,chat_template.jinja,reference,,content condition;long string literal,d54d462e9af27517,2026-12-01
@@ -1455,3 +1437,21 @@ qwen4-35b-a3b,Chungulus/Qwen4-35B-A3B-GGUF,gguf,Qwen4-35B-A3B-Q8_0-00001-of-0000
 qwen4-35b-a3b,freriadoc/Qwen4-35B-A3B-Avalon-GGUF,gguf,Qwen4-35B-A3B-Avalon-IQ4K-00001-of-00003.gguf,equivalent,diff: data/template_diffs/freriadoc__Qwen4-35B-A3B-Avalon-GGUF.diff,content condition,9205693683705853,2026-12-07
 qwen4-35b-a3b,Shokou1/Looped-Qwen4-35B-A3B-2x-q4,gguf,models/ggml-org-Q4_K_M/mtp-Qwen4-35B-A3B-Q4_K_M.gguf,identical,,content condition,4e40f3e710cc3fcf,2026-12-07
 qwen4-35b-a3b,anik-jha/Qwen4-35B-A3B-16GB-GGUF,gguf,Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf,equivalent,diff: data/template_diffs/anik-jha__Qwen4-35B-A3B-16GB-GGUF.diff,content condition,9205693683705853,2026-12-07
+eurollm-22b,utter-project/EuroLLM-22B-Instruct-2512,original,tokenizer_config.json,reference,,,bec7b0d3706bc383,2026-12-08
+eurollm-22b,mlx-community/EuroLLM-22B-Instruct-2512-mlx-8bit,mlx,chat_template.jinja,identical,,,bec7b0d3706bc383,2026-12-08
+eurollm-22b,mlx-community/EuroLLM-22B-Instruct-2512-mlx-4bit,mlx,chat_template.jinja,identical,,,bec7b0d3706bc383,2026-12-08
+eurollm-22b,bartowski/utter-project_EuroLLM-22B-Instruct-2512-GGUF,gguf,utter-project_EuroLLM-22B-Instruct-2512-IQ2_XS.gguf,identical,,,bec7b0d3706bc383,2026-12-08
+eurollm-22b,mradermacher/EuroLLM-22B-Instruct-2512-GGUF,gguf,EuroLLM-22B-Instruct-2512.Q2_K.gguf,identical,,,bec7b0d3706bc383,2026-12-08
+eurollm-22b,mradermacher/EuroLLM-22B-Instruct-2512-i1-GGUF,gguf,EuroLLM-22B-Instruct-2512.i1-IQ1_S.gguf,identical,,,bec7b0d3706bc383,2026-12-08
+eurollm-22b,MichaelJ2026/EuroLLM-22B-Instruct-2512-Q4_K_M-GGUF,gguf,eurollm-22b-instruct-2512-q4_k_m.gguf,identical,,,bec7b0d3706bc383,2026-12-08
+eurollm-22b,DevQuasar/utter-project.EuroLLM-22B-Instruct-2512-GGUF,gguf,utter-project.EuroLLM-22B-Instruct-2512.Q2_K.gguf,identical,,,bec7b0d3706bc383,2026-12-08
+eurollm-22b,peekman/EuroLLM-22B-Instruct-2512-Q5_K_M-GGUF,gguf,eurollm-22b-instruct-2512-q5_k_m.gguf,identical,,,bec7b0d3706bc383,2026-12-08
+eurollm-22b,sixelasacul/EuroLLM-22B-it-GGUF,gguf,eurollm-22b-it-Q2_K.gguf,identical,,,bec7b0d3706bc383,2026-12-08
+eurollm-9b,utter-project/EuroLLM-9B-Instruct-2512,original,chat_template.jinja,reference,,,bec7b0d3706bc383,2026-12-08
+eurollm-9b,mradermacher/EuroLLM-9B-Instruct-2512-GGUF,gguf,EuroLLM-9B-Instruct-2512.Q2_K.gguf,identical,,,bec7b0d3706bc383,2026-12-08
+eurollm-9b,mradermacher/EuroLLM-9B-Instruct-2512-i1-GGUF,gguf,EuroLLM-9B-Instruct-2512.i1-IQ1_S.gguf,identical,,,bec7b0d3706bc383,2026-12-08
+eurollm-9b,stefancosma/EuroLLM-9B-Instruct-2512-Q4_K_M-GGUF,gguf,eurollm-9b-instruct-2512-q4_k_m.gguf,not checked,no chat template in the build,,,2026-12-08
+eurollm-9b,keisuke-miyako/EuroLLM-9B-Instruct-2512-gguf-q4_k_m,gguf,EuroLLM-9B-Instruct-2512-Q4_k_m.gguf,identical,,,bec7b0d3706bc383,2026-12-08
+eurollm1.5-9b-base,utter-project/EuroLLM1.5-9B-Base,original,,not checked,no chat template in the repo,,,2026-12-08
+eurollm1.5-9b-base,mradermacher/EuroLLM1.5-9B-Base-i1-GGUF,gguf,EuroLLM1.5-9B-Base.i1-IQ1_S.gguf,not checked,no chat template in the build,,,2026-12-08
+eurollm1.5-9b-base,mradermacher/EuroLLM1.5-9B-Base-GGUF,gguf,EuroLLM1.5-9B-Base.Q2_K.gguf,not checked,no chat template in the build,,,2026-12-08

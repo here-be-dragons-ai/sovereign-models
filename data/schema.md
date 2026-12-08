@@ -195,7 +195,8 @@ personal account), in that order; ties by downloads or bits.
   xLSTM dimensions). `revision` is the full commit id the repo had on the day in
   `fetched`; `config.json` and the model card are read at exactly that commit.
 - `hf_namespaces.csv` (`scripts/classify_namespaces.py`): whether each cited Hub namespace is an
-  organisation or a user, and whether the Hub has verified it.
+  organisation or a user, and whether the Hub has verified it. `fullname` is the display name of
+  an organisation; it stays empty for personal accounts.
 - `mlx_support.csv` (`scripts/check_mlx_support.py`): whether mlx-vlm loads the checkpoint,
   checked from `config.json` and safetensors headers, with the mlx-vlm revision.
 - `llama_cpp_support.csv` (`scripts/check_llama_cpp_support.py`): whether the latest llama.cpp

@@ -18,12 +18,12 @@ domyn-edge-sft,unsupported,domynedge,model type not in mlx-vlm,2026-12-01,0.8.1
 domyn-small,loads,nemotron,,2026-12-01,0.8.1
 embla-1,unsupported,embla,model type not in mlx-vlm,2026-12-01,0.8.1
 embla-1.1,unsupported,embla,model type not in mlx-vlm,2026-12-03,0.8.1
-ergo,unsupported,ergo,model type not in mlx-vlm,2026-12-03,0.8.1
+ergo,not checked,ergo,mxfp4 release: the load check covers bf16 and FP8 weights only,2026-12-07,0.8.3
 ernie-5.5-flash-base,not checked,ernie5_5_moe,FP8 scale layout not handled by the check: ValueError: FP8 weight without its scale: model.layers.0.mlp.down_proj.weight,2026-12-01,0.8.1
 ernie-5.5-flash-preview,not checked,ernie5_5_moe,FP8 scale layout not handled by the check: ValueError: FP8 weight without its scale: model.layers.0.mlp.down_proj.weight,2026-12-01,0.8.1
-eurollm-22b,loads,llama,,2026-12-01,0.8.1
-eurollm-9b,loads,llama,,2026-12-01,0.8.1
-eurollm1.5-9b-base,loads,llama,,2026-12-01,0.8.1
+eurollm-22b,loads,llama,,2026-12-08,0.8.3
+eurollm-9b,loads,llama,,2026-12-08,0.8.3
+eurollm1.5-9b-base,loads,llama,,2026-12-08,0.8.3
 exaone-4.5-33b,unsupported,exaone4_5,model type not in mlx-vlm,2026-12-01,0.8.1
 falcon-h1-34b,loads,falcon_h1,,2026-12-01,0.8.1
 falcon-h1r-7b,loads,falcon_h1,,2026-12-01,0.8.1

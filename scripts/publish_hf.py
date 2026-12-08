@@ -159,7 +159,9 @@ def main():
             shutil.copy(ROOT / "dist" / name, tmp / name)
         shutil.copy(ROOT / "METHODOLOGY.md", tmp / "METHODOLOGY.md")
         shutil.copytree(ROOT / "data", tmp / "data")
+        # Diffs of builds that no longer differ (or left the list) are removed on the Hub too.
         api.upload_folder(repo_id=dataset_id, repo_type="dataset", folder_path=tmp,
+                          delete_patterns=["data/template_diffs/*"],
                           commit_message="Update scorecard")
     print(f"dataset  https://huggingface.co/datasets/{dataset_id}")
     if args.tag:

@@ -337,9 +337,14 @@ The dataset contains public information from the Hugging Face Hub about builds o
 models: namespaces (organisations and personal accounts), download and like counts, and the chat
 templates in the published files, with the result of comparing them with the original. It is
 processed to show users which builds are faithful to the original (legitimate interest in the
-integrity of model distribution). No other personal data is collected. To have a namespace removed
+integrity of model distribution). Personal accounts are recorded by their namespace only; their
+display names are not stored. No other personal data is collected. To have a namespace removed
 or a result reviewed, open an issue or write to the contact on https://here-be-dragons.ai/contact.
-A template result of `needs review` calls for a look, not a verdict.
+The privacy policy of the operator is at https://here-be-dragons.ai/datenschutz.
+
+A template result of `differs` or `needs review` describes a difference from the original's
+template or a construct that calls for a look; it is not a verdict on the build or its publisher.
+Many differences are harmless (a fixed bug, a different tool-call format).
 
 ## Not legal advice
 

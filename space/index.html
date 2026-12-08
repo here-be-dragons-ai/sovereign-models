@@ -161,7 +161,8 @@
     <br><span data-t="fitNote"></span>
     <br><span data-t="legalNote"></span>
     <br><span data-t="operator"></span> <a href="https://here-be-dragons.ai/impressum" target="_blank" rel="noopener" data-t="imprint"></a> ·
-    <a href="https://here-be-dragons.ai/contact" target="_blank" rel="noopener" data-t="contact"></a>
+    <a href="https://here-be-dragons.ai/contact" target="_blank" rel="noopener" data-t="contact"></a> ·
+    <a href="https://here-be-dragons.ai/datenschutz" target="_blank" rel="noopener" data-t="privacy"></a>
   </footer>
 </main>
 <div id="backdrop"></div>
@@ -190,7 +191,7 @@ const STR = {
       mlx_vlm: "mlx-vlm", llama_cpp: "llama.cpp", mlxbuild: "MLX build", flags: "Flags" },
     legalNote: "The tiers classify published facts and are not legal advice; check the licence yourself before use.",
     operator: "Operated by Here Be Dragons – Verein für verantwortungsvolle Mensch-Maschine-Zukünfte, Dornbirn (Austria).",
-    imprint: "Imprint", contact: "Contact", mkCompute: "compute: Europe", mkData: d => `data: ${d}`,
+    imprint: "Imprint", contact: "Contact", privacy: "Privacy", mkCompute: "compute: Europe", mkData: d => `data: ${d}`,
     mkComputeTitle: "Pre-training ran in Europe (sourced)", mkDataTitle: "Training data open or documented (sourced)",
     isNew: "new", changed: "changed", verifiedTag: "✓ verified", verifiedNote: "measured so far: our own builds only", beyond: "beyond max",
     overviewTiers: "European models by tier", overviewShares: "Share of models with …", europe: "Europe", outside: "outside Europe",
@@ -202,7 +203,7 @@ const STR = {
     issuersLegend: "Source issuers:", countRule: "only provider, official, academic and press sources that we checked count for the tier.",
     lastReviewed: "Last reviewed", providerRepo: "provider repo", pinned: "commit read on", params: "parameters", ctxWord: "context",
     lineage: "Lineage and openness", informative: "(informative, not part of the tier)", onMac: "On a Mac",
-    notChecked: "not checked, does not count", archived: "archived", modelSource: "model source", sourceOf: s => `${s} source`,
+    asOf: d => `as of ${d}`, notChecked: "not checked, does not count", archived: "archived", modelSource: "model source", sourceOf: s => `${s} source`,
     hubMeta: "Hub metadata",
     rows: { Provider: "Provider", "Country / region": "Country / region", Control: "Control", Family: "Family", Origin: "Origin",
       Licence: "Licence", "Training data": "Training data", "Training compute": "Training compute",
@@ -214,7 +215,7 @@ const STR = {
     weightsLine: (a, b) => `Weights: ${a} GB at 4 bit, ${b} GB at 8 bit`,
     flagsW: "Flags", involvement: "Our involvement", notesW: "Notes", changesW: "Changes",
     mlxBuilds: "MLX builds", ggufBuilds: (n, k) => `GGUF builds (${n}, top ${k})`, downloads: "downloads",
-    tplLine: "Chat templates of the builds against the original", checkedOn: d => `(checked ${d})`,
+    tplLine: "Chat templates of the builds against the original", notVerdict: "(a difference from the original, not a verdict on the build or its publisher)", checkedOn: d => `(checked ${d})`,
     close: "Close",
   },
   de: {
@@ -238,7 +239,7 @@ const STR = {
       mlx_vlm: "mlx-vlm", llama_cpp: "llama.cpp", mlxbuild: "MLX-Build", flags: "Hinweise" },
     legalNote: "Die Stufen ordnen veröffentlichte Fakten ein und sind keine Rechtsberatung; prüfen Sie die Lizenz vor der Nutzung selbst.",
     operator: "Betrieben von Here Be Dragons – Verein für verantwortungsvolle Mensch-Maschine-Zukünfte, Dornbirn (Österreich).",
-    imprint: "Impressum", contact: "Kontakt", mkCompute: "Training: Europa", mkData: d => `Daten: ${({open: "offen", documented: "dokumentiert"})[d] || d}`,
+    imprint: "Impressum", contact: "Kontakt", privacy: "Datenschutz", mkCompute: "Training: Europa", mkData: d => `Daten: ${({open: "offen", documented: "dokumentiert"})[d] || d}`,
     mkComputeTitle: "Vortraining in Europa (belegt)", mkDataTitle: "Trainingsdaten offen oder dokumentiert (belegt)",
     isNew: "neu", changed: "geändert", verifiedTag: "✓ verifiziert", verifiedNote: "bisher gemessen: nur unsere eigenen Builds", beyond: "über Maximum",
     overviewTiers: "Europäische Modelle nach Stufe", overviewShares: "Anteil der Modelle mit …", europe: "Europa", outside: "außerhalb Europas",
@@ -250,7 +251,7 @@ const STR = {
     issuersLegend: "Herausgeber der Quellen:", countRule: "nur geprüfte Quellen von Anbietern, Behörden, Wissenschaft und Presse zählen für die Stufe.",
     lastReviewed: "Zuletzt geprüft", providerRepo: "Repo des Anbieters", pinned: "Commit gelesen am", params: "Parameter", ctxWord: "Kontext",
     lineage: "Herkunft und Offenheit", informative: "(zur Information, nicht Teil der Stufe)", onMac: "Auf dem Mac",
-    notChecked: "nicht geprüft, zählt nicht", archived: "archiviert", modelSource: "Quelle (Modell)", sourceOf: s => `Quelle (${({provider:"Anbieter",family:"Familie"})[s] || s})`,
+    asOf: d => `Stand ${d}`, notChecked: "nicht geprüft, zählt nicht", archived: "archiviert", modelSource: "Quelle (Modell)", sourceOf: s => `Quelle (${({provider:"Anbieter",family:"Familie"})[s] || s})`,
     hubMeta: "Hub-Metadaten",
     rows: { Provider: "Anbieter", "Country / region": "Land / Region", Control: "Kontrolle", Family: "Familie", Origin: "Herkunft der Gewichte",
       Licence: "Lizenz", "Training data": "Trainingsdaten", "Training compute": "Trainingsort",
@@ -262,7 +263,7 @@ const STR = {
     weightsLine: (a, b) => `Gewichte: ${a} GB bei 4 Bit, ${b} GB bei 8 Bit`,
     flagsW: "Hinweise", involvement: "Unsere Beteiligung", notesW: "Notizen", changesW: "Änderungen",
     mlxBuilds: "MLX-Builds", ggufBuilds: (n, k) => `GGUF-Builds (${n}, Top ${k})`, downloads: "Downloads",
-    tplLine: "Chat-Templates der Builds gegenüber dem Original", checkedOn: d => `(geprüft ${d})`,
+    tplLine: "Chat-Templates der Builds gegenüber dem Original", notVerdict: "(eine Abweichung vom Original, kein Urteil über den Build oder seinen Herausgeber)", checkedOn: d => `(geprüft ${d})`,
     close: "Schließen",
   },
 };
@@ -301,6 +302,19 @@ const HELP = {
     llama_cpp: { supported: "Architektur im Konverter von llama.cpp registriert", unsupported: "Architektur nicht im Konverter von llama.cpp" },
   },
 };
+
+// Shown instead of the stored value where a bare "no" could read as a finding about the provider.
+const SHOWN = {
+  en: {
+    ai_act_summary: { yes: "published", no: "none found in the provider's published documents (as of the source date below)", unknown: "not checked" },
+    cop_signatory: { yes: "signatory", no: "not on the Commission's list of signatories (as of the source date below)", unknown: "not checked" },
+  },
+  de: {
+    ai_act_summary: { yes: "veröffentlicht", no: "in den veröffentlichten Dokumenten des Anbieters nicht gefunden (Stand: Datum der Quelle unten)", unknown: "nicht geprüft" },
+    cop_signatory: { yes: "unterzeichnet", no: "nicht auf der Unterzeichnerliste der Kommission (Stand: Datum der Quelle unten)", unknown: "nicht geprüft" },
+  },
+};
+const shown = (field, v) => esc((SHOWN[lang][field] || {})[v] || v);
 
 // ── State ──────────────────────────────────────────────────────────────────
 const COLS = [
@@ -499,7 +513,8 @@ function tpl(b) {
   const text = ok ? "template ✓ " + b.template_check : "template: " + b.template_check;
   // The reason is always shown, with the diff linked where there is one.
   const reason = (b.template_reason || "").replace(/;?\s*diff: \S+/, "").trim();
-  const why = ok ? "" : (reason ? " — " + esc(reason) : "") + (diff ? " " + link(DIFF_BASE + diff, "diff") : "");
+  const why = ok ? "" : (reason ? " — " + esc(reason) : "") + (diff ? " " + link(DIFF_BASE + diff, "diff") : "") +
+    ` <i class="src">${esc(t("notVerdict"))}</i>`;
   return ` <span class="src">${esc(text)}</span>${why}`;
 }
 function sources(m, field) {
@@ -508,6 +523,7 @@ function sources(m, field) {
     return badge("provider", issuerLabel("provider")) + link(`https://huggingface.co/api/models/${m.hf_repo}`, t("hubMeta"));
   return s.map(x => badge(x.issuer, issuerLabel(x.issuer)) +
     link(x.url, x.scope === "model" ? t("modelSource") : t("sourceOf", x.scope)) +
+    (x.retrieved ? ` · ${esc(t("asOf", x.retrieved))}` : "") +
     (x.archive_url ? " · " + link(x.archive_url, t("archived")) : "") +
     (x.checked === "yes" ? "" : ` · <i>${esc(t("notChecked"))}</i>`) +
     (x.note ? " — " + esc(x.note) : "")).join("<br>") || "—";
@@ -529,8 +545,8 @@ function detail(id) {
     [R.Licence, `${valueWithHelp("license_class", m.license_class)} — ${esc(m.license)}`, "license_class"],
     [R["Training data"], valueWithHelp("data", m.data), "data"],
     [R["Training compute"], valueWithHelp("compute", m.compute), "compute"],
-    [R["AI Act training summary"], esc(m.ai_act_summary), "ai_act_summary"],
-    [R["GPAI Code of Practice"], esc(m.cop_signatory), "cop_signatory"],
+    [R["AI Act training summary"], shown("ai_act_summary", m.ai_act_summary), "ai_act_summary"],
+    [R["GPAI Code of Practice"], shown("cop_signatory", m.cop_signatory), "cop_signatory"],
   ];
   const builds = m.mlx_builds.map(b => badge(b.publisher, PUBLISHER[b.publisher] + (b.verified_org ? " ✓ verified" : "")) +
     `${link("https://huggingface.co/" + b.repo, b.repo)} (${esc(b.bits)} bit)` + tpl(b) + verified(b)).join("<br>");
@@ -562,7 +578,7 @@ function detail(id) {
         (max ${esc(m.max_context || "?")})</li>
       <li>llama.cpp: <b>${esc(m.llama_cpp)}</b>${m.llama_cpp_detail ? " — " + esc(m.llama_cpp_detail) : ""} <span class="src">${esc(t("checkedOn", m.llama_cpp_checked || "—"))}</span></li>
       ${m.gguf_list.length ? `<li>${esc(t("ggufBuilds", m.gguf_builds, m.gguf_list.length))}:<br>${m.gguf_list.map(b => badge(b.publisher, PUBLISHER[b.publisher] + (b.verified_org ? " ✓ verified" : "")) + link("https://huggingface.co/" + b.repo, b.repo) + ` <span class="src">${esc(b.downloads)} ${esc(t("downloads"))}</span>` + tpl(b)).join("<br>")}</li>` : ""}
-      ${m.template_check ? `<li>${esc(t("tplLine"))}: <b>${esc(m.template_check)}</b> <span class="src">(${esc(m.template_check_detail)})</span></li>` : ""}
+      ${m.template_check ? `<li>${esc(t("tplLine"))}: <b>${esc(m.template_check)}</b> <span class="src">(${esc(m.template_check_detail)})</span>${["differs", "needs review"].includes(m.template_check) ? ` <i class="src">${esc(t("notVerdict"))}</i>` : ""}</li>` : ""}
       ${builds ? `<li>${esc(t("mlxBuilds"))} <span class="src">(${esc(t("verifiedNote"))})</span>:<br>${builds}</li>` : ""}
     </ul>
     </div>
@@ -597,7 +613,7 @@ function renderCompare() {
     [R.Control, m => esc(m.control) + (m.majority_owner ? ` (${esc(m.majority_owner)})` : "")],
     [R.Origin, m => valueWithHelp("origin", m.origin)], [R.Licence, m => valueWithHelp("license_class", m.license_class) + `<div class="src">${esc(m.license)}</div>`],
     [R["Training data"], m => valueWithHelp("data", m.data)], [R["Training compute"], m => valueWithHelp("compute", m.compute)],
-    [R["AI Act training summary"], m => esc(m.ai_act_summary)], [R["GPAI Code of Practice"], m => esc(m.cop_signatory)],
+    [R["AI Act training summary"], m => shown("ai_act_summary", m.ai_act_summary)], [R["GPAI Code of Practice"], m => shown("cop_signatory", m.cop_signatory)],
     [R["Teacher models"], m => esc(m.teacher_origin)], [R.Reproducibility, m => esc(m.recipe)],
     [R["Terms can change later"], m => esc(m.terms_can_change)], [R.Languages, m => m.languages ? esc(t("ofEu", m.eu_languages)) : esc(t("unknownW"))],
     [R.Parameters, m => esc(m.params_b)], [R.Context, m => esc(m.context)],
