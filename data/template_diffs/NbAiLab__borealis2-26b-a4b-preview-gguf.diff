@@ -1,11 +1,8 @@
---- original/default
-+++ build/default
-@@ -183,7 +183,7 @@
- {#- ===== SETUP ===== -#}
- {%- set ns = namespace(prev_message_type=None, prev_non_tool_role=None) -%}
- {%- set loop_messages = messages -%}
--{%- set enable_thinking = enable_thinking | default(false) -%}
-+{%- set enable_thinking = false -%}
- {%- set preserve_thinking = preserve_thinking | default(false) -%}
- {{- bos_token -}}
- {#- Handle System/Tool Definitions Block -#}
+# The chat template of NbAiLab/borealis2-26b-a4b-preview-gguf differs from the original's (NbAiLab/borealis2-26b-a4b-preview).
+# Not reproduced here: the original is under a licence of class 'custom', and the
+# dataset (CC BY 4.0) does not copy its files. Compare them on the Hub:
+#   https://huggingface.co/NbAiLab/borealis2-26b-a4b-preview/tree/main
+#   https://huggingface.co/NbAiLab/borealis2-26b-a4b-preview-gguf/tree/main
+# Template digests (sha256 over the named templates, first 16 hex digits):
+#   original d7d4d0047903c0c9
+#   build    ded195c682b884d1

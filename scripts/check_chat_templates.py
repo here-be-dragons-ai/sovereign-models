@@ -11,7 +11,9 @@ after normalising whitespace, and scans every template for risky constructs.
     $PY scripts/check_chat_templates.py kolibri-1    # only these model ids
 
 Writes data/template_checks.csv (one row per template) and, for every build
-that differs, a unified diff in data/template_diffs/<repo>.diff.
+that differs, a unified diff in data/template_diffs/<repo>.diff. Where the original is
+under a custom, non-commercial or unclear licence, that file only names the difference and
+links both repos, so the dataset carries no copy of the template.
 
 WHERE THE TEMPLATE IS. Originals and MLX builds: chat_template.jinja,
 chat_template.json, tokenizer_config.json or processor_config.json, in that
@@ -68,6 +70,9 @@ FIELDS = ["id", "repo", "kind", "file", "status", "reason", "findings", "sha256"
 TEMPLATE_FILES = ("chat_template.jinja", "chat_template.json", "tokenizer_config.json",
                   "processor_config.json")
 TEMPLATE_DIRS = ("tokenizer-compat/",)
+# Templates of originals under these licence classes are not copied into the dataset (the
+# dataset is CC BY 4.0): their diff file names the difference and links both files instead.
+NO_COPY = {"custom", "nc", "unclear"}
 CHUNK = 4 << 20
 MAX_HEADER = 64 << 20
 
@@ -328,6 +333,27 @@ def digest(templates):
     return hashlib.sha256(json.dumps(templates, sort_keys=True).encode()).hexdigest()[:16]
 
 
+def licence_classes():
+    """Licence class per model id: the model's override, else its family's."""
+    fam = {f["id"]: f["license_class"] for f in csv.DictReader(open(DATA / "families.csv"))}
+    return {m["id"]: m.get("license_class") or fam.get(m["family_id"], "")
+            for m in csv.DictReader(open(DATA / "scorecard.csv"))}
+
+
+def diff_note(original, repo, licence, sha_orig, sha_build):
+    """Stands in for a unified diff where the original's template must not be copied."""
+    return (f"# The chat template of {repo} differs from the original's ({original}).\n"
+            f"# Not reproduced here: the original is under a licence of class '{licence}', and the\n"
+            f"# dataset (CC BY 4.0) does not copy its files. Compare them on the Hub:\n"
+            f"#   https://huggingface.co/{original}/tree/main\n"
+            f"#   https://huggingface.co/{repo}/tree/main\n"
+            f"# Template digests (sha256 over the named templates, first 16 hex digits):\n"
+            f"#   original {sha_orig}\n#   build    {sha_build}\n")
+
+
+LICENCE = {}
+
+
 def check_model(mid, original, builds, today):
     rows = []
     try:
@@ -378,7 +404,9 @@ def check_model(mid, original, builds, today):
         if diff:
             DIFFS.mkdir(parents=True, exist_ok=True)
             path = DIFFS / (repo.replace("/", "__") + ".diff")
-            path.write_text(diff)
+            licence = LICENCE.get(mid, "")
+            path.write_text(diff_note(original, repo, licence, digest(orig), row["sha256"])
+                            if licence in NO_COPY else diff)
             row["reason"] = f"diff: {path.relative_to(DATA.parent)}"
         if new:
             review = reviewed(repo, row["sha256"])
@@ -401,6 +429,7 @@ def main():
             continue
         for b in csv.DictReader(open(DATA / name)):
             builds.setdefault(b["id"], []).append((kind, b["repo"]))
+    LICENCE.update(licence_classes())
     wanted = set(sys.argv[1:])
     old = []
     if wanted and OUT.exists():

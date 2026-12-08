@@ -2,10 +2,10 @@
  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
  "bomFormat": "CycloneDX",
  "specVersion": "1.6",
- "serialNumber": "urn:uuid:361d4052-4c20-5697-b566-2e127edfbdf0",
+ "serialNumber": "urn:uuid:6bcca73d-ba32-5b5b-bbde-2ea5fbe77fc0",
  "version": 1,
  "metadata": {
-  "timestamp": "2026-12-07T00:00:00Z",
+  "timestamp": "2026-12-08T00:00:00Z",
   "component": {
    "type": "data",
    "bom-ref": "sovereign-models-scorecard",
@@ -19,7 +19,7 @@
     ]
    },
    "name": "sovereign-models-scorecard",
-   "version": "2026-12-07",
+   "version": "2026-12-08",
    "description": "Open-weight language models rated on sovereignty from a European point of view: provider and control, origin of the weights, licence, training data and compute. Tiers are computed by rules; every fact has a source.",
    "licenses": [
     {
@@ -1762,7 +1762,7 @@
    },
    "group": "utter-project",
    "name": "EuroLLM-22B-Instruct-2512",
-   "version": "8c6ed5c8d18527d9daed994f645032b86c53f0bb",
+   "version": "e689d865bb4ef02485e6f61a2035cbcd79592abe",
    "description": "EuroLLM 22B Instruct 2512 by EuroLLM consortium (Unbabel, IST Lisbon, U. Edinburgh, ...) (PT). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
    "licenses": [
     {
@@ -1771,19 +1771,19 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/utter-project/EuroLLM-22B-Instruct-2512@8c6ed5c8d18527d9daed994f645032b86c53f0bb",
+   "purl": "pkg:huggingface/utter-project/EuroLLM-22B-Instruct-2512@e689d865bb4ef02485e6f61a2035cbcd79592abe",
    "pedigree": {
     "notes": "Origin of the weights: scratch"
    },
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/utter-project/EuroLLM-22B-Instruct-2512/tree/8c6ed5c8d18527d9daed994f645032b86c53f0bb",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
+     "url": "https://huggingface.co/utter-project/EuroLLM-22B-Instruct-2512/tree/e689d865bb4ef02485e6f61a2035cbcd79592abe",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-08"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/utter-project/EuroLLM-22B-Instruct-2512/blob/8c6ed5c8d18527d9daed994f645032b86c53f0bb/README.md"
+     "url": "https://huggingface.co/utter-project/EuroLLM-22B-Instruct-2512/blob/e689d865bb4ef02485e6f61a2035cbcd79592abe/README.md"
     },
     {
      "type": "evidence",
@@ -1997,7 +1997,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-12-01"
+     "value": "2026-12-08"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -2050,7 +2050,7 @@
    },
    "group": "utter-project",
    "name": "EuroLLM-9B-Instruct-2512",
-   "version": "def82454026b0353f12e48a0de081a9ed380d91e",
+   "version": "3dcf0d2fdca79437374e961445db788db296e14c",
    "description": "EuroLLM 9B Instruct 2512 by EuroLLM consortium (Unbabel, IST Lisbon, U. Edinburgh, ...) (PT). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
    "licenses": [
     {
@@ -2059,19 +2059,19 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/utter-project/EuroLLM-9B-Instruct-2512@def82454026b0353f12e48a0de081a9ed380d91e",
+   "purl": "pkg:huggingface/utter-project/EuroLLM-9B-Instruct-2512@3dcf0d2fdca79437374e961445db788db296e14c",
    "pedigree": {
     "notes": "Origin of the weights: continued-own"
    },
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/utter-project/EuroLLM-9B-Instruct-2512/tree/def82454026b0353f12e48a0de081a9ed380d91e",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
+     "url": "https://huggingface.co/utter-project/EuroLLM-9B-Instruct-2512/tree/3dcf0d2fdca79437374e961445db788db296e14c",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-08"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/utter-project/EuroLLM-9B-Instruct-2512/blob/def82454026b0353f12e48a0de081a9ed380d91e/README.md"
+     "url": "https://huggingface.co/utter-project/EuroLLM-9B-Instruct-2512/blob/3dcf0d2fdca79437374e961445db788db296e14c/README.md"
     },
     {
      "type": "evidence",
@@ -2295,7 +2295,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-12-01"
+     "value": "2026-12-08"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -11894,7 +11894,7 @@
    },
    "group": "utter-project",
    "name": "EuroLLM1.5-9B-Base",
-   "version": "0f4905e395a270102d00d57707b7d5fb58524559",
+   "version": "87fed48c31381d00e83af3cd3c9994d81525a38e",
    "description": "EuroLLM 1.5 9B Base by EuroLLM consortium (Unbabel, IST Lisbon, U. Edinburgh, ...) (PT). Tier C: European provider, but a non-European base model or a custom licence",
    "licenses": [
     {
@@ -11903,19 +11903,19 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/utter-project/EuroLLM1.5-9B-Base@0f4905e395a270102d00d57707b7d5fb58524559",
+   "purl": "pkg:huggingface/utter-project/EuroLLM1.5-9B-Base@87fed48c31381d00e83af3cd3c9994d81525a38e",
    "pedigree": {
     "notes": "Origin of the weights: unknown"
    },
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/utter-project/EuroLLM1.5-9B-Base/tree/0f4905e395a270102d00d57707b7d5fb58524559",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
+     "url": "https://huggingface.co/utter-project/EuroLLM1.5-9B-Base/tree/87fed48c31381d00e83af3cd3c9994d81525a38e",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-08"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/utter-project/EuroLLM1.5-9B-Base/blob/0f4905e395a270102d00d57707b7d5fb58524559/README.md"
+     "url": "https://huggingface.co/utter-project/EuroLLM1.5-9B-Base/blob/87fed48c31381d00e83af3cd3c9994d81525a38e/README.md"
     },
     {
      "type": "evidence",
@@ -12084,7 +12084,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-12-01"
+     "value": "2026-12-08"
     },
     {
      "name": "sovereign-models:last_reviewed",

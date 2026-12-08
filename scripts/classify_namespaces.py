@@ -42,7 +42,10 @@ def classify(ns):
     for kind, path in (("org", f"organizations/{ns}/overview"), ("user", f"users/{ns}/overview")):
         try:
             info = api(path)
-            return kind, str(bool(info.get("isVerified"))).lower(), info.get("fullname", "")
+            # Display names only for organisations: a personal account's name is personal
+            # data the scorecard does not need (data minimisation, METHODOLOGY "Privacy").
+            name = info.get("fullname", "") if kind == "org" else ""
+            return kind, str(bool(info.get("isVerified"))).lower(), name
         except urllib.error.HTTPError as e:
             if e.code != 404:
                 raise

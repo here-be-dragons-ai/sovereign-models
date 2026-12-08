@@ -1,17 +1,8 @@
---- original/default
-+++ build/default
-@@ -37,11 +37,11 @@
- 
- {%- if not reasoning_effort is defined %}
-     {%- set reasoning_effort = 'high' %}
--{%- elif reasoning_effort not in ['no_think', 'high'] %}
-+{%- elif reasoning_effort not in ['max', 'high', 'no_think'] %}
-     {%- if reasoning_effort is none %}
--        {{- raise_exception('reasoning_effort error : None, should be no_think/high') }}
-+        {{- raise_exception('reasoning_effort error : None, should be no_think/high/max') }}
-     {%- else %}
--        {{- raise_exception('reasoning_effort error : ' + reasoning_effort + ', should be no_think/high') }}
-+        {{- raise_exception('reasoning_effort error : ' + reasoning_effort + ', should be no_think/high/max') }}
-     {%- endif %}
- {%- endif %}
- 
+# The chat template of AtomicChat/Hy4-flash-GGUF differs from the original's (tencent/Hy4-flash).
+# Not reproduced here: the original is under a licence of class 'custom', and the
+# dataset (CC BY 4.0) does not copy its files. Compare them on the Hub:
+#   https://huggingface.co/tencent/Hy4-flash/tree/main
+#   https://huggingface.co/AtomicChat/Hy4-flash-GGUF/tree/main
+# Template digests (sha256 over the named templates, first 16 hex digits):
+#   original de97e380a3e15a47
+#   build    462790b8b8452c2a

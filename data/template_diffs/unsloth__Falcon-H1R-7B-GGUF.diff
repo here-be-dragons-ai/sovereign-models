@@ -1,21 +1,8 @@
---- original/default
-+++ build/default
-@@ -1,3 +1,4 @@
-+{# Unsloth template fixes #}
- {# --- System Prompt Handling --- #}
- {%- if messages and messages[0]['role'] == 'system' %}
-   {% set system_msg = messages[0]['content'] %}  
-@@ -56,7 +57,7 @@
-         {%- endif %}
-         {%- if loop.index0 > ns.last_query_index %}
-             {%- if loop.last or (not loop.last and reasoning_content) %}
--                {{- '<think>\n' + reasoning_content.strip('\n') + '\n</think>\n\n' + content.lstrip('\n') }}
-+                {%- if content is string %}{{- '<think>\n' + reasoning_content.strip('\n') + '\n</think>\n\n' + content.lstrip('\n') }}{%- endif %}
-             {%- else %}
-                 {{- content + '\n' }}
-             {%- endif %}
-@@ -99,3 +100,4 @@
-     {{- '<|im_start|>assistant\n' }}
-   {%- endif %}
- {%- endfor %}
-+{# Copyright 2025-present Unsloth. Apache 2.0 License. #}
+# The chat template of unsloth/Falcon-H1R-7B-GGUF differs from the original's (tiiuae/Falcon-H1R-7B).
+# Not reproduced here: the original is under a licence of class 'custom', and the
+# dataset (CC BY 4.0) does not copy its files. Compare them on the Hub:
+#   https://huggingface.co/tiiuae/Falcon-H1R-7B/tree/main
+#   https://huggingface.co/unsloth/Falcon-H1R-7B-GGUF/tree/main
+# Template digests (sha256 over the named templates, first 16 hex digits):
+#   original ec207ad4de4dd26e
+#   build    43306135c0812a6c

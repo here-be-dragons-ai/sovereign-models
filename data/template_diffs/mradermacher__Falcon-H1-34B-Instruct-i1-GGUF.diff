@@ -1,9 +1,8 @@
---- original/default
-+++ build/default
-@@ -13,5 +13,4 @@
-     {%- endif %}
- {%- endif %}{% for message in messages %}{%- if message.role != 'system' %}{{'<|im_start|>' + message['role'] + '
- ' + message['content'] + '<|im_end|>' + '
--'}}{%- endif %}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant
--' }}{% endif %}
-+'}}{%- endif %}{% endfor %}
+# The chat template of mradermacher/Falcon-H1-34B-Instruct-i1-GGUF differs from the original's (tiiuae/Falcon-H1-34B-Instruct).
+# Not reproduced here: the original is under a licence of class 'custom', and the
+# dataset (CC BY 4.0) does not copy its files. Compare them on the Hub:
+#   https://huggingface.co/tiiuae/Falcon-H1-34B-Instruct/tree/main
+#   https://huggingface.co/mradermacher/Falcon-H1-34B-Instruct-i1-GGUF/tree/main
+# Template digests (sha256 over the named templates, first 16 hex digits):
+#   original 8b71ed175db31374
+#   build    72751aa20052dd9f
