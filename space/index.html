@@ -157,7 +157,7 @@
     <a href="https://huggingface.co/datasets/here-be-dragons-ai/sovereign-models-scorecard/blob/main/scorecard.cdx.json" target="_blank" rel="noopener">CycloneDX</a> ·
     <a href="https://github.com/here-be-dragons-ai/sovereign-models" target="_blank" rel="noopener">GitHub</a> ·
     <a href="https://github.com/here-be-dragons-ai/sovereign-models/blob/main/METHODOLOGY.md" target="_blank" rel="noopener" data-t="methodology"></a> ·
-    <a href="https://github.com/here-be-dragons-ai/sovereign-models/issues" target="_blank" rel="noopener" data-t="corrections"></a>
+    <a href="https://github.com/here-be-dragons-ai/sovereign-models/issues/new?template=correction.yml" target="_blank" rel="noopener" data-t="corrections"></a>
     <br><span data-t="fitNote"></span>
     <br><span data-t="legalNote"></span>
     <br><span data-t="operator"></span> <a href="https://here-be-dragons.ai/impressum" target="_blank" rel="noopener" data-t="imprint"></a> ·
@@ -215,7 +215,8 @@ const STR = {
     weightsLine: (a, b) => `Weights: ${a} GB at 4 bit, ${b} GB at 8 bit`,
     flagsW: "Flags", involvement: "Our involvement", notesW: "Notes", changesW: "Changes",
     mlxBuilds: "MLX builds", ggufBuilds: (n, k) => `GGUF builds (${n}, top ${k})`, downloads: "downloads",
-    tplLine: "Chat templates of the builds against the original", notVerdict: "(a difference from the original, not a verdict on the build or its publisher)", checkedOn: d => `(checked ${d})`,
+    tplLine: "Chat templates of the builds against the original", notVerdict: "(The result describes a difference from the original and does not judge the build or its publisher.)",
+    reportLead: "Is something here wrong or outdated? Providers and everyone else can report it:", reportIssue: "report a correction (public)", reportContact: "contact form (not public)", checkedOn: d => `(checked ${d})`,
     close: "Close",
   },
   de: {
@@ -263,7 +264,8 @@ const STR = {
     weightsLine: (a, b) => `Gewichte: ${a} GB bei 4 Bit, ${b} GB bei 8 Bit`,
     flagsW: "Hinweise", involvement: "Unsere Beteiligung", notesW: "Notizen", changesW: "Änderungen",
     mlxBuilds: "MLX-Builds", ggufBuilds: (n, k) => `GGUF-Builds (${n}, Top ${k})`, downloads: "Downloads",
-    tplLine: "Chat-Templates der Builds gegenüber dem Original", notVerdict: "(eine Abweichung vom Original, kein Urteil über den Build oder seinen Herausgeber)", checkedOn: d => `(geprüft ${d})`,
+    tplLine: "Chat-Templates der Builds gegenüber dem Original", notVerdict: "(Das Ergebnis beschreibt eine Abweichung vom Original und bewertet weder den Build noch seinen Herausgeber.)",
+    reportLead: "Ist hier etwas falsch oder veraltet? Anbieter und alle anderen können es melden:", reportIssue: "Korrektur melden (öffentlich)", reportContact: "Kontaktformular (nicht öffentlich)", checkedOn: d => `(geprüft ${d})`,
     close: "Schließen",
   },
 };
@@ -306,12 +308,12 @@ const HELP = {
 // Shown instead of the stored value where a bare "no" could read as a finding about the provider.
 const SHOWN = {
   en: {
-    ai_act_summary: { yes: "published", no: "none found in the provider's published documents (as of the source date below)", unknown: "not checked" },
-    cop_signatory: { yes: "signatory", no: "not on the Commission's list of signatories (as of the source date below)", unknown: "not checked" },
+    ai_act_summary: { yes: "published", no: "none found in the provider's published documents (as of the date shown with the source)", unknown: "not checked" },
+    cop_signatory: { yes: "signatory", no: "not on the European Commission's list of signatories (as of the date shown with the source)", unknown: "not checked" },
   },
   de: {
-    ai_act_summary: { yes: "veröffentlicht", no: "in den veröffentlichten Dokumenten des Anbieters nicht gefunden (Stand: Datum der Quelle unten)", unknown: "nicht geprüft" },
-    cop_signatory: { yes: "unterzeichnet", no: "nicht auf der Unterzeichnerliste der Kommission (Stand: Datum der Quelle unten)", unknown: "nicht geprüft" },
+    ai_act_summary: { yes: "veröffentlicht", no: "in den veröffentlichten Dokumenten des Anbieters nicht gefunden (Stand: siehe Quelle)", unknown: "nicht geprüft" },
+    cop_signatory: { yes: "unterzeichnet", no: "nicht in der Unterzeichnerliste der EU-Kommission (Stand: siehe Quelle)", unknown: "nicht geprüft" },
   },
 };
 const shown = (field, v) => esc((SHOWN[lang][field] || {})[v] || v);
@@ -517,6 +519,9 @@ function tpl(b) {
     ` <i class="src">${esc(t("notVerdict"))}</i>`;
   return ` <span class="src">${esc(text)}</span>${why}`;
 }
+// A correction issue for this model, prefilled from the issue form .github/ISSUE_TEMPLATE/correction.yml.
+const correctionUrl = (m) => "https://github.com/here-be-dragons-ai/sovereign-models/issues/new?template=correction.yml" +
+  "&title=" + encodeURIComponent("Correction: " + m.name) + "&model=" + encodeURIComponent(m.id);
 function sources(m, field) {
   const s = m.sources.filter(x => x.field === field);
   if (!s.length && field === "license_class")
@@ -554,6 +559,7 @@ function detail(id) {
     <h2 id="ptitle">${esc(m.name)} <span class="tier ${esc(m.tier)}">${esc(tierLabel(m.tier))}</span>
       <button id="plink" class="src" style="border:1px solid var(--line);background:#fff;border-radius:6px;cursor:pointer;font-size:12px;vertical-align:middle">${esc(t("copyModelLink"))}</button></h2>
     <div class="src">${esc(tierText(m.tier))}</div>
+    <div class="src">${esc(t("reportLead"))} ${link(correctionUrl(m), t("reportIssue"))} · ${link("https://here-be-dragons.ai/contact", t("reportContact"))}</div>
     <p>${badge("provider", t("providerRepo") + (m.repo_verified_org ? " ✓ verified" : ""))}${link("https://huggingface.co/" + m.hf_repo, m.hf_repo)}${m.hf_revision ? ` @ ${link(`https://huggingface.co/${m.hf_repo}/tree/${m.hf_revision}`, m.hf_revision.slice(0, 12))} <span class="src">(${esc(t("pinned"))} ${esc(m.hf_fetched)})</span>` : ""} · ${esc(m.params_b)}B ${esc(t("params"))} ·
       ${esc(t("ctxWord"))} ${esc(m.context || "?")} · <code>${esc(m.model_type)}</code> · ${esc(m.modalities)}</p>
     <div class="src legend">${esc(t("issuersLegend"))} ${Object.keys(ISSUER).map(k => badge(k, issuerLabel(k))).join("")}

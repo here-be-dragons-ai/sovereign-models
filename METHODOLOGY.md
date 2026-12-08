@@ -307,8 +307,18 @@ re-checked; a failed download is not reported as a changed licence or a missing 
 
 ## Corrections
 
-Open an issue or a pull request against `data/scorecard.csv` and `data/sources.csv`, with a
-source. We notify providers on publication and correct entries on request.
+Entries are compiled from public sources; providers are not asked before an entry is published.
+Every model page in the Space links a correction form, and providers are welcome to use it:
+
+- in public: the issue form "Correction" on GitHub (name the model, what is wrong, and a source
+  for the correct fact if there is one), or a pull request against `data/scorecard.csv` and
+  `data/sources.csv`;
+- not in public: the contact form on https://here-be-dragons.ai/contact.
+
+A report is checked against the sources. Where an entry turns out to be wrong or outdated it is
+corrected, and the change is logged with its reason in `data/changes.csv`. A provider's statement
+counts as a source like any other provider document; where it is not published elsewhere, the
+entry says so.
 
 ## Use of AI
 
@@ -343,8 +353,8 @@ or a result reviewed, open an issue or write to the contact on https://here-be-d
 The privacy policy of the operator is at https://here-be-dragons.ai/datenschutz.
 
 A template result of `differs` or `needs review` describes a difference from the original's
-template or a construct that calls for a look; it is not a verdict on the build or its publisher.
-Many differences are harmless (a fixed bug, a different tool-call format).
+template or a construct that calls for a look, and does not judge the build or its publisher.
+Many differences have ordinary reasons, such as a fixed bug or another format for tool calls.
 
 ## Not legal advice
 

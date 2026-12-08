@@ -82,8 +82,10 @@ The tiers classify published facts; they are not legal advice. Check licences yo
 Operated by Here Be Dragons – Verein für verantwortungsvolle Mensch-Maschine-Zukünfte, Dornbirn,
 Austria (https://here-be-dragons.ai/impressum).
 
-Source of truth: the GitHub repository `here-be-dragons-ai/sovereign-models`. Corrections with a
-source are welcome there.
+Source of truth: the GitHub repository `here-be-dragons-ai/sovereign-models`. Entries are compiled
+from public sources without asking the providers first. Corrections, from providers and anyone
+else, are welcome: the issue form "Correction" there, or, not in public, the contact form on
+https://here-be-dragons.ai/contact (see METHODOLOGY.md, "Corrections").
 """
 
 

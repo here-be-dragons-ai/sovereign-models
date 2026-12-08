@@ -1,0 +1,41 @@
+name: Correction
+description: Report a wrong or outdated entry (providers welcome)
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping keep the scorecard correct. Please name the model, what is wrong and,
+        where you can, a public source for the correct fact. If you prefer not to write in public,
+        use the contact form on https://here-be-dragons.ai/contact instead.
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      description: Model id or name as shown in the scorecard (e.g. eurollm-22b)
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong or outdated?
+      description: The field (e.g. compute, control, licence) and the value you see
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What is correct, and where is it stated?
+      description: A public source (model card, report, licence, press) if there is one
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Are you writing for the provider?
+      options:
+        - "Yes, I work for or represent the provider"
+        - "No"
+    validations:
+      required: true
