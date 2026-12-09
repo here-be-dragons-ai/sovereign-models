@@ -109,6 +109,8 @@ only answers the questions; the value is computed, and nobody sets it.
   decide a value or a tier, and every answer they give is checked against its source by code.
 - **People check a sample.** `scripts/review_sample.py` draws a stratified random sample of sources
   and rubric answers for a second, human reviewer; the share confirmed is the error rate we report.
+  Finding a quote shows that the source contains it, not that it supports the answer; whether it
+  does is what the reviewer checks.
 
 ## Sources
 
@@ -338,8 +340,13 @@ sovereignty scorecard is a fair point of criticism; it is contained as follows:
 - A person checks a stratified random sample of quoted answers and of answers that state an
   absence (`scripts/review_sample.py`); the share confirmed is reported here.
 
+The result will be reported with the sample size and its composition (quoted answers, absences),
+and with two error rates kept apart: errors in individual values, and errors that would change a
+tier. Each error found is corrected and logged in `data/changes.csv` like any other correction.
+
 Human spot check: in progress (sheets in `reports/spot-check-rubric-2026-10-30.md` and
-`reports/spot-check-absences-2026-10-30.md`); the error rate will be stated here.
+`reports/spot-check-absences-2026-10-30.md`, 40 quoted answers and 20 absences); the result will
+be stated here.
 
 ## Privacy
 

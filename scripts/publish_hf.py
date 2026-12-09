@@ -75,8 +75,10 @@ facts and sources, in the tier `comparison` and without a sovereignty rating.
 
 The rubric answers were read from the sources by language models (Claude Opus 5.5 and Claude Fable 5.2, Anthropic) and
 checked by code: values follow from the answers, and an answer that can raise a value counts only
-if its quote is found in the archived source. A human spot check of a random sample measures the
-error rate (see METHODOLOGY.md, "Use of AI").
+if its quote is found in the archived source. Finding a quote does not show that it supports the
+answer; a human spot check of a random sample measures that, reported with the sample size and
+with errors in single values kept apart from errors that change a tier (see METHODOLOGY.md, "Use
+of AI").
 
 The tiers classify published facts; they are not legal advice. Check licences yourself before use.
 Operated by Here Be Dragons – Verein für verantwortungsvolle Mensch-Maschine-Zukünfte, Dornbirn,
