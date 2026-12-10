@@ -182,6 +182,8 @@ def main():
         for f in (ROOT / "space").iterdir():
             if f.suffix in (".html", ".md", ".png"):
                 shutil.copy(f, tmp / f.name)
+        # Fonts of here-be-dragons.ai (SIL OFL, licences included), served from the Space itself.
+        shutil.copytree(ROOT / "space" / "fonts", tmp / "fonts")
         shutil.copy(ROOT / "dist" / "scorecard.json", tmp / "scorecard.json")
         api.upload_folder(repo_id=space_id, repo_type="space", folder_path=tmp,
                           commit_message="Update scorecard")
