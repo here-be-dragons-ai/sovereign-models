@@ -577,7 +577,7 @@ function detail(id) {
     `${link("https://huggingface.co/" + b.repo, b.repo)} (${esc(b.bits)} bit)` + tpl(b) + verified(b)).join("<br>");
   $("pbody").innerHTML = `
     <h2 id="ptitle">${esc(m.name)} <span class="tier ${esc(m.tier)}">${esc(tierLabel(m.tier))}</span>
-      <button id="plink" class="src" style="border:1px solid var(--line);background:#fff;border-radius:6px;cursor:pointer;font-size:12px;vertical-align:middle">${esc(t("copyModelLink"))}</button></h2>
+      <button id="plink" class="src" style="border:1px solid var(--line-strong);background:var(--surface);border-radius:6px;cursor:pointer;font-size:12px;vertical-align:middle">${esc(t("copyModelLink"))}</button></h2>
     <div class="src">${esc(tierText(m.tier))}</div>
     <div class="src">${esc(t("reportLead"))} ${link(correctionUrl(m), t("reportIssue"))} · ${link("https://here-be-dragons.ai/contact", t("reportContact"))}</div>
     <p>${badge("provider", t("providerRepo") + (m.repo_verified_org ? " ✓ verified" : ""))}${link("https://huggingface.co/" + m.hf_repo, m.hf_repo)}${m.hf_revision ? ` @ ${link(`https://huggingface.co/${m.hf_repo}/tree/${m.hf_revision}`, m.hf_revision.slice(0, 12))} <span class="src">(${esc(t("pinned"))} ${esc(m.hf_fetched)})</span>` : ""} · ${esc(m.params_b)}B ${esc(t("params"))} ·
@@ -646,7 +646,7 @@ function renderCompare() {
     ...(expert() ? [[R["4-bit weights"], m => esc(m.size_4bit_gb)],
       [R["mlx-vlm"], m => esc(m.mlx_vlm)], [R["llama.cpp"], m => esc(m.llama_cpp)], [R["Verified MLX build"], m => esc(mlxBuildText(m))]] : []),
   ];
-  $("compare").innerHTML = `<h3>${esc(t("cmpTitle"))} <button id="cmpclear" class="src" style="border:1px solid var(--line);background:#fff;border-radius:6px;cursor:pointer">${esc(t("cmpClear"))}</button></h3>
+  $("compare").innerHTML = `<h3>${esc(t("cmpTitle"))} <button id="cmpclear" class="src" style="border:1px solid var(--line-strong);background:var(--surface);border-radius:6px;cursor:pointer">${esc(t("cmpClear"))}</button></h3>
     <div class="tablewrap"><table><thead><tr><th></th>${ms.map(m => `<th><a href="#${esc(m.id)}">${esc(m.name)}</a></th>`).join("")}</tr></thead>
     <tbody>${fields.map(([l, f]) => `<tr><td>${esc(l)}</td>${ms.map(m => `<td>${f(m)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
   $("cmpclear").onclick = () => { picked = []; render(); };
