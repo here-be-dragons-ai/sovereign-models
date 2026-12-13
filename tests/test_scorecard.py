@@ -98,6 +98,52 @@ class TestData(unittest.TestCase):
         self.d.confirmed = confirmed
         self.assertIn("owned outside the EU", Data.flags({**m, "control": "acquired-europe"}))
 
+    def test_criteria_give_the_tier_for_every_combination_of_values(self):
+        # The tier rule written out once more, independent of criteria(): the two must agree.
+        def expected(m):
+            if m["region"] == "non-europe":
+                return "comparison"
+            if m["license_class"] == "nc":
+                return "excluded"
+            if m["license_class"] == "unclear":
+                return "pending"
+            open_licence = m["license_class"] in {"osi", "osi-aup"}
+            own = m["origin"] in {"scratch", "continued-own"}
+            european = own or m["origin"] in {"continued-european", "finetune-european"}
+            third_party = (m["license_class"] == "osi-aup" and m["terms_can_change"] == "yes"
+                           and m["terms_owner"] == "third-party")
+            if (open_licence and own and m["control"] in {"independent", "acquired-europe"}
+                    and m["data"] in {"open", "documented"}
+                    and (m["data"] == "open" or m["compute"] in {"eu", "europe"}) and not third_party):
+                return "A"
+            return "B" if open_licence and european else "C"
+
+        import itertools
+        from scorecard import FAMILY_ALLOWED, PROVIDER_ALLOWED
+        self.d.confirmed = lambda m, f: m[f]  # as if a counting source backed every value
+        values = [PROVIDER_ALLOWED["region"], FAMILY_ALLOWED["license_class"], FAMILY_ALLOWED["origin"],
+                  PROVIDER_ALLOWED["control"], FAMILY_ALLOWED["data"], FAMILY_ALLOWED["compute"],
+                  {"yes", "no", "unknown"}, {"own", "third-party", ""}]
+        keys = ["region", "license_class", "origin", "control", "data", "compute", "terms_can_change", "terms_owner"]
+        seen = set()
+        for combo in itertools.product(*values):
+            m = dict(zip(keys, combo))
+            tier = self.d.tier(m)
+            self.assertEqual(tier, expected(m), m)
+            checks = self.d.criteria(m)
+            self.assertEqual(bool(checks), tier in {"A", "B", "C"}, m)
+            seen.add(tier)
+        self.assertEqual(seen, {"A", "B", "C", "excluded", "pending", "comparison"})
+
+    def test_criteria_name_what_keeps_a_model_out_of_a(self):
+        met = lambda mid: {c["id"]: c["met"] for c in self.d.criteria(self.model(mid))}
+        self.assertEqual(set(met("luciole-23b").values()), {"yes"})
+        # Velvet: everything but documented training data.
+        self.assertEqual([k for k, v in met("velvet-14b").items() if v != "yes"], ["data"])
+        # Helium: bound to Google's Gemma terms, which a third party can change.
+        self.assertEqual(met("helium-1-2b")["terms"], "no")
+        self.assertNotIn("terms", met("luciole-23b"))
+
     def test_press_release_wire_is_not_press(self):
         self.d.sources.append(source(scope="provider", subject="mbzuai", field="control",
                                      url="https://www.prnewswire.com/news-releases/x.html", issuer="press"))

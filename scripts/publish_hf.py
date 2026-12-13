@@ -54,7 +54,8 @@ facts and sources, in the tier `comparison` and without a sovereignty rating.
 
 - `scorecard.csv`: one row per model, including the computed tier and flags; `hf_revision` is the
   commit of the model's Hub repo that the row describes
-- `scorecard.json`: the same plus all sources, teacher models, builds and chat-template results
+- `scorecard.json`: the same plus all sources, teacher models, builds and chat-template results,
+  and for every model the conditions of tier A with the value the rule read (`tier_checks`)
 - `scorecard.cdx.json`: the scorecard as a CycloneDX 1.6 bill of materials for supply-chain tools
   such as Dependency-Track: each model a component with a `pkg:huggingface` purl at the pinned
   commit, base model as pedigree, teacher models as components, sources as external references,

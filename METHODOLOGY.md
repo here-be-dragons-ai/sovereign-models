@@ -161,8 +161,10 @@ Computed by `scripts/scorecard.py`, in this order:
 Flags are shown next to the tier and never change it: outside the EU, owned outside the EU,
 acquired / merger pending outside Europe, binding use policy (and whether it can change, and
 whether a third party issues it), custom licence, non-European base model, our own work involved.
-The Space also shows the two sub-criteria of A next to every category: compute in Europe, and
-training data open or documented.
+For origin, licence, data and compute, the Space marks whether the value meets the tier A
+condition, and each model's page lists every tier A condition with the value that the rule read.
+Both come from `tier_checks` in `scorecard.json`, which `scripts/scorecard.py` computes together
+with the tier.
 
 Whose use policy it is follows from the cited document: a policy on the provider's own domain or
 Hub organisation is its own; any other (e.g. Google's Gemma terms that bind a model distilled

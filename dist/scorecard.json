@@ -1,11 +1,11 @@
 {
  "tiers": {
-  "A": "European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
-  "B": "European provider and open licence, but data or compute undisclosed, or control outside Europe",
+  "A": "European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
+  "B": "European provider, open licence and weights of European origin, but not every condition of A is met",
   "C": "European provider, but a non-European base model or a custom licence",
   "pending": "Licence unclear; tier withheld until checked",
   "excluded": "Non-commercial licence",
-  "comparison": "Provider outside Europe: shown for comparison with the same facts, without a tier"
+  "comparison": "Provider outside Europe, shown for comparison with the same facts and without a tier"
  },
  "models": [
   {
@@ -297,6 +297,33 @@
     }
    ],
    "max_context": 163840,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "",
    "first_listed": ""
   },
@@ -910,6 +937,38 @@
     }
    ],
    "max_context": 262144,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi-aup"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "continued-own"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "europe"
+    },
+    {
+     "id": "terms",
+     "met": "yes",
+     "value": "own"
+    }
+   ],
    "last_changed": "2026-12-01",
    "first_listed": ""
   },
@@ -1523,6 +1582,38 @@
     }
    ],
    "max_context": 262144,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi-aup"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "continued-own"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "europe"
+    },
+    {
+     "id": "terms",
+     "met": "yes",
+     "value": "own"
+    }
+   ],
    "last_changed": "2026-12-01",
    "first_listed": ""
   },
@@ -1898,6 +1989,33 @@
     }
    ],
    "max_context": 4096,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "continued-own"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "open"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-12-01",
    "first_listed": "2026-11-21"
   },
@@ -2143,6 +2261,33 @@
    },
    "teachers": [],
    "max_context": 262144,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-12-01",
    "first_listed": "2026-10-29"
   },
@@ -2596,6 +2741,33 @@
     }
    ],
    "max_context": 32768,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-10-29",
    "first_listed": ""
   },
@@ -3009,6 +3181,33 @@
     }
    ],
    "max_context": 32768,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "continued-own"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-10-29",
    "first_listed": ""
   },
@@ -3312,6 +3511,33 @@
     }
    ],
    "max_context": 32000,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "open"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-10-30",
    "first_listed": ""
   },
@@ -3710,6 +3936,33 @@
     }
    ],
    "max_context": 131072,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "open"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-10-30",
    "first_listed": ""
   },
@@ -4094,6 +4347,33 @@
     }
    ],
    "max_context": 131072,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "open"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-10-30",
    "first_listed": "2026-10-16"
   },
@@ -4478,6 +4758,33 @@
     }
    ],
    "max_context": 131072,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "open"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-10-30",
    "first_listed": ""
   },
@@ -4766,6 +5073,33 @@
     }
    ],
    "max_context": 4096,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-10-10",
    "first_listed": ""
   },
@@ -5024,6 +5358,33 @@
    },
    "teachers": [],
    "max_context": 262144,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-10-30",
    "first_listed": "2026-10-10"
   },
@@ -5959,6 +6320,33 @@
     }
    ],
    "max_context": 100000,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-11-21",
    "first_listed": "2026-11-21"
   },
@@ -6198,6 +6586,33 @@
     }
    ],
    "max_context": 4096,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "continued-own"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-10-29",
    "first_listed": ""
   },
@@ -6504,6 +6919,33 @@
     }
    ],
    "max_context": 262144,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-12-03",
    "first_listed": "2026-12-03"
   },
@@ -6800,6 +7242,33 @@
     }
    ],
    "max_context": 8192,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "",
    "first_listed": ""
   },
@@ -6968,6 +7437,33 @@
    },
    "teachers": [],
    "max_context": 65536,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "continued-own"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-10-29",
    "first_listed": ""
   },
@@ -7378,6 +7874,33 @@
     }
    ],
    "max_context": 32768,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "partly",
+     "value": "continued-european"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-10-29",
    "first_listed": "2026-10-10"
   },
@@ -7715,6 +8238,33 @@
     }
    ],
    "max_context": null,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "partly",
+     "value": "continued-european"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "no",
+     "value": "undisclosed"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-12-01",
    "first_listed": "2026-12-01"
   },
@@ -7979,6 +8529,33 @@
    },
    "teachers": [],
    "max_context": 393216,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "continued-own"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "no",
+     "value": "undisclosed"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-10-17",
    "first_listed": ""
   },
@@ -8233,6 +8810,33 @@
     }
    ],
    "max_context": 32768,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "continued-own"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-10-10",
    "first_listed": ""
   },
@@ -8474,6 +9078,38 @@
     }
    ],
    "max_context": 4096,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi-aup"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    },
+    {
+     "id": "terms",
+     "met": "no",
+     "value": "third-party"
+    }
+   ],
    "last_changed": "2026-10-30",
    "first_listed": ""
   },
@@ -8890,6 +9526,33 @@
     }
    ],
    "max_context": 262144,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "no",
+     "value": "merger-pending-non-europe"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-12-03",
    "first_listed": ""
   },
@@ -9367,6 +10030,33 @@
     }
    ],
    "max_context": 262144,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "continued-own"
+    },
+    {
+     "id": "control",
+     "met": "no",
+     "value": "merger-pending-non-europe"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-12-03",
    "first_listed": "2026-11-23"
   },
@@ -9683,6 +10373,33 @@
     }
    ],
    "max_context": 131072,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-10-30",
    "first_listed": ""
   },
@@ -10026,6 +10743,33 @@
     }
    ],
    "max_context": 262144,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "continued-own"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "no",
+     "value": "undisclosed"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-10-29",
    "first_listed": ""
   },
@@ -10402,6 +11146,33 @@
     }
    ],
    "max_context": 262144,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "continued-own"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "no",
+     "value": "undisclosed"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-11-22",
    "first_listed": "2026-11-22"
   },
@@ -10778,6 +11549,33 @@
     }
    ],
    "max_context": 262144,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "continued-own"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "no",
+     "value": "undisclosed"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-11-22",
    "first_listed": "2026-11-22"
   },
@@ -11049,6 +11847,33 @@
    },
    "teachers": [],
    "max_context": 131072,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "continued-own"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "no",
+     "value": "undisclosed"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-10-29",
    "first_listed": ""
   },
@@ -11310,6 +12135,33 @@
    },
    "teachers": [],
    "max_context": 1048576,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "no",
+     "value": "undisclosed"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-10-10",
    "first_listed": ""
   },
@@ -11754,6 +12606,33 @@
     }
    ],
    "max_context": 131072,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "partly",
+     "value": "continued-european"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-10-29",
    "first_listed": "2026-10-10"
   },
@@ -11950,6 +12829,33 @@
     }
    ],
    "max_context": 131072,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "partly",
+     "value": "finetune-european"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-10-30",
    "first_listed": ""
   },
@@ -12183,6 +13089,33 @@
    "cache_layout": null,
    "teachers": [],
    "max_context": null,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "no",
+     "value": "undisclosed"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-10-30",
    "first_listed": "2026-10-17"
   },
@@ -12406,6 +13339,33 @@
    "cache_layout": null,
    "teachers": [],
    "max_context": null,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "no",
+     "value": "undisclosed"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-10-30",
    "first_listed": "2026-10-29"
   },
@@ -12619,6 +13579,33 @@
    },
    "teachers": [],
    "max_context": 4096,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "no",
+     "value": "acquired-non-europe"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-10-30",
    "first_listed": ""
   },
@@ -13037,6 +14024,33 @@
     }
    ],
    "max_context": null,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "no",
+     "value": "acquired-non-europe"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-11-21",
    "first_listed": "2026-11-21"
   },
@@ -13325,6 +14339,33 @@
    },
    "teachers": [],
    "max_context": 131072,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "no",
+     "value": "custom"
+    },
+    {
+     "id": "weights",
+     "met": "no",
+     "value": "continued-foreign"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "no",
+     "value": "undisclosed"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-10-29",
    "first_listed": "2026-10-10"
   },
@@ -13551,6 +14592,33 @@
    },
    "teachers": [],
    "max_context": 262144,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "no",
+     "value": "custom"
+    },
+    {
+     "id": "weights",
+     "met": "no",
+     "value": "continued-foreign"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-10-29",
    "first_listed": ""
   },
@@ -13855,6 +14923,33 @@
     }
    ],
    "max_context": 1048576,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "no",
+     "value": "continued-foreign"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "no",
+     "value": "undisclosed"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-11-12",
    "first_listed": "2026-11-12"
   },
@@ -14198,6 +15293,33 @@
     }
    ],
    "max_context": 262144,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "no",
+     "value": "continued-foreign"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-12-01",
    "first_listed": "2026-12-01"
   },
@@ -14605,6 +15727,33 @@
     }
    ],
    "max_context": 262144,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "no",
+     "value": "continued-foreign"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-11-21",
    "first_listed": "2026-11-21"
   },
@@ -15032,6 +16181,33 @@
     }
    ],
    "max_context": 262144,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "no",
+     "value": "continued-foreign"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-12-03",
    "first_listed": "2026-12-03"
   },
@@ -15263,6 +16439,33 @@
    },
    "teachers": [],
    "max_context": 164000,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "no",
+     "value": "unknown"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "no",
+     "value": "undisclosed"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-11-21",
    "first_listed": "2026-11-21"
   },
@@ -15720,6 +16923,33 @@
     }
    ],
    "max_context": 131072,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "no",
+     "value": "custom"
+    },
+    {
+     "id": "weights",
+     "met": "no",
+     "value": "continued-foreign"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-10-29",
    "first_listed": "2026-10-10"
   },
@@ -15953,6 +17183,33 @@
    },
    "teachers": [],
    "max_context": 131072,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "no",
+     "value": "custom"
+    },
+    {
+     "id": "weights",
+     "met": "no",
+     "value": "finetune-foreign"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-10-13",
    "first_listed": "2026-10-10"
   },
@@ -16170,6 +17427,33 @@
    },
    "teachers": [],
    "max_context": 262144,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "no",
+     "value": "finetune-foreign"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-10-10",
    "first_listed": ""
   },
@@ -16453,6 +17737,33 @@
    },
    "teachers": [],
    "max_context": 262144,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "no",
+     "value": "continued-foreign"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-11-21",
    "first_listed": "2026-11-21"
   },
@@ -16725,6 +18036,33 @@
    },
    "teachers": [],
    "max_context": 131072,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "no",
+     "value": "custom"
+    },
+    {
+     "id": "weights",
+     "met": "no",
+     "value": "continued-foreign"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-10-30",
    "first_listed": "2026-10-10"
   },
@@ -17026,6 +18364,33 @@
    },
    "teachers": [],
    "max_context": 131072,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "no",
+     "value": "custom"
+    },
+    {
+     "id": "weights",
+     "met": "no",
+     "value": "continued-foreign"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "no",
+     "value": "undisclosed"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-12-03",
    "first_listed": "2026-12-03"
   },
@@ -17332,6 +18697,33 @@
     }
    ],
    "max_context": 131072,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "no",
+     "value": "custom"
+    },
+    {
+     "id": "weights",
+     "met": "no",
+     "value": "continued-foreign"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-10-13",
    "first_listed": "2026-10-10"
   },
@@ -17753,6 +19145,33 @@
     }
    ],
    "max_context": 131072,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "no",
+     "value": "custom"
+    },
+    {
+     "id": "weights",
+     "met": "no",
+     "value": "continued-foreign"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-12-01",
    "first_listed": "2026-10-10"
   },
@@ -18063,6 +19482,33 @@
     }
    ],
    "max_context": 1048576,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "no",
+     "value": "custom"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "no",
+     "value": "undisclosed"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "europe"
+    }
+   ],
    "last_changed": "2026-12-01",
    "first_listed": "2026-10-29"
   },
@@ -18412,6 +19858,33 @@
     }
    ],
    "max_context": 131072,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "no",
+     "value": "custom"
+    },
+    {
+     "id": "weights",
+     "met": "no",
+     "value": "finetune-foreign"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-11-21",
    "first_listed": "2026-11-21"
   },
@@ -18610,6 +20083,33 @@
    },
    "teachers": [],
    "max_context": 16384,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "yes",
+     "value": "osi"
+    },
+    {
+     "id": "weights",
+     "met": "no",
+     "value": "continued-foreign"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "2026-10-29",
    "first_listed": "2026-10-10"
   },
@@ -18944,6 +20444,33 @@
     }
    ],
    "max_context": 8192,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "no",
+     "value": "custom"
+    },
+    {
+     "id": "weights",
+     "met": "no",
+     "value": "continued-foreign"
+    },
+    {
+     "id": "control",
+     "met": "no",
+     "value": "acquired-non-europe"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "yes",
+     "value": "eu"
+    }
+   ],
    "last_changed": "2026-10-30",
    "first_listed": ""
   },
@@ -19112,6 +20639,33 @@
    },
    "teachers": [],
    "max_context": null,
+   "tier_checks": [
+    {
+     "id": "licence",
+     "met": "no",
+     "value": "custom"
+    },
+    {
+     "id": "weights",
+     "met": "yes",
+     "value": "scratch"
+    },
+    {
+     "id": "control",
+     "met": "yes",
+     "value": "independent"
+    },
+    {
+     "id": "data",
+     "met": "yes",
+     "value": "documented"
+    },
+    {
+     "id": "data_or_compute",
+     "met": "no",
+     "value": "unknown"
+    }
+   ],
    "last_changed": "",
    "first_listed": ""
   },
@@ -19363,6 +20917,7 @@
     }
    ],
    "max_context": null,
+   "tier_checks": [],
    "last_changed": "2026-10-30",
    "first_listed": "2026-10-17"
   },
@@ -19638,6 +21193,7 @@
     }
    ],
    "max_context": null,
+   "tier_checks": [],
    "last_changed": "2026-12-07",
    "first_listed": "2026-12-07"
   },
@@ -19953,6 +21509,7 @@
     }
    ],
    "max_context": null,
+   "tier_checks": [],
    "last_changed": "2026-11-21",
    "first_listed": "2026-11-21"
   },
@@ -20240,6 +21797,7 @@
     }
    ],
    "max_context": 4096,
+   "tier_checks": [],
    "last_changed": "2026-10-10",
    "first_listed": "2026-10-10"
   },
@@ -20569,6 +22127,7 @@
    },
    "teachers": [],
    "max_context": 32768,
+   "tier_checks": [],
    "last_changed": "2026-11-21",
    "first_listed": "2026-11-21"
   },
@@ -20894,6 +22453,7 @@
     }
    ],
    "max_context": 200000,
+   "tier_checks": [],
    "last_changed": "2026-10-16",
    "first_listed": "2026-10-10"
   },
@@ -21219,6 +22779,7 @@
     }
    ],
    "max_context": 1048576,
+   "tier_checks": [],
    "last_changed": "2026-10-10",
    "first_listed": "2026-10-10"
   },
@@ -21559,6 +23120,7 @@
     }
    ],
    "max_context": 1048576,
+   "tier_checks": [],
    "last_changed": "2026-11-12",
    "first_listed": "2026-10-10"
   },
@@ -21858,6 +23420,7 @@
     }
    ],
    "max_context": 1048576,
+   "tier_checks": [],
    "last_changed": "2026-12-08",
    "first_listed": "2026-12-03"
   },
@@ -22086,6 +23649,7 @@
    },
    "teachers": [],
    "max_context": 1048576,
+   "tier_checks": [],
    "last_changed": "2026-11-21",
    "first_listed": "2026-11-12"
   },
@@ -22360,6 +23924,7 @@
    },
    "teachers": [],
    "max_context": 1048576,
+   "tier_checks": [],
    "last_changed": "2026-12-01",
    "first_listed": "2026-12-01"
   },
@@ -22629,6 +24194,7 @@
    },
    "teachers": [],
    "max_context": 262144,
+   "tier_checks": [],
    "last_changed": "2026-10-13",
    "first_listed": "2026-10-10"
   },
@@ -22894,6 +24460,7 @@
    },
    "teachers": [],
    "max_context": 262144,
+   "tier_checks": [],
    "last_changed": "2026-10-13",
    "first_listed": "2026-10-10"
   },
@@ -23169,6 +24736,7 @@
    },
    "teachers": [],
    "max_context": 262144,
+   "tier_checks": [],
    "last_changed": "2026-10-30",
    "first_listed": "2026-10-10"
   },
@@ -23488,6 +25056,7 @@
    },
    "teachers": [],
    "max_context": 262144,
+   "tier_checks": [],
    "last_changed": "2026-12-03",
    "first_listed": "2026-12-03"
   },
@@ -23790,6 +25359,7 @@
    },
    "teachers": [],
    "max_context": 262144,
+   "tier_checks": [],
    "last_changed": "2026-10-13",
    "first_listed": "2026-10-10"
   },
@@ -24092,6 +25662,7 @@
    },
    "teachers": [],
    "max_context": 262144,
+   "tier_checks": [],
    "last_changed": "2026-10-13",
    "first_listed": "2026-10-10"
   },
@@ -24429,6 +26000,7 @@
    },
    "teachers": [],
    "max_context": 1048576,
+   "tier_checks": [],
    "last_changed": "2026-11-12",
    "first_listed": "2026-10-10"
   },
@@ -24726,6 +26298,7 @@
    },
    "teachers": [],
    "max_context": 1048576,
+   "tier_checks": [],
    "last_changed": "2026-11-12",
    "first_listed": "2026-10-10"
   },
@@ -25028,6 +26601,7 @@
    },
    "teachers": [],
    "max_context": 131072,
+   "tier_checks": [],
    "last_changed": "2026-10-30",
    "first_listed": "2026-10-10"
   },
@@ -25330,6 +26904,7 @@
    },
    "teachers": [],
    "max_context": 131072,
+   "tier_checks": [],
    "last_changed": "2026-10-30",
    "first_listed": "2026-10-10"
   },
@@ -25675,6 +27250,7 @@
     }
    ],
    "max_context": 131072,
+   "tier_checks": [],
    "last_changed": "2026-10-29",
    "first_listed": "2026-10-10"
   },
@@ -25972,6 +27548,7 @@
    },
    "teachers": [],
    "max_context": 131072,
+   "tier_checks": [],
    "last_changed": "2026-10-30",
    "first_listed": "2026-10-10"
   },
@@ -26269,6 +27846,7 @@
    },
    "teachers": [],
    "max_context": 131072,
+   "tier_checks": [],
    "last_changed": "2026-10-30",
    "first_listed": "2026-10-10"
   },
@@ -26552,6 +28130,7 @@
    },
    "teachers": [],
    "max_context": 1048576,
+   "tier_checks": [],
    "last_changed": "2026-11-21",
    "first_listed": "2026-11-21"
   },
@@ -26887,6 +28466,7 @@
     }
    ],
    "max_context": 1048576,
+   "tier_checks": [],
    "last_changed": "2026-12-01",
    "first_listed": "2026-11-21"
   },
@@ -27147,6 +28727,7 @@
    },
    "teachers": [],
    "max_context": 131072,
+   "tier_checks": [],
    "last_changed": "2026-10-29",
    "first_listed": "2026-10-10"
   },
@@ -27797,6 +29378,7 @@
     }
    ],
    "max_context": null,
+   "tier_checks": [],
    "last_changed": "2026-12-01",
    "first_listed": "2026-11-21"
   },
@@ -28417,6 +29999,7 @@
     }
    ],
    "max_context": null,
+   "tier_checks": [],
    "last_changed": "2026-12-01",
    "first_listed": "2026-11-21"
   },
@@ -28702,6 +30285,7 @@
    },
    "teachers": [],
    "max_context": 262144,
+   "tier_checks": [],
    "last_changed": "2026-11-21",
    "first_listed": "2026-10-10"
   },
@@ -28976,6 +30560,7 @@
    },
    "teachers": [],
    "max_context": 262144,
+   "tier_checks": [],
    "last_changed": "2026-10-13",
    "first_listed": "2026-10-10"
   },
@@ -29217,6 +30802,7 @@
    },
    "teachers": [],
    "max_context": 262144,
+   "tier_checks": [],
    "last_changed": "2026-10-13",
    "first_listed": "2026-10-10"
   },
@@ -29491,6 +31077,7 @@
    },
    "teachers": [],
    "max_context": 524288,
+   "tier_checks": [],
    "last_changed": "2026-10-16",
    "first_listed": "2026-10-10"
   },
@@ -29743,6 +31330,7 @@
    },
    "teachers": [],
    "max_context": 524288,
+   "tier_checks": [],
    "last_changed": "2026-12-01",
    "first_listed": "2026-10-10"
   },
@@ -30049,6 +31637,7 @@
    },
    "teachers": [],
    "max_context": 1048576,
+   "tier_checks": [],
    "last_changed": "2026-11-21",
    "first_listed": "2026-11-12"
   },
@@ -30370,6 +31959,7 @@
     }
    ],
    "max_context": 262144,
+   "tier_checks": [],
    "last_changed": "2026-11-21",
    "first_listed": "2026-11-12"
   },
@@ -30659,6 +32249,7 @@
     }
    ],
    "max_context": 65536,
+   "tier_checks": [],
    "last_changed": "2026-12-01",
    "first_listed": "2026-10-10"
   },
@@ -30948,6 +32539,7 @@
     }
    ],
    "max_context": 65536,
+   "tier_checks": [],
    "last_changed": "2026-10-30",
    "first_listed": "2026-10-10"
   },
@@ -31194,6 +32786,7 @@
     }
    ],
    "max_context": 524288,
+   "tier_checks": [],
    "last_changed": "2026-11-12",
    "first_listed": "2026-11-12"
   },
@@ -31521,6 +33114,7 @@
    },
    "teachers": [],
    "max_context": 1048576,
+   "tier_checks": [],
    "last_changed": "2026-11-12",
    "first_listed": "2026-11-12"
   },
@@ -31841,6 +33435,7 @@
     }
    ],
    "max_context": 131072,
+   "tier_checks": [],
    "last_changed": "2026-10-29",
    "first_listed": "2026-10-29"
   },
@@ -32149,6 +33744,7 @@
     }
    ],
    "max_context": null,
+   "tier_checks": [],
    "last_changed": "2026-10-29",
    "first_listed": "2026-10-29"
   },
@@ -33147,6 +34743,7 @@
     }
    ],
    "max_context": 262144,
+   "tier_checks": [],
    "last_changed": "2026-11-21",
    "first_listed": "2026-10-10"
   },
@@ -34184,6 +35781,7 @@
     }
    ],
    "max_context": 1048576,
+   "tier_checks": [],
    "last_changed": "2026-11-12",
    "first_listed": "2026-11-12"
   },
@@ -34637,6 +36235,7 @@
     }
    ],
    "max_context": 65536,
+   "tier_checks": [],
    "last_changed": "2026-10-10",
    "first_listed": "2026-10-10"
   },
@@ -35100,6 +36699,7 @@
     }
    ],
    "max_context": 65536,
+   "tier_checks": [],
    "last_changed": "2026-10-30",
    "first_listed": "2026-10-10"
   },
@@ -35412,6 +37012,7 @@
     }
    ],
    "max_context": 32768,
+   "tier_checks": [],
    "last_changed": "2026-10-30",
    "first_listed": "2026-10-10"
   },
@@ -35625,6 +37226,7 @@
     }
    ],
    "max_context": null,
+   "tier_checks": [],
    "last_changed": "2026-10-29",
    "first_listed": "2026-10-10"
   },
@@ -35969,6 +37571,7 @@
     }
    ],
    "max_context": 262144,
+   "tier_checks": [],
    "last_changed": "2026-11-21",
    "first_listed": "2026-11-21"
   },
@@ -36351,6 +37954,7 @@
     }
    ],
    "max_context": 262144,
+   "tier_checks": [],
    "last_changed": "2026-11-21",
    "first_listed": "2026-11-21"
   },
@@ -36647,6 +38251,7 @@
     }
    ],
    "max_context": 40960,
+   "tier_checks": [],
    "last_changed": "2026-10-13",
    "first_listed": "2026-10-10"
   },
@@ -36944,6 +38549,7 @@
    },
    "teachers": [],
    "max_context": 262144,
+   "tier_checks": [],
    "last_changed": "2026-10-30",
    "first_listed": "2026-10-10"
   },
@@ -37231,6 +38837,7 @@
    },
    "teachers": [],
    "max_context": 262144,
+   "tier_checks": [],
    "last_changed": "2026-11-12",
    "first_listed": "2026-10-10"
   },
@@ -37545,6 +39152,7 @@
    },
    "teachers": [],
    "max_context": 1048576,
+   "tier_checks": [],
    "last_changed": "2026-12-07",
    "first_listed": "2026-12-07"
   },
@@ -37815,6 +39423,7 @@
    },
    "teachers": [],
    "max_context": 262144,
+   "tier_checks": [],
    "last_changed": "2026-12-01",
    "first_listed": "2026-12-01"
   },
@@ -38065,6 +39674,7 @@
    },
    "teachers": [],
    "max_context": 163840,
+   "tier_checks": [],
    "last_changed": "2026-12-01",
    "first_listed": "2026-11-21"
   },
@@ -38352,6 +39962,7 @@
    },
    "teachers": [],
    "max_context": 131072,
+   "tier_checks": [],
    "last_changed": "2026-10-10",
    "first_listed": "2026-10-10"
   },
@@ -38616,6 +40227,7 @@
    },
    "teachers": [],
    "max_context": 1048576,
+   "tier_checks": [],
    "last_changed": "2026-10-29",
    "first_listed": "2026-10-10"
   },
@@ -38977,6 +40589,7 @@
     }
    ],
    "max_context": null,
+   "tier_checks": [],
    "last_changed": "2026-10-29",
    "first_listed": "2026-10-10"
   },
@@ -39185,6 +40798,7 @@
    },
    "teachers": [],
    "max_context": 1048576,
+   "tier_checks": [],
    "last_changed": "2026-12-01",
    "first_listed": "2026-12-01"
   }

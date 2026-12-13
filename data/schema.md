@@ -216,6 +216,19 @@ Two columns pin every row to the artefact it describes:
 | `hf_revision` | Commit of `hf_repo` that the Hub facts were read from (40 hex digits). Empty if the repo could not be read |
 | `hf_fetched` | Day that commit was read |
 
+`scorecard.json` also carries `tier_checks` for every model: the conditions of tier A in the rule's
+order, as the tier computation read them. The Space uses the list to show why a model has
+its tier.
+
+| Key | Meaning |
+|---|---|
+| `id` | `licence`, `weights`, `control`, `data`, `data_or_compute`, and `terms` where the licence comes with a binding use policy (`osi-aup`) |
+| `met` | `yes` or `no`; for `weights` also `partly`: a European base model, which is enough for tier B |
+| `value` | The confirmed value the rule read (for `data_or_compute` the compute value, for `terms` `own` or `third-party`) |
+
+The list is empty for models whose tier is not A, B or C (comparison, excluded, pending). The tier is
+computed from this list, so the two cannot disagree.
+
 ### `scorecard.cdx.json` (CycloneDX)
 
 The scorecard as a [CycloneDX](https://cyclonedx.org) 1.6 bill of materials

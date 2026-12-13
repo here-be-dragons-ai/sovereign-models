@@ -36,73 +36,141 @@
   h1 { margin:0 0 8px; font-size:34px; line-height:1.15; }
   .lang button { border:1px solid var(--line-strong); background:var(--surface); padding:2px 8px; border-radius:6px; cursor:pointer; font:inherit; font-size:13px; }
   .lang button[aria-pressed="true"] { background:var(--navy); color:var(--cream); border-color:var(--navy); }
-  p.lead { margin:0 0 16px; color:var(--muted); max-width:880px; }
-  details.tiers { margin:0 0 18px; color:var(--muted); }
-  details.tiers li { margin:2px 0; }
-  /* Overview */
-  #overview { display:grid; grid-template-columns:minmax(200px,260px) 1fr; gap:18px 28px; margin:0 0 18px;
-              padding:14px 16px; border:1px solid var(--line); border-radius:10px; background:var(--surface); }
-  #overview h3 { margin:0 0 8px; font-size:14px; color:var(--muted); font-weight:600; }
-  .tiercount { display:flex; align-items:center; gap:8px; margin:3px 0; font-size:14px; }
-  .tiercount .bar { height:10px; border-radius:3px; }
-  .metric { display:grid; grid-template-columns:minmax(110px,210px) minmax(0,1fr); gap:4px 10px; align-items:center; font-size:13px; margin:2px 0; }
+  p.lead { margin:0 0 16px; color:var(--muted); max-width:860px; }
+  .vh { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+  button { font:inherit; }
+  .btn { border:1px solid var(--line-strong); background:var(--surface); color:var(--fg); padding:4px 10px; border-radius:6px; cursor:pointer; font-size:13px; }
+  .btn:hover:not(:disabled) { border-color:var(--accent); }
+  .btn:disabled { opacity:.5; cursor:default; }
+  .btn.small { padding:1px 7px; font-size:12px; vertical-align:middle; }
+  /* Overview: what the tiers mean, and a few shares */
+  #overview { display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); gap:18px 36px; margin:0 0 18px;
+              padding:16px 18px; border:1px solid var(--line); border-radius:10px; background:var(--surface); }
+  #overview h2 { margin:0 0 10px; font:600 14px/1.4 "Source Sans 3",system-ui,sans-serif; color:var(--muted); }
+  .tiergrid { display:grid; grid-template-columns:max-content max-content minmax(0,1fr); gap:8px 12px; align-items:baseline; font-size:14px; }
+  .tiergrid .n { color:var(--muted); white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .tiernote { margin:10px 0 0; font-size:13px; color:var(--muted); }
+  .metric { display:grid; grid-template-columns:minmax(110px,1fr) minmax(0,1fr); gap:4px 10px; align-items:center; font-size:13px; margin:3px 0; }
   .metric .row { display:flex; align-items:center; gap:6px; }
-  .metric .track { flex:0 1 260px; min-width:0; }
+  .metric .track { flex:1 1 0; min-width:0; }
   .metric .bars { display:flex; flex-direction:column; gap:2px; }
   .metric .b { height:9px; border-radius:2px; min-width:1px; }
-  .metric .v { font-variant-numeric:tabular-nums; color:var(--muted); font-size:12px; }
+  .metric .v { font-variant-numeric:tabular-nums; color:var(--muted); font-size:12px; white-space:nowrap; flex:0 0 36px; text-align:right; }
   .legend2 { font-size:12px; color:var(--muted); margin-top:6px; }
   .legend2 i { display:inline-block; width:10px; height:10px; border-radius:2px; margin:0 4px 0 10px; vertical-align:-1px; }
-  @media (max-width:700px) { #overview { grid-template-columns:1fr; } h1 { font-size:26px; } main { padding:16px 12px 40px; }
-    .filters select, .filters input[type=search] { min-width:0; width:100%; } .filters > div { flex:1 1 140px; } }
+  .legend2 i:first-child { margin-left:0; }
   /* Filters */
-  .filters { display:flex; flex-wrap:wrap; gap:14px 22px; align-items:flex-end; padding:14px 16px;
+  .filters { display:flex; flex-wrap:wrap; gap:12px 16px; align-items:flex-end; padding:14px 16px;
              background:var(--soft); border:1px solid var(--line); border-radius:10px; margin-bottom:10px; }
-  .filters label { font-size:13px; color:var(--muted); display:block; margin-bottom:4px; }
-  .filters select, .filters input[type=search] { min-width:150px; padding:5px 6px; border:1px solid var(--line); border-radius:6px; background:var(--surface); font:inherit; font-size:14px; }
-  .filters input[type=search] { min-width:220px; }
-  .chips label { display:inline-flex; gap:4px; margin-right:10px; color:var(--fg); font-size:14px; }
-  .toolbar { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin:6px 0; }
-  .toolbar button { border:1px solid var(--line-strong); background:var(--surface); padding:4px 10px; border-radius:6px; cursor:pointer; font:inherit; font-size:13px; }
-  .toolbar button:disabled { opacity:.5; cursor:default; }
-  .count { color:var(--muted); font-size:13px; }
+  .filters label, .filters .flabel { font-size:13px; color:var(--muted); display:block; margin-bottom:4px; }
+  .filters select, .filters input[type=search] { min-width:140px; max-width:230px; padding:5px 6px; border:1px solid var(--line); border-radius:6px; background:var(--surface); font:inherit; font-size:14px; }
+  .filters .search { flex:1 1 220px; } .filters input[type=search] { width:100%; max-width:none; min-width:200px; }
+  .filters .break { flex-basis:100%; height:0; }
+  .filters .break.sep { border-top:1px solid var(--line); margin:2px 0; }
+  .filters .grow { flex:1 1 auto; }
+  #tierchips { display:flex; flex-wrap:wrap; align-items:center; }
+  .chips label { display:inline-flex; gap:4px; margin:0 10px 0 0; color:var(--fg); font-size:14px; align-items:center; min-height:33px; }
+  .toolbar { display:flex; justify-content:space-between; align-items:center; gap:8px 16px; flex-wrap:wrap; margin:8px 0; }
+  .count { color:var(--muted); font-size:13px; display:flex; flex-wrap:wrap; gap:2px 16px; align-items:baseline; }
+  .count b { color:var(--fg); font-weight:600; font-size:14px; }
+  /* Sort order as a control: shown where the table has no column titles to click (card layout). */
+  .sortbox { display:none; font-size:13px; color:var(--muted); margin-right:6px; }
+  .sortbox select { padding:4px 6px; border:1px solid var(--line-strong); border-radius:6px; background:var(--surface); font:inherit; font-size:13px; }
+  #marks .ck { width:auto; margin-right:3px; }
+  /* Marks: does the value meet the condition for tier A? A tick if it does, a dot if it falls short. */
+  .ck { display:inline-block; width:1.25em; font-weight:700; text-align:left; }
+  .ck.y { color:var(--accent); }
+  .ck.n::before { content:""; display:inline-block; width:.5em; height:.5em; border-radius:50%; background:var(--C); vertical-align:.1em; margin-left:.1em; }
+  /* A value with its mark: the mark in a column of its own, so that a second line stays aligned. */
+  .cv { display:grid; grid-template-columns:1.25em auto; }
   /* Table */
-  .tablewrap { overflow-x:auto; -webkit-overflow-scrolling:touch; border:1px solid var(--line); border-radius:10px; background:var(--surface); }
+  .tablewrap { overflow:clip; border:1px solid var(--line); border-radius:10px; background:var(--surface); }
+  /* With the Mac columns the table is wider than the page and scrolls sideways. */
+  body.expert .tablewrap, .tablewrap.scroll { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+  .tablewrap.scroll #list thead th { position:static; }
+  body.expert #list { min-width:1560px; } body.expert #list thead th { position:static; }
+  body.expert #list td.c-name, body.expert #list td.c-flags { width:auto; } body.expert #list td.c-wide { min-width:150px; }
   table { width:100%; border-collapse:collapse; font-size:14px; }
-  th, td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--line); vertical-align:top; white-space:nowrap; }
-  td.wrap { white-space:normal; min-width:160px; }
-  th { font-size:12px; text-transform:uppercase; letter-spacing:.03em; color:var(--muted); cursor:pointer; user-select:none; background:var(--soft); position:sticky; top:0; }
-  th:focus-visible, tbody tr:focus-visible { outline:2px solid var(--accent); outline-offset:-2px; }
+  th, td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-size:12px; text-transform:uppercase; letter-spacing:.03em; color:var(--muted); cursor:pointer; user-select:none; background:var(--soft); white-space:nowrap; }
+  #list thead th { position:sticky; top:0; z-index:2; white-space:normal; vertical-align:bottom; }
+  th:focus-visible { outline:2px solid var(--accent); outline-offset:-2px; }
   th .arrow { font-size:10px; margin-left:3px; }
-  tbody tr { cursor:pointer; }
-  tbody tr:hover { background:var(--soft); }
-  tr.selected { background:#e4eeea !important; }
-  td.num { text-align:right; font-variant-numeric:tabular-nums; }
-  td.pick { width:28px; cursor:default; }
+  #list tbody tr { cursor:pointer; }
+  #list tbody tr:hover { background:var(--soft); }
+  #list tbody tr:last-child td { border-bottom:0; }
+  #list tr.selected { background:#e4eeea !important; }
+  #list tr.empty { cursor:default; } #list tr.empty td { padding:22px 12px; text-align:center; color:var(--muted); }
+  #list td.c-name { min-width:200px; width:21%; }
+  #list td.c-flags { min-width:110px; }
+  #list td.c-wide { min-width:130px; }
+  #list td.c-num, #list th.c-num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  #list td.c-pick { width:28px; cursor:default; }
+  #list td.c-nowrap { white-space:nowrap; }
+  .mname { color:var(--fg); font-weight:600; }
+  .mname:hover { color:var(--accent-strong); }
+  /* Second line of a cell (provider, base model, licence name): at most two lines, and with
+     width 0 it does not widen the column; the full text is in the title. */
+  .sub { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; width:0; min-width:100%;
+         color:var(--muted); font-size:12.5px; line-height:1.4; overflow-wrap:anywhere; }
   [title] { text-decoration-line:none; }
-  td[title] { cursor:help; }
   .tier { display:inline-block; min-width:26px; text-align:center; font-weight:600; color:#fff; font-family:"Source Sans 3",system-ui,sans-serif; font-size:14px; line-height:1.5; vertical-align:middle;
           border-radius:5px; padding:0 6px; background:var(--other); }
   .tier.A { background:var(--A); } .tier.B { background:var(--B); } .tier.C { background:var(--C); }
-  .flags { color:var(--muted); font-size:13px; }
-  .mk { display:inline-block; font-size:10px; padding:0 4px; border-radius:6px; margin-left:3px; border:1px solid var(--line); color:var(--muted); white-space:nowrap; }
-  .tag { font-size:11px; padding:0 5px; border-radius:8px; margin-left:4px; border:1px solid var(--line); color:var(--muted); }
+  .flag { display:inline-block; font-size:12px; line-height:1.5; padding:0 6px; border-radius:8px; margin:0 3px 3px 0; border:1px solid var(--line); color:var(--muted); background:var(--bg); }
+  .tag { font-size:11px; padding:0 5px; border-radius:8px; margin-left:6px; border:1px solid var(--line); color:var(--muted); font-weight:400; white-space:nowrap; }
   .tag.new { background:#e4eeea; border-color:#9cc5bd; color:var(--accent-strong); }
   .ok { color:var(--accent); font-weight:600; }
+  .code { font:12px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace; color:var(--muted); background:var(--soft); border-radius:4px; padding:0 4px; margin-left:4px; white-space:nowrap; }
+  /* Narrow screens: one card per model instead of a wide table (two cards side by side on a tablet) */
+  @media (max-width:1100px) { .tablewrap { overflow-x:auto; -webkit-overflow-scrolling:touch; } #list thead th { position:static; } }
+  @media (max-width:900px) {
+    .tablewrap, body.expert .tablewrap, .tablewrap.scroll { border:0; background:none; overflow:visible; }
+    #list thead { display:none; } .sortbox { display:inline-block; margin-bottom:6px; }
+    #list, body.expert #list { display:block; min-width:0; }
+    #list tbody { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:10px; }
+    #list tbody tr { display:grid; grid-template-columns:max-content minmax(0,1fr); gap:5px 10px; align-content:start; position:relative;
+                     padding:12px 44px 12px 12px; border:1px solid var(--line); border-radius:10px; background:var(--surface); }
+    #list tbody tr:last-child td { border:0; }
+    #list td { display:block; border:0; padding:0; min-width:0 !important; width:auto !important; text-align:left !important; white-space:normal !important; }
+    #list td.c-tier { grid-column:1; grid-row:1; } #list td.c-name { grid-column:2; grid-row:1; }
+    #list td.c-pick { position:absolute; top:12px; right:12px; }
+    #list td[data-l] { grid-column:1 / -1; display:grid; grid-template-columns:110px minmax(0,1fr); gap:8px; }
+    #list td[data-l]::before { content:attr(data-l); color:var(--muted); font-size:13px; }
+    #list td.none { display:none; }
+    #list tr.empty { display:block; grid-column:1 / -1; padding:16px 12px; }
+    .sub { display:block; width:auto; min-width:0; }
+  }
+  @media (max-width:760px) {
+    #overview { grid-template-columns:1fr; } h1 { font-size:26px; } main { padding:16px 12px 40px; }
+    .filters select, .filters input[type=search] { min-width:0; max-width:none; width:100%; } .filters > div { flex:1 1 140px; }
+    .filters > .chips { flex-basis:100%; }
+    .filters .break, .filters .grow { display:none; } .chips label { min-height:0; }
+  }
   /* Side panel */
   #backdrop { position:fixed; inset:0; background:rgba(11,26,38,.35); display:none; z-index:9; }
   #panel { position:fixed; top:0; right:0; height:100%; width:min(720px,100%); background:var(--surface); z-index:10;
            box-shadow:-8px 0 24px rgba(0,0,0,.12); overflow-y:auto; padding:18px 22px 40px; transform:translateX(105%);
-           transition:transform .18s ease-out; }
-  body.panel-open #panel { transform:none; }
+           transition:transform .18s ease-out; visibility:hidden; }
+  body.panel-open #panel { transform:none; visibility:visible; }
   body.panel-open #backdrop { display:block; }
   #panel .close { position:sticky; top:0; float:right; border:1px solid var(--line-strong); background:var(--surface); border-radius:6px; padding:2px 9px; cursor:pointer; font-size:18px; line-height:1.2; }
   #panel h2 { margin:0 0 4px; font-size:26px; line-height:1.2; }
-  #panel table td { white-space:normal; }
-  #panel table td:first-child { width:200px; color:var(--muted); }
+  #panel h3 { margin:20px 0 6px; font-size:16px; }
+  #panel table td:first-child { width:190px; color:var(--muted); }
+  #panel .meta { margin:6px 0 0; font-size:14px; }
+  .why { margin:14px 0; padding:12px 14px; border:1px solid var(--line); border-radius:10px; background:var(--bg); }
+  .why h3 { margin:0 0 6px !important; font-size:15px; }
+  .checks { list-style:none; margin:0; padding:0; }
+  .checks li { display:grid; grid-template-columns:1.6em minmax(0,1fr); padding:3px 0; }
+  .checks .what { font-weight:600; }
+  .checks .val { display:block; color:var(--muted); font-size:13px; }
+  .why p { margin:8px 0 0; }
+  .srcline { margin-top:2px; }
   /* Compare */
   #compare { margin-top:22px; }
-  #compare table td, #compare table th { white-space:normal; min-width:150px; }
+  #compare .tablewrap { overflow-x:auto; }
+  #compare table td, #compare table th { min-width:150px; }
   #compare table td:first-child { color:var(--muted); min-width:170px; }
   a { color:var(--accent); text-decoration:none; } a:hover { color:var(--accent-strong); text-decoration:underline; }
   :focus-visible { outline-color:var(--accent); }
@@ -114,7 +182,7 @@
   .iss.community, .iss.individual { background:#f5e4da; border-color:#dbb29b; } .iss.hbd { background:var(--soft); }
   .iss.curated, .iss.organisation { background:var(--soft); }
   .legend span { margin-right:10px; }
-  #changes details { margin:2px 0 2px 18px; }
+  #changes details { display:inline-block; vertical-align:top; }
   body:not(.expert) .expert { display:none; }
 </style>
 </head>
@@ -130,13 +198,24 @@
   </header>
   <p class="lead" data-t="lead"></p>
   <section id="overview" aria-label="Overview"></section>
-  <details class="tiers"><summary data-t="howTiers"></summary><ul id="tierlist"></ul></details>
 
-  <div class="filters">
-    <div><label for="q" data-t="search"></label><input type="search" id="q" autocomplete="off"></div>
-    <div class="chips"><label style="color:var(--muted);display:block" data-t="tier"></label><span id="tierchips"></span></div>
-    <div><label for="country" data-t="country"></label><select id="country"><option value="" data-t="all"></option></select></div>
-    <div><label for="licence" data-t="licence"></label><select id="licence"><option value="" data-t="all"></option></select></div>
+  <div class="filters" role="search">
+    <div class="search"><label for="q" data-t="search"></label><input type="search" id="q" autocomplete="off"></div>
+    <div class="chips" role="group" aria-labelledby="tierlabel"><span class="flabel" id="tierlabel" data-t="tier"></span><span id="tierchips"></span></div>
+    <div><label for="country" data-t="country"></label><select id="country"></select></div>
+    <div><label for="licence" data-t="licence"></label><select id="licence"></select></div>
+    <div class="break"></div>
+    <div><label for="teacher" data-t="teachers" data-t-title="teachersTitle"></label>
+      <select id="teacher"><option value="" data-t="any"></option><option value="no-foreign" data-t="noForeign"></option>
+        <option value="foreign" data-t="foreignT"></option><option value="unknown" data-t="unknownT"></option></select></div>
+    <div><label for="recipe" data-t="repro"></label>
+      <select id="recipe"><option value="" data-t="any"></option><option value="code" data-t="codeMore"></option>
+        <option value="full" data-t="fullRecipe"></option></select></div>
+    <div class="chips" id="worldbox"><label data-t-title="worldTitle"><input type="checkbox" id="world"> <span data-t="world"></span></label></div>
+    <div class="chips"><label data-t-title="expertTitle"><input type="checkbox" id="expert"> <span data-t="expert"></span></label></div>
+    <div class="grow"></div>
+    <div><button type="button" class="btn" id="reset" data-t="reset"></button></div>
+    <div class="break sep expert"></div>
     <div class="expert"><label for="ctx" data-t="context"></label>
       <select id="ctx"><option value="0" data-t="weightsOnly"></option><option value="8192">8k</option>
         <option value="32768" selected>32k</option><option value="131072">128k</option></select></div>
@@ -145,25 +224,18 @@
     <div class="expert"><label for="ram" data-t="fits"></label>
       <select id="ram"><option value="" data-t="anySize"></option><option>16</option><option>24</option><option>32</option>
         <option>48</option><option>64</option><option>96</option><option>128</option></select></div>
-    <div><label for="teacher" data-t="teachers"></label>
-      <select id="teacher"><option value="" data-t="any"></option><option value="no-foreign" data-t="noForeign"></option>
-        <option value="foreign" data-t="foreignT"></option><option value="unknown" data-t="unknownT"></option></select></div>
-    <div><label for="recipe" data-t="repro"></label>
-      <select id="recipe"><option value="" data-t="any"></option><option value="code" data-t="codeMore"></option>
-        <option value="full" data-t="fullRecipe"></option></select></div>
-    <div class="chips" id="worldbox"><label data-t-title="worldTitle"><input type="checkbox" id="world"> <span data-t="world"></span></label></div>
-    <div class="chips"><label data-t-title="expertTitle"><input type="checkbox" id="expert"> <span data-t="expert"></span></label></div>
     <div class="chips expert"><label><input type="checkbox" id="mlx"> <span data-t="loadsMlx"></span></label>
       <label><input type="checkbox" id="llama"> <span data-t="runsLlama"></span></label>
       <label data-t-title="verifiedNote"><input type="checkbox" id="verified"> <span data-t="verifiedOnly"></span></label></div>
   </div>
 
   <div class="toolbar">
-    <div class="count" id="count" aria-live="polite"></div>
-    <div><button id="cmpbtn" disabled></button> <button id="csv" data-t="csv"></button> <button id="copy" data-t="copyLink"></button></div>
+    <div class="count"><b id="count" aria-live="polite"></b> <span id="marks"></span></div>
+    <div><span class="sortbox"><label for="sortsel" data-t="sortBy"></label> <select id="sortsel"></select> <button type="button" class="btn" id="sortdir"></button></span>
+      <button type="button" class="btn" id="cmpbtn" disabled></button> <button type="button" class="btn" id="csv" data-t="csv"></button> <button type="button" class="btn" id="copy" data-t="copyLink"></button></div>
   </div>
   <div class="tablewrap">
-    <table>
+    <table id="list">
       <thead><tr id="head"></tr></thead>
       <tbody id="rows"></tbody>
     </table>
@@ -192,42 +264,54 @@
 const STR = {
   en: {
     title: "Sovereign open-weight models",
-    lead: "Open-weight language models rated on <b>sovereignty from a European point of view</b> — who controls them, where the weights come from, what the licence allows, how transparent data and compute are — and whether they run on Apple Silicon with MLX. The tier says nothing about model quality. Click a row for the sources.",
-    howTiers: "How the tiers work", search: "Search", searchPh: "model, provider, family …", tier: "Tier", country: "Country",
-    licence: "Licence class", context: "Context", weightsOnly: "weights only", cachePrec: "Cache precision",
-    fits: "Fits a Mac with … (4-bit weights)", anySize: "any size", teachers: "Teacher models", any: "any", all: "all",
-    noForeign: "no foreign teacher", foreignT: "foreign teacher", unknownT: "unknown or unnamed",
-    repro: "Reproducibility", codeMore: "training code or more", fullRecipe: "full recipe",
+    lead: "This scorecard rates language models with published weights (open-weight models) on <b>sovereignty from a European point of view</b>. It records who controls a model, where its weights come from, what the licence allows, and how openly the training data and the place of training are documented. These facts determine a tier (A, B or C), which says nothing about how capable a model is. Every entry links to its sources.",
+    howTiers: "How the tiers are computed", search: "Search", searchPh: "model, provider, family …", tier: "Tier", country: "Country",
+    licence: "Licence", context: "Context", weightsOnly: "weights only", cachePrec: "Cache precision",
+    fits: "Fits on a Mac with … GB (4-bit weights)", anySize: "any size", teachers: "Teacher models", any: "all", all: "all",
+    teachersTitle: "Models that the provider names as having produced training data or judged it",
+    noForeign: "no non-European teacher", foreignT: "non-European teacher", unknownT: "not stated",
+    repro: "Reproducibility", codeMore: "training code or more", fullRecipe: "full recipe (code, data, configurations, checkpoints)",
     world: "compare with models from outside Europe",
-    worldTitle: "Open-weight models of providers outside Europe, with the same facts and sources but without a tier",
-    loadsMlx: "loads in mlx-vlm", runsLlama: "runs in llama.cpp", verifiedOnly: "verified MLX build",
-    expert: "Expert view", expertTitle: "Show Mac details: memory including context, mlx-vlm, llama.cpp and MLX builds",
-    csv: "Download CSV", copyLink: "Copy link", copyModelLink: "🔗 Link to this model", copied: "Link copied", compareN: n => `Compare (${n})`,
-    count: (n, total) => `${n} of ${total} models`,
-    footerData: "Data: CC BY 4.0, here be dragons ·", dataset: "Dataset", methodology: "Methodology", corrections: "Corrections",
-    fitNote: "Fit check: 4-bit weights plus the cache at the chosen context (as MLX allocates it) plus 1 GB, against 75% of the RAM.",
-    cols: { tier: "Tier", name: "Model", provider_country: "Country", provider: "Provider", origin: "Origin", license_class: "Licence",
-      data: "Data", compute: "Compute", params_b: "Params (B)", size_4bit_gb: "4-bit GB", mem: "Total GB",
+    worldTitle: "Open-weight models from providers outside Europe, with the same facts and sources but without a tier",
+    loadsMlx: "loads in mlx-vlm", runsLlama: "supported by llama.cpp", verifiedOnly: "verified MLX build",
+    expert: "Running on a Mac", expertTitle: "Adds columns and filters for running a model on a Mac, such as memory including context, mlx-vlm, llama.cpp and MLX builds",
+    reset: "Reset filters", empty: "No model matches these filters.", sortBy: "Sort by", reverse: "Reverse the order",
+    csv: "Download CSV", copyLink: "Copy link", copyModelLink: "Copy link to this model", copied: "Link copied", compareN: n => `Compare (${n})`,
+    count: (n, total) => `${n} of ${total} models`, nModels: n => n === 1 ? "1 model" : `${n} models`,
+    marks: (y, n) => `${y} meets the condition for tier A · ${n} does not meet it. Select a model to see its sources.`,
+    metTitle: "meets the condition for tier A", notMetTitle: "does not meet the condition for tier A",
+    footerData: "Data: CC BY 4.0, Here Be Dragons ·", dataset: "Dataset", methodology: "Methodology", corrections: "Corrections",
+    fitNote: "A model fits on a Mac if its 4-bit weights, the cache at the chosen context (as MLX allocates it) and 1 GB together take at most 75% of the RAM.",
+    cols: { pick: "Compare", tier: "Tier", name: "Model and provider", provider_country: "Country", origin: "Origin", license_class: "Licence",
+      data: "Data", compute: "Place of training", params_b: "Params (B)", size_4bit_gb: "4-bit GB", mem: "Total GB",
       mlx_vlm: "mlx-vlm", llama_cpp: "llama.cpp", mlxbuild: "MLX build", flags: "Flags" },
     legalNote: "The tiers classify published facts and are not legal advice; check the licence yourself before use.",
     operator: "Operated by Here Be Dragons – Verein für verantwortungsvolle Mensch-Maschine-Zukünfte, Dornbirn (Austria).",
-    aboutLink: "About the scorecard", imprint: "Imprint", contact: "Contact", privacy: "Privacy", mkCompute: "compute: Europe", mkData: d => `data: ${d}`,
-    mkComputeTitle: "Pre-training ran in Europe (sourced)", mkDataTitle: "Training data open or documented (sourced)",
-    isNew: "new", changed: "changed", verifiedTag: "✓ verified", verifiedNote: "measured so far: our own builds only", beyond: "beyond max",
+    aboutLink: "About the scorecard", imprint: "Legal notice", contact: "Contact", privacy: "Privacy",
+    isNew: "new", changed: "changed", verifiedTag: "✓ verified", verifiedNote: "so far only our own builds have been measured", beyond: "above the maximum",
     overviewTiers: "European models by tier", overviewShares: "Share of models with …", europe: "Europe", outside: "outside Europe",
-    shares: { open: "an open licence", dataOpen: "open training data", recipe: "training code or more published", cop: "a provider that signed the EU Code of Practice", aiact: "an AI Act training summary", mlx: "a load check passed in mlx-vlm" },
+    shares: { open: "an open licence", dataOpen: "open training data", recipe: "training code or more published", cop: "a provider that signed the EU Code of Practice for general-purpose AI", aiact: "a training data summary under the AI Act", mlx: "a passed load check in mlx-vlm" },
     recent: "Recent changes", fullLog: "The full log is data/changes.csv in the dataset.", added: n => `${n} models added`,
     addedOne: "added", removed: "removed",
     cmpTitle: "Comparison", cmpClear: "clear", cmpHint: "Tick up to four models in the first column to compare them side by side.",
     pickTitle: "Select for comparison",
-    issuersLegend: "Source issuers:", countRule: "only provider, official, academic and press sources that we checked count for the tier.",
-    lastReviewed: "Last reviewed", providerRepo: "provider repo", pinned: "commit read on", params: "parameters", ctxWord: "context",
-    lineage: "Lineage and openness", informative: "(informative, not part of the tier)", onMac: "On a Mac",
-    asOf: d => `as of ${d}`, notChecked: "not checked, does not count", archived: "archived", modelSource: "model source", sourceOf: s => `${s} source`,
-    hubMeta: "Hub metadata",
-    rows: { Provider: "Provider", "Country / region": "Country / region", Control: "Control", Family: "Family", Origin: "Origin",
-      Licence: "Licence", "Training data": "Training data", "Training compute": "Training compute",
-      "AI Act training summary": "AI Act training summary", "GPAI Code of Practice": "GPAI Code of Practice",
+    whyTier: x => `Why tier ${x}`, whyAll: "The model meets every condition of tier A.",
+    whyB: "The conditions marked with a dot are not met, which rules out tier A. An open licence and weights of European origin are enough for tier B.",
+    whyC: missing => `Tier B needs an open licence and weights of European origin. This model has ${missing.join(" and ")}, so it is in tier C.`,
+    missing: { licence: "no open licence", weights: "no weights of European origin" },
+    partly: "enough for tier B", viaData: "met through open training data",
+    checks: { licence: "Open licence", weights: "Provider's own weights", control: "Control in Europe", data: "Training data open or documented",
+      data_or_compute: "Open training data, or training in Europe", terms: "No third party can change the use policy" },
+    dataIs: "training data", computeIs: "place of training", termsOwn: "the use policy is the provider's own", termsThird: "a third party issues the use policy and can change it",
+    issuersLegend: "Sources published by:", countRule: "Only checked sources from providers, official bodies, academia and the press count towards the tier.",
+    lastReviewed: "Last reviewed", providerRepo: "provider repo", pinned: "read on", paramsLine: n => n === "?" ? "parameter count unknown" : `${n}B parameters`, ctxWord: "context",
+    facts: "Facts and sources", lineage: "Teacher models and openness", informative: "(for information, does not count towards the tier)", onMac: "On a Mac",
+    asOf: d => `as of ${d}`, notChecked: "not checked, does not count", archived: "archived",
+    scopeOf: s => `stated for the ${s}`,
+    hubMeta: "Hugging Face metadata",
+    rows: { Provider: "Provider", "Country / region": "Country / region", Control: "Control", Family: "Family", Origin: "Origin of the weights",
+      Licence: "Licence", "Training data": "Training data", "Training compute": "Place of training",
+      "AI Act training summary": "Training data summary (AI Act)", "GPAI Code of Practice": "EU Code of Practice (general-purpose AI)",
       "Teacher models": "Teacher models", Reproducibility: "Reproducibility", "Terms can change later": "Terms can change later",
       Languages: "Languages", "Training hardware": "Training hardware", "Verified MLX build": "Verified MLX build",
       Parameters: "Parameters (B)", "Context": "Context", "4-bit weights": "4-bit weights (GB)", "mlx-vlm": "mlx-vlm", "llama.cpp": "llama.cpp", Tier: "Tier" },
@@ -236,91 +320,155 @@ const STR = {
     flagsW: "Flags", involvement: "Our involvement", notesW: "Notes", changesW: "Changes",
     mlxBuilds: "MLX builds", ggufBuilds: (n, k) => `GGUF builds (${n}, top ${k})`, downloads: "downloads",
     tplLine: "Chat templates of the builds against the original", notVerdict: "(The result describes a difference from the original and does not judge the build or its publisher.)",
-    reportLead: "Is something here wrong or outdated? Providers and everyone else can report it:", reportIssue: "report a correction (public)", reportContact: "contact form (not public)", checkedOn: d => `(checked ${d})`,
+    reportLead: "Providers and anyone else can report wrong or outdated entries here:", reportIssue: "report a correction (public)", reportContact: "contact form (not public)", checkedOn: d => `(checked ${d})`,
     close: "Close",
   },
   de: {
     title: "Souveräne Open-Weight-Modelle",
-    lead: "Open-Weight-Sprachmodelle, bewertet nach <b>Souveränität aus europäischer Sicht</b> – wer sie kontrolliert, woher die Gewichte stammen, was die Lizenz erlaubt, wie transparent Trainingsdaten und Trainingsort sind – und ob sie auf Apple Silicon mit MLX laufen. Die Kategorie sagt nichts über die Qualität eines Modells. Ein Klick auf eine Zeile zeigt die Quellen. Die Einträge selbst (Quellen, Notizen) sind englisch.",
-    howTiers: "So werden die Kategorien vergeben", search: "Suche", searchPh: "Modell, Anbieter, Familie …", tier: "Kategorie", country: "Land",
-    licence: "Lizenzklasse", context: "Kontext", weightsOnly: "nur Gewichte", cachePrec: "Cache-Genauigkeit",
-    fits: "Passt auf einen Mac mit … (4-Bit-Gewichte)", anySize: "beliebig", teachers: "Lehrermodelle", any: "beliebig", all: "alle",
-    noForeign: "kein außereuropäisches Lehrermodell", foreignT: "außereuropäisches Lehrermodell", unknownT: "unbekannt oder ungenannt",
-    repro: "Reproduzierbarkeit", codeMore: "Trainingscode oder mehr", fullRecipe: "vollständiges Rezept",
-    world: "mit Modellen von außerhalb Europas vergleichen",
+    lead: "Diese Scorecard bewertet Sprachmodelle mit veröffentlichten Gewichten (Open-Weight-Modelle) nach <b>Souveränität aus europäischer Sicht</b>. Sie hält fest, wer ein Modell kontrolliert, woher seine Gewichte stammen, was die Lizenz erlaubt und wie weit Trainingsdaten und Trainingsort offengelegt sind. Daraus ergibt sich die Kategorie A, B oder C, die nichts über die Leistungsfähigkeit eines Modells aussagt. Jeder Eintrag verweist auf seine Quellen, und die Notizen dazu sind englisch.",
+    howTiers: "So werden die Kategorien berechnet", search: "Suche", searchPh: "Modell, Anbieter, Familie …", tier: "Kategorie", country: "Land",
+    licence: "Lizenz", context: "Kontext", weightsOnly: "nur Gewichte", cachePrec: "Cache-Genauigkeit",
+    fits: "Passt auf einen Mac mit … GB (4-Bit-Gewichte)", anySize: "beliebig", teachers: "Lehrermodelle", any: "alle", all: "alle",
+    teachersTitle: "Modelle, die der Anbieter als Erzeuger oder Bewerter von Trainingsdaten nennt",
+    noForeign: "kein außereuropäisches Lehrermodell", foreignT: "außereuropäisches Lehrermodell", unknownT: "nicht angegeben",
+    repro: "Reproduzierbarkeit", codeMore: "Trainingscode oder mehr", fullRecipe: "vollständiges Rezept (Code, Daten, Konfigurationen, Checkpoints)",
+    world: "mit außereuropäischen Modellen vergleichen",
     worldTitle: "Open-Weight-Modelle von Anbietern außerhalb Europas, mit denselben Fakten und Quellen, aber ohne Kategorie",
-    loadsMlx: "lädt in mlx-vlm", runsLlama: "läuft in llama.cpp", verifiedOnly: "verifizierter MLX-Build",
-    expert: "Expertenansicht", expertTitle: "Betrieb auf dem Mac einblenden: Speicher mit Kontext, mlx-vlm, llama.cpp und MLX-Builds",
-    csv: "CSV herunterladen", copyLink: "Link kopieren", copyModelLink: "🔗 Link zu diesem Modell", copied: "Link kopiert", compareN: n => `Vergleichen (${n})`,
-    count: (n, total) => `${n} von ${total} Modellen`,
-    footerData: "Daten: CC BY 4.0, here be dragons ·", dataset: "Datensatz", methodology: "Methodik", corrections: "Korrekturen",
-    fitNote: "Passt es? 4-Bit-Gewichte plus Cache beim gewählten Kontext (wie MLX ihn anlegt) plus 1 GB dürfen höchstens 75 % des Arbeitsspeichers belegen.",
-    cols: { tier: "Kategorie", name: "Modell", provider_country: "Land", provider: "Anbieter", origin: "Herkunft", license_class: "Lizenz",
+    loadsMlx: "lädt in mlx-vlm", runsLlama: "von llama.cpp unterstützt", verifiedOnly: "verifizierter MLX-Build",
+    expert: "Betrieb auf dem Mac", expertTitle: "Blendet Spalten und Filter für den Betrieb auf dem Mac ein, darunter Speicherbedarf mit Kontext, mlx-vlm, llama.cpp und MLX-Builds",
+    reset: "Filter zurücksetzen", empty: "Kein Modell passt zu diesen Filtern.", sortBy: "Sortieren nach", reverse: "Reihenfolge umkehren",
+    csv: "CSV herunterladen", copyLink: "Link kopieren", copyModelLink: "Link zu diesem Modell kopieren", copied: "Link kopiert", compareN: n => `Vergleichen (${n})`,
+    count: (n, total) => `${n} von ${total} Modellen`, nModels: n => n === 1 ? "1 Modell" : `${n} Modelle`,
+    marks: (y, n) => `${y} erfüllt die Bedingung für Kategorie A · ${n} erfüllt sie nicht. Ein Klick auf ein Modell zeigt die Quellen.`,
+    metTitle: "erfüllt die Bedingung für Kategorie A", notMetTitle: "erfüllt die Bedingung für Kategorie A nicht",
+    footerData: "Daten: CC BY 4.0, Here Be Dragons ·", dataset: "Datensatz", methodology: "Methodik", corrections: "Korrekturen",
+    fitNote: "Ein Modell passt auf einen Mac, wenn 4-Bit-Gewichte, Cache beim gewählten Kontext (wie MLX ihn anlegt) und 1 GB zusammen höchstens 75 % des Arbeitsspeichers belegen.",
+    cols: { pick: "Vergleichen", tier: "Kategorie", name: "Modell und Anbieter", provider_country: "Land", origin: "Herkunft", license_class: "Lizenz",
       data: "Daten", compute: "Trainingsort", params_b: "Param. (Mrd.)", size_4bit_gb: "4-Bit GB", mem: "Gesamt GB",
       mlx_vlm: "mlx-vlm", llama_cpp: "llama.cpp", mlxbuild: "MLX-Build", flags: "Hinweise" },
     legalNote: "Die Kategorien ordnen veröffentlichte Fakten ein und sind keine Rechtsberatung; prüfen Sie die Lizenz vor der Nutzung selbst.",
     operator: "Betrieben von Here Be Dragons – Verein für verantwortungsvolle Mensch-Maschine-Zukünfte, Dornbirn (Österreich).",
-    aboutLink: "Über diese Seite (englisch)", imprint: "Impressum", contact: "Kontakt", privacy: "Datenschutz", mkCompute: "Training: Europa", mkData: d => `Daten: ${({open: "offen", documented: "dokumentiert"})[d] || d}`,
-    mkComputeTitle: "Vortraining in Europa (belegt)", mkDataTitle: "Trainingsdaten offen oder dokumentiert (belegt)",
-    isNew: "neu", changed: "geändert", verifiedTag: "✓ verifiziert", verifiedNote: "bisher gemessen: nur unsere eigenen Builds", beyond: "über Maximum",
+    aboutLink: "Über die Scorecard (englisch)", imprint: "Impressum", contact: "Kontakt", privacy: "Datenschutz",
+    isNew: "neu", changed: "geändert", verifiedTag: "✓ verifiziert", verifiedNote: "bisher wurden nur unsere eigenen Builds gemessen", beyond: "über dem Maximum",
     overviewTiers: "Europäische Modelle nach Kategorie", overviewShares: "Anteil der Modelle mit …", europe: "Europa", outside: "außerhalb Europas",
-    shares: { open: "offener Lizenz", dataOpen: "offenen Trainingsdaten", recipe: "veröffentlichtem Trainingscode oder mehr", cop: "einem Anbieter, der den EU-Verhaltenskodex unterzeichnet hat", aiact: "einer Zusammenfassung der Trainingsdaten nach AI Act", mlx: "bestandener Ladeprüfung in mlx-vlm" },
+    shares: { open: "offener Lizenz", dataOpen: "offenen Trainingsdaten", recipe: "veröffentlichtem Trainingscode oder mehr", cop: "einem Anbieter, der den EU-Verhaltenskodex für KI-Modelle unterzeichnet hat", aiact: "einer Zusammenfassung der Trainingsdaten nach AI Act", mlx: "bestandener Ladeprüfung in mlx-vlm" },
     recent: "Letzte Änderungen", fullLog: "Das vollständige Protokoll steht in data/changes.csv im Datensatz.", added: n => `${n} Modelle aufgenommen`,
     addedOne: "aufgenommen", removed: "entfernt",
     cmpTitle: "Vergleich", cmpClear: "leeren", cmpHint: "Bis zu vier Modelle in der ersten Spalte ankreuzen, um sie nebeneinander zu vergleichen.",
     pickTitle: "Zum Vergleich auswählen",
-    issuersLegend: "Herausgeber der Quellen:", countRule: "nur geprüfte Quellen von Anbietern, Behörden, Wissenschaft und Presse zählen für die Kategorie.",
-    lastReviewed: "Zuletzt geprüft", providerRepo: "Repo des Anbieters", pinned: "Commit gelesen am", params: "Parameter", ctxWord: "Kontext",
-    lineage: "Herkunft und Offenheit", informative: "(zur Information, nicht Teil der Kategorie)", onMac: "Auf dem Mac",
-    asOf: d => `Stand ${d}`, notChecked: "nicht geprüft, zählt nicht", archived: "archiviert", modelSource: "Quelle (Modell)", sourceOf: s => `Quelle (${({provider:"Anbieter",family:"Familie"})[s] || s})`,
-    hubMeta: "Hub-Metadaten",
+    whyTier: x => `Warum Kategorie ${x}`, whyAll: "Das Modell erfüllt alle Bedingungen der Kategorie A.",
+    whyB: "Die mit einem Punkt markierten Bedingungen sind nicht erfüllt, deshalb steht das Modell nicht in Kategorie A. Für Kategorie B genügen eine offene Lizenz und Gewichte europäischer Herkunft.",
+    whyC: missing => `Kategorie B setzt eine offene Lizenz und Gewichte europäischer Herkunft voraus. Dem Modell ${missing.length > 1 ? "fehlen" : "fehlt"} ${missing.join(" und ")}, deshalb steht es in Kategorie C.`,
+    missing: { licence: "die offene Lizenz", weights: "die europäische Herkunft der Gewichte" },
+    partly: "reicht für Kategorie B", viaData: "erfüllt durch offene Trainingsdaten",
+    checks: { licence: "Offene Lizenz", weights: "Eigene Gewichte des Anbieters", control: "Kontrolle in Europa", data: "Trainingsdaten offen oder dokumentiert",
+      data_or_compute: "Offene Trainingsdaten oder Training in Europa", terms: "Kein Dritter kann die Nutzungsrichtlinie ändern" },
+    dataIs: "Trainingsdaten", computeIs: "Trainingsort", termsOwn: "die Nutzungsrichtlinie stammt vom Anbieter selbst", termsThird: "ein Dritter gibt die Nutzungsrichtlinie heraus und kann sie ändern",
+    issuersLegend: "Herausgeber der Quellen:", countRule: "Für die Kategorie zählen nur geprüfte Quellen von Anbietern, Behörden, Wissenschaft und Presse.",
+    lastReviewed: "Zuletzt geprüft", providerRepo: "Repo des Anbieters", pinned: "gelesen am", paramsLine: n => n === "?" ? "Parameterzahl unbekannt" : `${n} Mrd. Parameter`, ctxWord: "Kontext",
+    facts: "Fakten und Quellen", lineage: "Lehrermodelle und Offenheit", informative: "(zur Information, zählt nicht für die Kategorie)", onMac: "Auf dem Mac",
+    asOf: d => `Stand ${d}`, notChecked: "nicht geprüft, zählt nicht", archived: "archiviert",
+    scopeOf: s => `für ${({ provider: "den Anbieter", family: "die Modellfamilie", model: "das Modell" })[s] || s} angegeben`,
+    hubMeta: "Metadaten auf Hugging Face",
     rows: { Provider: "Anbieter", "Country / region": "Land / Region", Control: "Kontrolle", Family: "Familie", Origin: "Herkunft der Gewichte",
       Licence: "Lizenz", "Training data": "Trainingsdaten", "Training compute": "Trainingsort",
-      "AI Act training summary": "Trainingsdaten-Zusammenfassung (AI Act)", "GPAI Code of Practice": "EU-Verhaltenskodex (GPAI)",
-      "Teacher models": "Lehrermodelle", Reproducibility: "Reproduzierbarkeit", "Terms can change later": "Bedingungen später änderbar",
+      "AI Act training summary": "Trainingsdaten-Zusammenfassung (AI Act)", "GPAI Code of Practice": "EU-Verhaltenskodex für KI-Modelle",
+      "Teacher models": "Lehrermodelle", Reproducibility: "Reproduzierbarkeit", "Terms can change later": "Nutzungsbedingungen später änderbar",
       Languages: "Sprachen", "Training hardware": "Trainingshardware", "Verified MLX build": "Verifizierter MLX-Build",
       Parameters: "Parameter (Mrd.)", "Context": "Kontext", "4-bit weights": "4-Bit-Gewichte (GB)", "mlx-vlm": "mlx-vlm", "llama.cpp": "llama.cpp", Tier: "Kategorie" },
     ofEu: n => `${n} von 24 EU-Sprachen`, unknownW: "unbekannt",
     weightsLine: (a, b) => `Gewichte: ${a} GB bei 4 Bit, ${b} GB bei 8 Bit`,
     flagsW: "Hinweise", involvement: "Unsere Beteiligung", notesW: "Notizen", changesW: "Änderungen",
     mlxBuilds: "MLX-Builds", ggufBuilds: (n, k) => `GGUF-Builds (${n}, Top ${k})`, downloads: "Downloads",
-    tplLine: "Chat-Templates der Builds gegenüber dem Original", notVerdict: "(Das Ergebnis beschreibt eine Abweichung vom Original und bewertet weder den Build noch seinen Herausgeber.)",
-    reportLead: "Ist hier etwas falsch oder veraltet? Anbieter und alle anderen können es melden:", reportIssue: "Korrektur melden (öffentlich)", reportContact: "Kontaktformular (nicht öffentlich)", checkedOn: d => `(geprüft ${d})`,
+    tplLine: "Chat-Templates der Builds im Vergleich zum Original", notVerdict: "(Das Ergebnis beschreibt eine Abweichung vom Original und bewertet weder den Build noch seinen Herausgeber.)",
+    reportLead: "Falsche oder veraltete Angaben können Anbieter und alle anderen hier melden:", reportIssue: "Korrektur melden (öffentlich)", reportContact: "Kontaktformular (nicht öffentlich)", checkedOn: d => `(geprüft ${d})`,
     close: "Schließen",
   },
 };
 const TIER_DE = {
   A: "Europäischer Anbieter, unabhängig, eigene Gewichte, offene Lizenz, Trainingsdaten mindestens dokumentiert; dazu offene Daten oder Training in Europa",
-  B: "Europäischer Anbieter und offene Lizenz, aber Daten oder Trainingsort nicht offengelegt oder Kontrolle außerhalb Europas",
-  C: "Europäischer Anbieter, aber nichteuropäisches Basismodell oder eigene Lizenz",
+  B: "Europäischer Anbieter, offene Lizenz und Gewichte europäischer Herkunft, aber nicht alle Bedingungen von A erfüllt",
+  C: "Europäischer Anbieter, aber außereuropäisches Basismodell oder eigene Lizenz",
   pending: "Lizenz unklar; Kategorie erst nach Prüfung",
   excluded: "Nichtkommerzielle Lizenz",
-  comparison: "Anbieter außerhalb Europas: zum Vergleich mit denselben Fakten gezeigt, ohne Kategorie",
+  comparison: "Anbieter außerhalb Europas, zum Vergleich mit denselben Fakten gezeigt und ohne Kategorie",
 };
 // German labels of the tier codes that are words; the codes themselves stay in data, filters and links.
 const TIER_LABEL_DE = { pending: "ausstehend", excluded: "ausgeschlossen", comparison: "Vergleich" };
-// Explanations of coded values, shown as tooltips.
+// Plain words for the coded values. The codes stay in the data, the CSV and the links; the
+// model page shows them next to the words.
+const LABEL = {
+  en: {
+    origin: { scratch: "from scratch", "continued-own": "provider's earlier model", "continued-european": "European base model",
+      "finetune-european": "European base model", "continued-foreign": "non-European base model",
+      "finetune-foreign": "non-European base model", unknown: "unknown" },
+    license_class: { osi: "open", "osi-aup": "open, with use policy", custom: "custom", nc: "non-commercial", unclear: "unclear" },
+    data: { open: "open", documented: "documented", undisclosed: "undisclosed", unknown: "unknown" },
+    compute: { eu: "EU", europe: "Europe (non‑EU)", "non-europe": "outside Europe", unknown: "unknown" },
+    region: { eu: "EU/EEA", europe: "Europe outside the EU/EEA", "non-europe": "outside Europe" },
+    control: { independent: "independent", "acquired-europe": "owner in Europe outside the EU/EEA",
+      "acquired-non-europe": "owner outside Europe", "merger-pending-non-europe": "merger agreed with a company outside Europe" },
+    teacher_origin: { foreign: "non-European teacher models", european: "European teacher models", own: "the provider's own models",
+      "judges only": "judges only", none: "none, according to the provider", unknown: "not stated" },
+    teacher_model: { own: "provider's own model", european: "European", foreign: "non-European", unknown: "origin not named" },
+    stage: { pretraining: "pre-training", midtraining: "mid-training", posttraining: "post-training", judge: "judge" },
+    recipe: { weights: "weights only", code: "weights and training code", "code+data": "weights, training code and data",
+      full: "full recipe with code, data, configurations and checkpoints", unknown: "unknown" },
+    yesno: { yes: "yes", no: "no", unknown: "unknown" },
+    training_hardware: { nvidia: "Nvidia", amd: "AMD", "google-tpu": "Google TPU", other: "other", unknown: "unknown" },
+    languages_basis: { supported: "support stated by the provider", trained: "in the training data", metadata: "Hugging Face metadata only", unknown: "basis unknown" },
+    flag: { "acquired non-Europe": "acquired by an owner outside Europe", "merger pending non-Europe": "merger agreed with a company outside Europe" },
+  },
+  de: {
+    origin: { scratch: "neu trainiert", "continued-own": "früheres Modell des Anbieters", "continued-european": "europäisches Basismodell",
+      "finetune-european": "europäisches Basismodell", "continued-foreign": "außereuropäisches Basismodell",
+      "finetune-foreign": "außereuropäisches Basismodell", unknown: "unbekannt" },
+    license_class: { osi: "offen", "osi-aup": "offen, mit Nutzungsrichtlinie", custom: "eigene Lizenz", nc: "nichtkommerziell", unclear: "unklar" },
+    data: { open: "offen", documented: "dokumentiert", undisclosed: "nicht offengelegt", unknown: "unbekannt" },
+    compute: { eu: "EU", europe: "Europa (nicht EU)", "non-europe": "außerhalb Europas", unknown: "unbekannt" },
+    region: { eu: "EU/EWR", europe: "Europa außerhalb von EU und EWR", "non-europe": "außerhalb Europas" },
+    control: { independent: "unabhängig", "acquired-europe": "Eigentümer in Europa außerhalb von EU und EWR",
+      "acquired-non-europe": "Eigentümer außerhalb Europas", "merger-pending-non-europe": "Fusion mit einem Unternehmen außerhalb Europas vereinbart" },
+    teacher_origin: { foreign: "außereuropäische Lehrermodelle", european: "europäische Lehrermodelle", own: "eigene Modelle des Anbieters",
+      "judges only": "nur als Bewerter", none: "keine, laut Anbieter", unknown: "nicht angegeben" },
+    teacher_model: { own: "Modell des Anbieters", european: "europäisch", foreign: "außereuropäisch", unknown: "Herkunft nicht genannt" },
+    stage: { pretraining: "Vortraining", midtraining: "Zwischentraining", posttraining: "Nachtraining", judge: "Bewerter" },
+    recipe: { weights: "nur Gewichte", code: "Gewichte und Trainingscode", "code+data": "Gewichte, Trainingscode und Daten",
+      full: "vollständiges Rezept mit Code, Daten, Konfigurationen und Checkpoints", unknown: "unbekannt" },
+    yesno: { yes: "ja", no: "nein", unknown: "unbekannt" },
+    training_hardware: { nvidia: "Nvidia", amd: "AMD", "google-tpu": "Google TPU", other: "andere", unknown: "unbekannt" },
+    languages_basis: { supported: "Unterstützung laut Anbieter", trained: "in den Trainingsdaten", metadata: "nur Metadaten auf Hugging Face", unknown: "Grundlage unbekannt" },
+    flag: { "outside the EU": "außerhalb der EU", "owned outside the EU": "Eigentümer außerhalb der EU",
+      "acquired non-Europe": "von außereuropäischem Eigentümer übernommen", "merger pending non-Europe": "Fusion mit einem Unternehmen außerhalb Europas vereinbart",
+      "binding use policy": "verbindliche Nutzungsrichtlinie", "use policy can change": "Nutzungsrichtlinie änderbar",
+      "use policy can change (third party)": "Nutzungsrichtlinie änderbar (durch Dritte)", "custom licence": "eigene Lizenz",
+      "non-European base model": "außereuropäisches Basismodell", "our own work involved": "mit unserer Beteiligung" },
+  },
+};
+// Longer explanations of coded values: tooltips in the table, the wording on the model page.
 const HELP = {
   en: {
     origin: { scratch: "pre-trained from scratch by the provider", "continued-own": "training continued from the provider's own earlier model",
       "continued-european": "training continued from a European base model", "finetune-european": "fine-tuned from a European base model",
       "continued-foreign": "training continued from a non-European base model", "finetune-foreign": "fine-tuned from a non-European base model" },
-    license_class: { osi: "open licence (Apache-2.0, MIT, CC-BY and similar)", "osi-aup": "open licence plus a binding use policy",
+    license_class: { osi: "open licence (Apache-2.0, MIT, CC-BY and similar)", "osi-aup": "open licence with a binding use policy",
       custom: "the provider's own licence with extra conditions", nc: "non-commercial only", unclear: "licence unclear" },
-    data: { open: "training data published", documented: "training data mix described", undisclosed: "training data not described", unknown: "not known" },
-    compute: { eu: "pre-trained in the EU", europe: "pre-trained in Europe outside the EU", "non-europe": "pre-trained outside Europe", unknown: "not known" },
+    data: { open: "training data published", documented: "training data documented (mix described)", undisclosed: "training data undisclosed", unknown: "unknown" },
+    control: { independent: "independent, no majority owner" },
+    compute: { eu: "pre-trained in the EU", europe: "pre-trained in Europe outside the EU", "non-europe": "pre-trained outside Europe", unknown: "unknown" },
     mlx_vlm: { loads: "loads in the current mlx-vlm release", fails: "mlx-vlm knows the model type, but the weights do not load", unsupported: "model type not in mlx-vlm", "not checked": "not checked (gated or quantized release)" },
     llama_cpp: { supported: "architecture registered in llama.cpp's converter", unsupported: "architecture not in llama.cpp's converter" },
   },
   de: {
     origin: { scratch: "vom Anbieter von Grund auf vortrainiert", "continued-own": "auf einem eigenen früheren Modell weitertrainiert",
-      "continued-european": "auf einem europäischen Basismodell weitertrainiert", "finetune-european": "Feinabstimmung eines europäischen Basismodells",
-      "continued-foreign": "auf einem nichteuropäischen Basismodell weitertrainiert", "finetune-foreign": "Feinabstimmung eines nichteuropäischen Basismodells" },
-    license_class: { osi: "offene Lizenz (Apache-2.0, MIT, CC-BY u. ä.)", "osi-aup": "offene Lizenz plus verbindliche Nutzungsrichtlinie",
+      "continued-european": "auf einem europäischen Basismodell weitertrainiert", "finetune-european": "durch Feinabstimmung eines europäischen Basismodells entstanden",
+      "continued-foreign": "auf einem außereuropäischen Basismodell weitertrainiert", "finetune-foreign": "durch Feinabstimmung eines außereuropäischen Basismodells entstanden" },
+    license_class: { osi: "offene Lizenz (Apache-2.0, MIT, CC-BY u. ä.)", "osi-aup": "offene Lizenz mit verbindlicher Nutzungsrichtlinie",
       custom: "eigene Lizenz des Anbieters mit Zusatzbedingungen", nc: "nur nichtkommerziell", unclear: "Lizenz unklar" },
-    data: { open: "Trainingsdaten veröffentlicht", documented: "Datenmix beschrieben", undisclosed: "Trainingsdaten nicht beschrieben", unknown: "unbekannt" },
+    data: { open: "Trainingsdaten veröffentlicht", documented: "Trainingsdaten dokumentiert (Zusammensetzung beschrieben)", undisclosed: "Trainingsdaten nicht offengelegt", unknown: "unbekannt" },
+    control: { independent: "unabhängig, kein Mehrheitseigentümer" },
     compute: { eu: "in der EU vortrainiert", europe: "in Europa außerhalb der EU vortrainiert", "non-europe": "außerhalb Europas vortrainiert", unknown: "unbekannt" },
-    mlx_vlm: { loads: "lädt im aktuellen mlx-vlm-Release", fails: "Modelltyp bekannt, aber die Gewichte laden nicht", unsupported: "Modelltyp nicht in mlx-vlm", "not checked": "nicht geprüft (gated oder quantisiert ausgeliefert)" },
+    mlx_vlm: { loads: "lädt im aktuellen mlx-vlm-Release", fails: "mlx-vlm kennt den Modelltyp, lädt die Gewichte aber nicht", unsupported: "Modelltyp nicht in mlx-vlm", "not checked": "nicht geprüft (zugangsbeschränkt oder quantisiert ausgeliefert)" },
     llama_cpp: { supported: "Architektur im Konverter von llama.cpp registriert", unsupported: "Architektur nicht im Konverter von llama.cpp" },
   },
 };
@@ -339,11 +487,12 @@ const SHOWN = {
 const shown = (field, v) => esc((SHOWN[lang][field] || {})[v] || v);
 
 // ── State ──────────────────────────────────────────────────────────────────
+// Columns: key, numeric. The provider is shown under the model name, not in a column of its own.
 const COLS = [
-  ["pick",""],["tier"],["name"],["provider_country"],["provider"],["origin"],["license_class"],["data"],["compute"],
-  ["params_b",1],["size_4bit_gb",1],["mem",1],["mlx_vlm"],["llama_cpp"],["mlxbuild"],["flags"],
+  ["pick"], ["tier"], ["name"], ["provider_country"], ["origin"], ["license_class"], ["data"], ["compute"],
+  ["params_b", 1], ["size_4bit_gb", 1], ["mem", 1], ["mlx_vlm"], ["llama_cpp"], ["mlxbuild"], ["flags"],
 ];
-// Running on a Mac: shown only in the expert view.
+// Running on a Mac: shown only when that view is switched on.
 const EXPERT_COLS = ["size_4bit_gb", "mem", "mlx_vlm", "llama_cpp", "mlxbuild"];
 const expert = () => $("expert").checked;
 const cols = () => expert() ? COLS : COLS.filter(([k]) => !EXPERT_COLS.includes(k));
@@ -354,21 +503,43 @@ const DEFAULT_TIERS = EUROPE_TIERS;
 let DATA, sortKey = "tier", sortDir = 1, selected = null, lang = "en", picked = [];
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const link = (url, text) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
+const link = (url, text, title) => `<a href="${esc(url)}" target="_blank" rel="noopener"${title ? ` title="${esc(title)}"` : ""}>${esc(text)}</a>`;
 const t = (k, ...a) => { const v = STR[lang][k] ?? STR.en[k]; return typeof v === "function" ? v(...a) : v; };
 const help = (field, value) => (HELP[lang][field] || {})[value] || "";
+const label = (field, value) => (LABEL[lang][field] || {})[value] ?? (LABEL.en[field] || {})[value] ?? value;
 let regionNames = new Intl.DisplayNames(["en"], { type: "region" });
 const countryName = (c) => { try { return regionNames.of(c) || c; } catch { return c; } };
-// The two sub-criteria behind category A, shown next to the category.
-function subCriteria(m) {
-  if (m.tier === "comparison") return "";
-  const out = [];
-  if (["eu", "europe"].includes(m.compute)) out.push(`<span class="mk" title="${esc(t("mkComputeTitle"))}">${esc(t("mkCompute"))}</span>`);
-  if (["open", "documented"].includes(m.data)) out.push(`<span class="mk" title="${esc(t("mkDataTitle"))}">${esc(t("mkData", m.data))}</span>`);
-  return out.join("");
-}
 const tierText = (tier) => lang === "de" ? (TIER_DE[tier] || DATA.tiers[tier]) : DATA.tiers[tier];
+// Numbers as the language writes them (40.4 in English, 40,4 in German); "?" where not known.
+const fmt = (v, digits = 1) => { const n = parseFloat(v); return Number.isNaN(n) ? "?" : n.toLocaleString(lang, { minimumFractionDigits: digits, maximumFractionDigits: digits, useGrouping: false }); };
+// Days: ISO in English, day.month.year in German.
+const day = (d) => lang === "de" && /^\d{4}-\d{2}-\d{2}$/.test(d || "") ? `${d.slice(8)}.${d.slice(5, 7)}.${d.slice(0, 4)}` : (d ?? "");
+const pct = (v) => Math.round(v * 100) + (lang === "de" ? " %" : "%");
 const tierLabel = (tier) => lang === "de" ? (TIER_LABEL_DE[tier] || tier) : tier;
+
+// The conditions of tier A and whether the model meets each, as the build computed them
+// (scripts/scorecard.py, criteria); empty for models without A, B or C.
+const check = (m, id) => (m.tier_checks || []).find(c => c.id === id);
+const EUROPEAN_COMPUTE = ["eu", "europe"];
+function ck(state) {
+  if (state === "y") return `<span class="ck y" role="img" aria-label="${esc(t("metTitle"))}" title="${esc(t("metTitle"))}">✓</span>`;
+  if (state === "n") return `<span class="ck n" role="img" aria-label="${esc(t("notMetTitle"))}" title="${esc(t("notMetTitle"))}"></span>`;
+  return `<span class="ck"></span>`;
+}
+// A value with its mark in front; `html` may hold a second line.
+const marked = (state, html) => `<span class="cv">${ck(state)}<span>${html}</span></span>`;
+// Mark of a table cell: "y" meets the condition, "n" falls short, "" no statement.
+function markState(m, col) {
+  const yn = c => c ? (c.met === "yes" ? "y" : "n") : "";
+  if (col === "origin") return yn(check(m, "weights"));
+  if (col === "data") return yn(check(m, "data"));
+  if (col === "license_class") { const l = check(m, "licence"), p = check(m, "terms"); return l ? (l.met === "yes" && (!p || p.met === "yes") ? "y" : "n") : ""; }
+  if (col === "compute") { const c = check(m, "data_or_compute"); return !c ? "" : c.met !== "yes" ? "n" : EUROPEAN_COMPUTE.includes(c.value) ? "y" : ""; }
+  return "";
+}
+// Flags that a table cell already states in words are left out of the table's flag column.
+const FLAG_IN_CELL = ["custom licence", "non-European base model", "binding use policy"];
+const flagList = (m, all) => (m.flags || "").split("; ").filter(f => f && (all || !FLAG_IN_CELL.includes(f)));
 
 const KV_SCALE = {16: 1, 8: 8.5 / 16};
 // Weights at 4 bit plus the cache at the chosen context, as MLX allocates it.
@@ -385,7 +556,7 @@ function memory(m) {
 }
 function memText(m) {
   const v = memory(m);
-  return v === null ? "?" : Number.isNaN(v) ? t("beyond") : v.toFixed(1);
+  return v === null ? "?" : Number.isNaN(v) ? t("beyond") : fmt(v);
 }
 const isVerified = (m) => m.mlx_builds.some(b => b.verified === "yes");
 function mlxBuildText(m) {
@@ -429,37 +600,50 @@ function sortValue(m, k) {
   if (k === "mem") return memory(m) || 1e9;
   if (k === "mlxbuild") return isVerified(m) ? 0 : m.mlx_build ? 1 : 2;
   if (k === "provider_country") return countryName(m.provider_country);
-  if (COLS.find(c => c[0] === k)?.[1] === 1) return parseFloat(m[k]) || 0;
+  if (k === "flags") return flagList(m).join();
+  if (COLS.find(c => c[0] === k)?.[1] === 1) { const v = parseFloat(m[k]); return Number.isNaN(v) ? sortDir * Infinity : v; }  // unknown: last
   return m[k] ?? "";
 }
 
 // ── Table ──────────────────────────────────────────────────────────────────
 function renderHead() {
-  $("head").innerHTML = cols().map(([k]) => {
-    if (k === "pick") return `<th scope="col" aria-label="${esc(t("pickTitle"))}"></th>`;
+  $("sortsel").innerHTML = cols().filter(([k]) => k !== "pick").map(([k]) => `<option value="${k}"${k === sortKey ? " selected" : ""}>${esc(t("cols")[k])}</option>`).join("");
+  $("sortdir").textContent = sortDir > 0 ? "▲" : "▼";
+  $("sortdir").setAttribute("aria-label", t("reverse")); $("sortdir").title = t("reverse");
+  $("head").innerHTML = cols().map(([k, num]) => {
+    if (k === "pick") return `<th scope="col" class="c-pick"><span class="vh">${esc(t("cols").pick)}</span></th>`;
     const on = k === sortKey;
     const aria = on ? (sortDir > 0 ? "ascending" : "descending") : "none";
-    return `<th scope="col" data-k="${k}" tabindex="0" aria-sort="${aria}">${esc(t("cols")[k])}${on ? `<span class="arrow">${sortDir > 0 ? "▲" : "▼"}</span>` : ""}</th>`;
+    return `<th scope="col" data-k="${k}" tabindex="0" aria-sort="${aria}"${num ? ' class="c-num"' : ""}>${esc(t("cols")[k])}${on ? `<span class="arrow">${sortDir > 0 ? "▲" : "▼"}</span>` : ""}</th>`;
   }).join("");
 }
 function cell(m, k, num) {
-  if (k === "pick") return `<td class="pick"><input type="checkbox" data-pick="${esc(m.id)}" ${picked.includes(m.id) ? "checked" : ""} aria-label="${esc(t("pickTitle"))}: ${esc(m.name)}" ${!picked.includes(m.id) && picked.length >= 4 ? "disabled" : ""}></td>`;
-  if (k === "tier") return `<td title="${esc(tierText(m.tier))}"><span class="tier ${esc(m.tier)}">${esc(tierLabel(m.tier))}</span>${subCriteria(m)}</td>`;
-  if (k === "mem") return `<td class="num">${esc(memText(m))}</td>`;
-  if (k === "provider_country") return `<td title="${esc(m.provider_country)}">${esc(countryName(m.provider_country))}</td>`;
-  if (k === "mlxbuild") return `<td${isVerified(m) ? ' class="ok"' : ""}>${esc(mlxBuildText(m))}</td>`;
+  // Every cell but the first three carries its column title (data-l) for the card layout on
+  // narrow screens, and one wrapper around its content.
+  const td = (inner, cls, title) => `<td data-l="${esc(t("cols")[k])}"${cls ? ` class="${cls}"` : ""}${title ? ` title="${esc(title)}"` : ""}><span>${inner}</span></td>`;
+  if (k === "pick") return `<td class="c-pick"><input type="checkbox" data-pick="${esc(m.id)}" ${picked.includes(m.id) ? "checked" : ""} aria-label="${esc(t("pickTitle"))}: ${esc(m.name)}" ${!picked.includes(m.id) && picked.length >= 4 ? "disabled" : ""}></td>`;
+  if (k === "tier") return `<td class="c-tier" title="${esc(tierText(m.tier))}"><span class="tier ${esc(m.tier)}">${esc(tierLabel(m.tier))}</span></td>`;
   if (k === "name") {
     const isNew = m.first_listed && (Date.now() - Date.parse(m.first_listed)) / 864e5 <= 30 && m.last_changed === m.first_listed;
     const tag = isNew ? `<span class="tag new">${esc(t("isNew"))}</span>`
-      : recent(m) ? `<span class="tag" title="${esc(m.last_changed)}">${esc(t("changed"))}</span>` : "";
-    return `<td>${esc(m.name)}${tag}</td>`;
+      : recent(m) ? `<span class="tag" title="${esc(day(m.last_changed))}">${esc(t("changed"))}</span>` : "";
+    return `<td class="c-name"><a class="mname" href="#${esc(m.id)}">${esc(m.name)}</a>${tag}<span class="sub" title="${esc(m.provider)}">${esc(m.provider)}</span></td>`;
   }
-  const h = help(k, m[k]);
-  return `<td class="${num ? "num" : ""}${k === "flags" ? " flags wrap" : ""}"${h ? ` title="${esc(h)}"` : ""}>${esc(m[k])}</td>`;
+  if (k === "provider_country") return td(esc(countryName(m.provider_country)), "", m.provider_country);
+  if (["origin", "license_class", "data", "compute"].includes(k)) {
+    const sub = k === "origin" ? (m.origin === "scratch" ? "" : m.base_model) : k === "license_class" ? m.license : "";
+    const tip = [help(k, m[k]), m[k]].filter(Boolean).join(" · ");
+    return td(marked(markState(m, k), esc(label(k, m[k])) + (sub ? `<span class="sub" title="${esc(sub)}">${esc(sub)}</span>` : "")), sub !== "" || k === "origin" ? "c-wide" : "", tip);
+  }
+  if (k === "mem") return td(esc(memText(m)), "c-num");
+  if (k === "mlxbuild") return td(esc(mlxBuildText(m)), "c-nowrap" + (isVerified(m) ? " ok" : ""));
+  if (k === "flags") { const fl = flagList(m); return td(fl.map(f => `<span class="flag">${esc(label("flag", f))}</span>`).join(""), "c-flags" + (fl.length ? "" : " none")); }
+  return td(esc(num ? fmt(m[k]) : m[k]), num ? "c-num" : "c-nowrap", help(k, m[k]));
 }
 function render() {
   document.body.classList.toggle("expert", expert());
   if (!expert() && EXPERT_COLS.includes(sortKey)) { sortKey = "tier"; sortDir = 1; }
+  if (!COLS.some(([k]) => k === sortKey && k !== "pick")) { sortKey = "tier"; sortDir = 1; }
   const rows = filtered().sort((a, b) => {
     const x = sortValue(a, sortKey), y = sortValue(b, sortKey);
     return (x > y ? 1 : x < y ? -1 : a.name.localeCompare(b.name)) * sortDir;
@@ -467,16 +651,28 @@ function render() {
   CURRENT = rows;
   const total = DATA.models.filter(m => m.tier !== "comparison" || $("world").checked).length;
   $("count").textContent = t("count", rows.length, total);
+  $("marks").innerHTML = t("marks", ck("y"), ck("n"));
+  $("reset").disabled = !filtersActive();
   renderHead();
-  $("rows").innerHTML = rows.map(m => `<tr data-id="${esc(m.id)}" tabindex="0" class="${m.id === selected ? "selected" : ""}">` +
-    cols().map(([k, num]) => cell(m, k, num)).join("") + "</tr>").join("");
+  $("rows").innerHTML = rows.length ? rows.map(m => `<tr data-id="${esc(m.id)}" class="${m.id === selected ? "selected" : ""}">` +
+    cols().map(([k, num]) => cell(m, k, num)).join("") + "</tr>").join("")
+    : `<tr class="empty"><td colspan="${cols().length}">${esc(t("empty"))} <button type="button" class="btn small" data-reset>${esc(t("reset"))}</button></td></tr>`;
   $("cmpbtn").textContent = t("compareN", picked.length);
   $("cmpbtn").disabled = picked.length < 2;
+  $("cmpbtn").title = t("cmpHint");
   renderOverview();
   renderCompare();
+  fitTable();
   saveState();
 }
 let CURRENT = [];
+// The frame of the table scrolls sideways only when the table is wider than the frame. As long
+// as it does not scroll, the column titles stay in view while the page scrolls.
+function fitTable() {
+  const wrap = $("list").parentElement;
+  wrap.classList.remove("scroll");
+  wrap.classList.toggle("scroll", $("list").offsetWidth > wrap.clientWidth + 1);
+}
 
 // A model counts as recently changed for 30 days after its last logged change (#6).
 function recent(m) {
@@ -484,16 +680,16 @@ function recent(m) {
 }
 
 // ── Overview ───────────────────────────────────────────────────────────────
+const METHOD_URL = "https://github.com/here-be-dragons-ai/sovereign-models/blob/main/METHODOLOGY.md";
 function share(models, pred) { return models.length ? models.filter(pred).length / models.length : 0; }
 function renderOverview() {
   const eu = DATA.models.filter(m => EUROPE_TIERS.includes(m.tier));
   const world = DATA.models.filter(m => m.tier === "comparison");
   const showWorld = $("world").checked && world.length;
-  const max = Math.max(...EUROPE_TIERS.map(tr => eu.filter(m => m.tier === tr).length), 1);
-  const tiers = EUROPE_TIERS.filter(tr => eu.some(m => m.tier === tr)).map(tr => {
-    const n = eu.filter(m => m.tier === tr).length;
-    return `<div class="tiercount" title="${esc(tierText(tr))}"><span class="tier ${esc(tr)}">${esc(tierLabel(tr))}</span>
-      <span class="bar" style="width:${Math.round(110 * n / max)}px;background:var(--${["A","B","C"].includes(tr) ? tr : "other"})"></span><span>${n}</span></div>`;
+  const shownTiers = [...EUROPE_TIERS.filter(tr => eu.some(m => m.tier === tr)), ...(showWorld ? ["comparison"] : [])];
+  const tiers = shownTiers.map(tr => {
+    const n = DATA.models.filter(m => m.tier === tr).length;
+    return `<span><span class="tier ${esc(tr)}">${esc(tierLabel(tr))}</span></span><span class="n">${esc(t("nModels", n))}</span><span>${esc(tierText(tr))}</span>`;
   }).join("");
   const metrics = [
     ["open", m => ["osi", "osi-aup"].includes(m.license_class)],
@@ -503,11 +699,12 @@ function renderOverview() {
     ["aiact", m => m.ai_act_summary === "yes"],
     ...(expert() ? [["mlx", m => m.mlx_vlm === "loads"]] : []),
   ];
-  const bar = (v, color, label) => `<div class="row"><span class="track"><span class="b" style="display:block;width:${Math.max(0.5, v * 100).toFixed(1)}%;background:${color}" title="${esc(label)}"></span></span><span class="v">${Math.round(v * 100)} %</span></div>`;
+  const bar = (v, color, label) => `<div class="row"><span class="track"><span class="b" style="display:block;width:${Math.max(0.5, v * 100).toFixed(1)}%;background:${color}" title="${esc(label)}"></span></span><span class="v">${pct(v)}</span></div>`;
   const rows = metrics.map(([k, pred]) => `<div class="metric"><span>${esc(t("shares")[k])}</span><span class="bars">
       ${bar(share(eu, pred), "var(--eu)", t("europe"))}${showWorld ? bar(share(world, pred), "var(--world)", t("outside")) : ""}</span></div>`).join("");
-  $("overview").innerHTML = `<div><h3>${esc(t("overviewTiers"))}</h3>${tiers}</div>
-    <div><h3>${esc(t("overviewShares"))}</h3>${rows}
+  $("overview").innerHTML = `<div><h2>${esc(t("overviewTiers"))}</h2><div class="tiergrid">${tiers}</div>
+      <p class="tiernote">${link(METHOD_URL + "#tiers", t("howTiers"))}</p></div>
+    <div><h2>${esc(t("overviewShares"))}</h2>${rows}
       <div class="legend2"><i style="background:var(--eu)"></i>${esc(t("europe"))} (${eu.length})${showWorld ? `<i style="background:var(--world)"></i>${esc(t("outside"))} (${world.length})` : ""}</div></div>`;
 }
 
@@ -516,7 +713,7 @@ const ISSUER = {provider:"provider", official:"official", academic:"academic", p
   community:"community", hbd:"own measurement"};
 const ISSUER_DE = {provider:"Anbieter", official:"Behörde", academic:"Wissenschaft", press:"Presse",
   community:"Community", hbd:"eigene Messung"};
-const PUBLISHER = {official:"provider (official)", hbd:"here be dragons", curated:"curated community org",
+const PUBLISHER = {official:"provider (official)", hbd:"Here Be Dragons", curated:"curated community org",
   organisation:"other organisation", individual:"individual", unknown:"unknown"};
 const issuerLabel = (k) => (lang === "de" ? ISSUER_DE : ISSUER)[k] || k;
 function badge(kind, label) { return `<span class="iss ${esc(kind)}">${esc(label)}</span>`; }
@@ -535,25 +732,55 @@ function tpl(b) {
   const text = ok ? "template ✓ " + b.template_check : "template: " + b.template_check;
   // The reason is always shown, with the diff linked where there is one.
   const reason = (b.template_reason || "").replace(/;?\s*diff: \S+/, "").trim();
-  const why = ok ? "" : (reason ? " — " + esc(reason) : "") + (diff ? " " + link(DIFF_BASE + diff, "diff") : "") +
+  const why = ok ? "" : (reason ? " · " + esc(reason) : "") + (diff ? " " + link(DIFF_BASE + diff, "diff") : "") +
     ` <i class="src">${esc(t("notVerdict"))}</i>`;
   return ` <span class="src">${esc(text)}</span>${why}`;
 }
 // A correction issue for this model, prefilled from the issue form .github/ISSUE_TEMPLATE/correction.yml.
 const correctionUrl = (m) => "https://github.com/here-be-dragons-ai/sovereign-models/issues/new?template=correction.yml" +
   "&title=" + encodeURIComponent("Correction: " + m.name) + "&model=" + encodeURIComponent(m.id);
+const host = (url) => { try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return url; } };
+// Sources of one fact: the issuer, the site that publishes the document, the date read, the
+// archived copy and what the document says. The same document with the same note is listed once.
 function sources(m, field) {
-  const s = m.sources.filter(x => x.field === field);
+  const seen = new Set();
+  const s = m.sources.filter(x => x.field === field).filter(x => { const k = x.url + "|" + x.note; return !seen.has(k) && seen.add(k); });
   if (!s.length && field === "license_class")
-    return badge("provider", issuerLabel("provider")) + link(`https://huggingface.co/api/models/${m.hf_repo}`, t("hubMeta"));
-  return s.map(x => badge(x.issuer, issuerLabel(x.issuer)) +
-    link(x.url, x.scope === "model" ? t("modelSource") : t("sourceOf", x.scope)) +
-    (x.retrieved ? ` · ${esc(t("asOf", x.retrieved))}` : "") +
+    return `<div class="srcline">${badge("provider", issuerLabel("provider"))}${link(`https://huggingface.co/api/models/${m.hf_repo}`, t("hubMeta"))}</div>`;
+  return s.map(x => `<div class="srcline">${badge(x.issuer, issuerLabel(x.issuer))}` +
+    link(x.url, host(x.url), t("scopeOf", x.scope)) +
+    (x.retrieved ? ` · ${esc(t("asOf", day(x.retrieved)))}` : "") +
     (x.archive_url ? " · " + link(x.archive_url, t("archived")) : "") +
     (x.checked === "yes" ? "" : ` · <i>${esc(t("notChecked"))}</i>`) +
-    (x.note ? " — " + esc(x.note) : "")).join("<br>") || "—";
+    (x.note ? `<br>${esc(x.note)}` : "") + `</div>`).join("");
 }
-const valueWithHelp = (field, v) => { const h = help(field, v); return esc(v) + (h ? ` <span class="src">(${esc(h)})</span>` : ""); };
+const cap = (s) => s ? s[0].toUpperCase() + s.slice(1) : s;
+// A coded value in words, with the code as it stands in the dataset next to it.
+function worded(field, v, long) {
+  const words = (long && help(field, v)) || label(field, v);
+  return esc(cap(String(words ?? ""))) + (v && words !== v ? `<span class="code">${esc(v)}</span>` : "");
+}
+// Why the model has its tier: every condition of A with the value the rule read.
+function why(m) {
+  const cs = m.tier_checks || [];
+  if (!cs.length) return `<div class="src">${esc(tierText(m.tier))}</div>`;
+  const value = c => {
+    if (c.id === "licence") return `${label("license_class", c.value)}${m.license ? ` (${m.license})` : ""}`;
+    if (c.id === "weights") return `${help("origin", c.value) || label("origin", c.value)}${m.base_model && c.value !== "scratch" ? ` (${m.base_model})` : ""}${c.met === "partly" ? ` · ${t("partly")}` : ""}`;
+    if (c.id === "control") return `${label("control", c.value)}${m.majority_owner ? ` (${m.majority_owner})` : ""}`;
+    if (c.id === "data") return label("data", c.value);
+    if (c.id === "data_or_compute") return `${t("dataIs")}: ${label("data", check(m, "data").value)} · ${t("computeIs")}: ${label("compute", c.value)}` +
+      (c.met === "yes" && !EUROPEAN_COMPUTE.includes(c.value) ? ` · ${t("viaData")}` : "");
+    return t(c.value === "third-party" ? "termsThird" : "termsOwn");
+  };
+  // B needs an open licence and weights of European origin (own or a European base model); the
+  // closing sentence names which of the two a tier C model lacks.
+  const missing = [check(m, "licence").met !== "yes" && "licence", check(m, "weights").met === "no" && "weights"].filter(Boolean).map(k => t("missing")[k]);
+  const sentence = m.tier === "A" ? t("whyAll") : m.tier === "B" ? t("whyB") : t("whyC", missing);
+  return `<section class="why"><h3>${esc(t("whyTier", tierLabel(m.tier)))}</h3>
+    <ul class="checks">${cs.map(c => `<li>${ck(c.met === "yes" ? "y" : "n")}<span><span class="what">${esc(t("checks")[c.id])}</span><span class="val">${esc(value(c))}</span></span></li>`).join("")}</ul>
+    <p class="src">${esc(sentence)}</p></section>`;
+}
 
 function detail(id) {
   const m = DATA.models.find(x => x.id === id);
@@ -562,56 +789,58 @@ function detail(id) {
   if (location.hash.slice(1) !== id) history.replaceState(null, "", location.search + "#" + id);
   const R = t("rows");
   const rows = [
-    [R.Provider, esc(m.provider) + (m.provider_notes ? ` — ${esc(m.provider_notes)}` : ""), "provider_id"],
-    [R["Country / region"], `${esc(countryName(m.provider_country))} / ${esc(m.region)}`],
-    [R.Control, esc(m.control) + (m.majority_owner ? ` (${esc(m.majority_owner)})` : ""), "control"],
-    [R.Family, esc(m.family) + (m.family_notes ? ` — ${esc(m.family_notes)}` : "")],
-    [R.Origin, valueWithHelp("origin", m.origin) + (m.base_model ? ` (${esc(m.base_model)})` : ""), "origin"],
-    [R.Licence, `${valueWithHelp("license_class", m.license_class)} — ${esc(m.license)}`, "license_class"],
-    [R["Training data"], valueWithHelp("data", m.data), "data"],
-    [R["Training compute"], valueWithHelp("compute", m.compute), "compute"],
-    [R["AI Act training summary"], shown("ai_act_summary", m.ai_act_summary), "ai_act_summary"],
-    [R["GPAI Code of Practice"], shown("cop_signatory", m.cop_signatory), "cop_signatory"],
+    [R.Provider, esc(m.provider) + (m.provider_notes ? `<div class="src">${esc(m.provider_notes)}</div>` : ""), "provider_id"],
+    [R["Country / region"], `${esc(countryName(m.provider_country))} · ${esc(label("region", m.region))}`],
+    [R.Control, worded("control", m.control, true) + (m.majority_owner ? ` (${esc(m.majority_owner)})` : ""), "control"],
+    [R.Family, esc(m.family) + (m.family_notes ? `<div class="src">${esc(m.family_notes)}</div>` : "")],
+    [R.Origin, worded("origin", m.origin, true) + (m.base_model ? `<div>${esc(m.base_model)}</div>` : ""), "origin"],
+    [R.Licence, worded("license_class", m.license_class, true) + (m.license ? `<div>${esc(m.license)}</div>` : ""), "license_class"],
+    [R["Training data"], worded("data", m.data, true), "data"],
+    [R["Training compute"], worded("compute", m.compute, true), "compute"],
+    [R["AI Act training summary"], cap(shown("ai_act_summary", m.ai_act_summary)), "ai_act_summary"],
+    [R["GPAI Code of Practice"], cap(shown("cop_signatory", m.cop_signatory)), "cop_signatory"],
   ];
   const builds = m.mlx_builds.map(b => badge(b.publisher, PUBLISHER[b.publisher] + (b.verified_org ? " ✓ verified" : "")) +
     `${link("https://huggingface.co/" + b.repo, b.repo)} (${esc(b.bits)} bit)` + tpl(b) + verified(b)).join("<br>");
+  const allFlags = flagList(m, true);
   $("pbody").innerHTML = `
-    <h2 id="ptitle">${esc(m.name)} <span class="tier ${esc(m.tier)}">${esc(tierLabel(m.tier))}</span>
-      <button id="plink" class="src" style="border:1px solid var(--line-strong);background:var(--surface);border-radius:6px;cursor:pointer;font-size:12px;vertical-align:middle">${esc(t("copyModelLink"))}</button></h2>
-    <div class="src">${esc(tierText(m.tier))}</div>
-    <div class="src">${esc(t("reportLead"))} ${link(correctionUrl(m), t("reportIssue"))} · ${link("https://here-be-dragons.ai/contact", t("reportContact"))}</div>
-    <p>${badge("provider", t("providerRepo") + (m.repo_verified_org ? " ✓ verified" : ""))}${link("https://huggingface.co/" + m.hf_repo, m.hf_repo)}${m.hf_revision ? ` @ ${link(`https://huggingface.co/${m.hf_repo}/tree/${m.hf_revision}`, m.hf_revision.slice(0, 12))} <span class="src">(${esc(t("pinned"))} ${esc(m.hf_fetched)})</span>` : ""} · ${esc(m.params_b)}B ${esc(t("params"))} ·
-      ${esc(t("ctxWord"))} ${esc(m.context || "?")} · <code>${esc(m.model_type)}</code> · ${esc(m.modalities)}</p>
-    <div class="src legend">${esc(t("issuersLegend"))} ${Object.keys(ISSUER).map(k => badge(k, issuerLabel(k))).join("")}
-      — ${esc(t("countRule"))} ${esc(t("lastReviewed"))} ${esc(m.last_reviewed)}.</div>
+    <h2 id="ptitle">${esc(m.name)} <span class="tier ${esc(m.tier)}">${esc(tierLabel(m.tier))}</span></h2>
+    <div>${esc(m.provider)} · ${esc(countryName(m.provider_country))} <button type="button" id="plink" class="btn small">${esc(t("copyModelLink"))}</button></div>
+    ${why(m)}
+    ${allFlags.length ? `<p><b>${esc(t("flagsW"))}:</b> ${allFlags.map(f => `<span class="flag">${esc(label("flag", f))}</span>`).join("")}</p>` : ""}
+    <p class="meta">${badge("provider", t("providerRepo") + (m.repo_verified_org ? " ✓ verified" : ""))}${link("https://huggingface.co/" + m.hf_repo, m.hf_repo)}${m.hf_revision ? ` @ ${link(`https://huggingface.co/${m.hf_repo}/tree/${m.hf_revision}`, m.hf_revision.slice(0, 12))} <span class="src">(${esc(t("pinned"))} ${esc(day(m.hf_fetched))})</span>` : ""}<br>
+      ${esc(t("paramsLine", fmt(m.params_b)))} · ${esc(t("ctxWord"))} ${esc(m.context || "?")} · <code>${esc(m.model_type)}</code> · ${esc(m.modalities)}</p>
+    <h3>${esc(t("facts"))}</h3>
+    <div class="src legend">${esc(t("issuersLegend"))} ${Object.keys(ISSUER).map(k => badge(k, issuerLabel(k))).join("")}<br>
+      ${esc(t("countRule"))} ${esc(t("lastReviewed"))} ${esc(day(m.last_reviewed))}.</div>
     <table>${rows.map(([l, v, f]) => `<tr><td>${esc(l)}</td><td>${v}<div class="src">${f ? sources(m, f) : ""}</div></td></tr>`).join("")}</table>
     <h3>${esc(t("lineage"))} <span class="src">${esc(t("informative"))}</span></h3>
     <table>
-      <tr><td>${esc(R["Teacher models"])}</td><td>${esc(m.teacher_origin)}${m.teachers.length ? "<br>" + m.teachers.map(tc =>
-        `${esc(tc.model)} — ${esc(tc.stage)}, ${esc(tc.model_origin)}${tc.purpose ? ": " + esc(tc.purpose) : ""}<div class="src">${sources(m, "teacher:" + tc.model)}</div>`).join("") : `<div class="src">${sources(m, "teacher_status")}</div>`}</td></tr>
-      <tr><td>${esc(R.Reproducibility)}</td><td>${esc(m.recipe)}<div class="src">${sources(m, "recipe")}</div></td></tr>
-      <tr><td>${esc(R["Terms can change later"])}</td><td>${esc(m.terms_can_change)}<div class="src">${sources(m, "terms_can_change")}</div></td></tr>
-      <tr><td>${esc(R.Languages)}</td><td>${m.languages ? esc(t("ofEu", m.eu_languages)) + " (" + esc(m.languages_basis) + "): " + esc(m.languages.replaceAll(";", ", ")) : esc(t("unknownW"))}<div class="src">${sources(m, "languages")}</div></td></tr>
-      <tr><td>${esc(R["Training hardware"])}</td><td>${esc(m.training_hardware)}<div class="src">${sources(m, "training_hardware")}</div></td></tr>
+      <tr><td>${esc(R["Teacher models"])}<div class="src">${esc(t("teachersTitle"))}</div></td><td>${worded("teacher_origin", m.teacher_origin)}${m.teachers.length ? m.teachers.map(tc =>
+        `<div style="margin-top:6px">${esc(tc.model)} · ${esc(label("stage", tc.stage))}, ${esc(label("teacher_model", tc.model_origin))}${tc.purpose ? ": " + esc(tc.purpose) : ""}<div class="src">${sources(m, "teacher:" + tc.model)}</div></div>`).join("") : `<div class="src">${sources(m, "teacher_status")}</div>`}</td></tr>
+      <tr><td>${esc(R.Reproducibility)}</td><td>${worded("recipe", m.recipe)}<div class="src">${sources(m, "recipe")}</div></td></tr>
+      <tr><td>${esc(R["Terms can change later"])}</td><td>${esc(cap(label("yesno", m.terms_can_change)))}<div class="src">${sources(m, "terms_can_change")}</div></td></tr>
+      <tr><td>${esc(R.Languages)}</td><td>${m.languages ? esc(t("ofEu", m.eu_languages)) + " (" + esc(label("languages_basis", m.languages_basis)) + "): " + esc(m.languages.replaceAll(";", ", ")) : esc(cap(t("unknownW")))}<div class="src">${sources(m, "languages")}</div></td></tr>
+      <tr><td>${esc(R["Training hardware"])}</td><td>${esc(cap(label("training_hardware", m.training_hardware)))}<div class="src">${sources(m, "training_hardware")}</div></td></tr>
     </table>
     <div class="expert">
     <h3>${esc(t("onMac"))}</h3>
     <ul>
-      <li>mlx-vlm: <b>${esc(m.mlx_vlm)}</b>${m.mlx_vlm_detail ? " — " + esc(m.mlx_vlm_detail) : ""} <span class="src">${esc(t("checkedOn", m.mlx_vlm_checked || "—"))}</span></li>
-      <li>${esc(t("weightsLine", m.size_4bit_gb, m.size_8bit_gb))}</li>
-      <li>Cache (16 bit): ${esc(m.cache_kind || t("unknownW"))}; ${esc(m.cache_kib_per_token)} KiB/token —
+      <li>mlx-vlm: <b>${esc(m.mlx_vlm)}</b>${m.mlx_vlm_detail ? " · " + esc(m.mlx_vlm_detail) : ""} <span class="src">${esc(t("checkedOn", day(m.mlx_vlm_checked) || "–"))}</span></li>
+      <li>${esc(t("weightsLine", fmt(m.size_4bit_gb), fmt(m.size_8bit_gb)))}</li>
+      <li>Cache (16 bit): ${esc(m.cache_kind || t("unknownW"))}; ${esc(m.cache_kib_per_token)} KiB/token:
         ${esc(m.cache_gib_8k)} GiB @ 8k, ${esc(m.cache_gib_32k)} GiB @ 32k, ${esc(m.cache_gib_128k)} GiB @ 128k
         (max ${esc(m.max_context || "?")})</li>
-      <li>llama.cpp: <b>${esc(m.llama_cpp)}</b>${m.llama_cpp_detail ? " — " + esc(m.llama_cpp_detail) : ""} <span class="src">${esc(t("checkedOn", m.llama_cpp_checked || "—"))}</span></li>
+      <li>llama.cpp: <b>${esc(m.llama_cpp)}</b>${m.llama_cpp_detail ? " · " + esc(m.llama_cpp_detail) : ""} <span class="src">${esc(t("checkedOn", day(m.llama_cpp_checked) || "–"))}</span></li>
       ${m.gguf_list.length ? `<li>${esc(t("ggufBuilds", m.gguf_builds, m.gguf_list.length))}:<br>${m.gguf_list.map(b => badge(b.publisher, PUBLISHER[b.publisher] + (b.verified_org ? " ✓ verified" : "")) + link("https://huggingface.co/" + b.repo, b.repo) + ` <span class="src">${esc(b.downloads)} ${esc(t("downloads"))}</span>` + tpl(b)).join("<br>")}</li>` : ""}
       ${m.template_check ? `<li>${esc(t("tplLine"))}: <b>${esc(m.template_check)}</b> <span class="src">(${esc(m.template_check_detail)})</span>${["differs", "needs review"].includes(m.template_check) ? ` <i class="src">${esc(t("notVerdict"))}</i>` : ""}</li>` : ""}
       ${builds ? `<li>${esc(t("mlxBuilds"))} <span class="src">(${esc(t("verifiedNote"))})</span>:<br>${builds}</li>` : ""}
     </ul>
     </div>
-    ${m.flags ? `<p><b>${esc(t("flagsW"))}:</b> ${esc(m.flags)}</p>` : ""}
     ${m.hbd_involvement ? `<p><b>${esc(t("involvement"))}:</b> ${esc(m.hbd_involvement)}</p>` : ""}
     ${m.notes ? `<p><b>${esc(t("notesW"))}:</b> ${esc(m.notes)}</p>` : ""}
-    ${DATA.changes.some(c => c.model === m.id) ? `<h3>${esc(t("changesW"))}</h3><ul>${DATA.changes.filter(c => c.model === m.id).map(changeLine).join("")}</ul>` : ""}`;
+    ${DATA.changes.some(c => c.model === m.id) ? `<h3>${esc(t("changesW"))}</h3><ul>${DATA.changes.filter(c => c.model === m.id).map(changeLine).join("")}</ul>` : ""}
+    <p class="src">${esc(t("reportLead"))} ${link(correctionUrl(m), t("reportIssue"))} · ${link("https://here-be-dragons.ai/contact", t("reportContact"))}</p>`;
   document.body.classList.add("panel-open");
   $("pclose").setAttribute("aria-label", t("close"));
   $("plink").onclick = () => copyText(shareUrl(), $("plink"), t("copyModelLink"));
@@ -621,11 +850,11 @@ function detail(id) {
 }
 function closePanel() {
   document.body.classList.remove("panel-open");
-  const back = selected && document.querySelector(`tr[data-id="${CSS.escape(selected)}"]`);
+  const back = selected;
   selected = null;
   history.replaceState(null, "", location.pathname + location.search);
   render();
-  if (back) document.querySelector(`tr[data-id="${CSS.escape(back.dataset.id)}"]`)?.focus();
+  if (back) document.querySelector(`tr[data-id="${CSS.escape(back)}"] a.mname`)?.focus();
 }
 
 // ── Compare ────────────────────────────────────────────────────────────────
@@ -636,17 +865,19 @@ function renderCompare() {
   const fields = [
     [R.Tier, m => `<span class="tier ${esc(m.tier)}">${esc(tierLabel(m.tier))}</span>`],
     [R.Provider, m => esc(m.provider)], [R["Country / region"], m => esc(countryName(m.provider_country))],
-    [R.Control, m => esc(m.control) + (m.majority_owner ? ` (${esc(m.majority_owner)})` : "")],
-    [R.Origin, m => valueWithHelp("origin", m.origin)], [R.Licence, m => valueWithHelp("license_class", m.license_class) + `<div class="src">${esc(m.license)}</div>`],
-    [R["Training data"], m => valueWithHelp("data", m.data)], [R["Training compute"], m => valueWithHelp("compute", m.compute)],
+    [R.Control, m => esc(label("control", m.control)) + (m.majority_owner ? ` (${esc(m.majority_owner)})` : "")],
+    [R.Origin, m => marked(markState(m, "origin"), esc(label("origin", m.origin)) + (m.base_model && m.origin !== "scratch" ? `<div class="src">${esc(m.base_model)}</div>` : ""))],
+    [R.Licence, m => marked(markState(m, "license_class"), esc(label("license_class", m.license_class)) + `<div class="src">${esc(m.license)}</div>`)],
+    [R["Training data"], m => marked(markState(m, "data"), esc(label("data", m.data)))],
+    [R["Training compute"], m => marked(markState(m, "compute"), esc(label("compute", m.compute)))],
     [R["AI Act training summary"], m => shown("ai_act_summary", m.ai_act_summary)], [R["GPAI Code of Practice"], m => shown("cop_signatory", m.cop_signatory)],
-    [R["Teacher models"], m => esc(m.teacher_origin)], [R.Reproducibility, m => esc(m.recipe)],
-    [R["Terms can change later"], m => esc(m.terms_can_change)], [R.Languages, m => m.languages ? esc(t("ofEu", m.eu_languages)) : esc(t("unknownW"))],
-    [R.Parameters, m => esc(m.params_b)], [R.Context, m => esc(m.context)],
-    ...(expert() ? [[R["4-bit weights"], m => esc(m.size_4bit_gb)],
+    [R["Teacher models"], m => esc(label("teacher_origin", m.teacher_origin))], [R.Reproducibility, m => esc(label("recipe", m.recipe))],
+    [R["Terms can change later"], m => esc(label("yesno", m.terms_can_change))], [R.Languages, m => m.languages ? esc(t("ofEu", m.eu_languages)) : esc(t("unknownW"))],
+    [R.Parameters, m => esc(fmt(m.params_b))], [R.Context, m => esc(m.context)],
+    ...(expert() ? [[R["4-bit weights"], m => esc(fmt(m.size_4bit_gb))],
       [R["mlx-vlm"], m => esc(m.mlx_vlm)], [R["llama.cpp"], m => esc(m.llama_cpp)], [R["Verified MLX build"], m => esc(mlxBuildText(m))]] : []),
   ];
-  $("compare").innerHTML = `<h3>${esc(t("cmpTitle"))} <button id="cmpclear" class="src" style="border:1px solid var(--line-strong);background:var(--surface);border-radius:6px;cursor:pointer">${esc(t("cmpClear"))}</button></h3>
+  $("compare").innerHTML = `<h3>${esc(t("cmpTitle"))} <button type="button" id="cmpclear" class="btn small">${esc(t("cmpClear"))}</button></h3>
     <div class="tablewrap"><table><thead><tr><th></th>${ms.map(m => `<th><a href="#${esc(m.id)}">${esc(m.name)}</a></th>`).join("")}</tr></thead>
     <tbody>${fields.map(([l, f]) => `<tr><td>${esc(l)}</td>${ms.map(m => `<td>${f(m)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
   $("cmpclear").onclick = () => { picked = []; render(); };
@@ -655,7 +886,7 @@ function renderCompare() {
 // ── Changes ────────────────────────────────────────────────────────────────
 function changeLine(c) {
   const what = c.field === "model" ? (c.new ? t("addedOne") : t("removed")) : `${esc(c.field)}: ${esc(c.old || "–")} → ${esc(c.new || "–")}`;
-  return `<li>${esc(c.date)} · <b>${esc(c.model)}</b> · ${what}${c.reason ? ` <span class="src">${esc(c.reason)}</span>` : ""}</li>`;
+  return `<li>${esc(day(c.date))} · <b>${esc(c.model)}</b> · ${what}${c.reason ? ` <span class="src">${esc(c.reason)}</span>` : ""}</li>`;
 }
 function renderChanges() {
   if (!DATA.changes.length) { $("changes").innerHTML = ""; return; }
@@ -669,10 +900,10 @@ function renderChanges() {
     const other = cs.filter(c => !(c.field === "model" && c.new));
     let out = "";
     if (added.length > 3)
-      out += `<li>${esc(d)} · <details style="display:inline"><summary>${esc(t("added", added.length))}</summary>${added.map(c => `<a href="#${esc(c.model)}">${esc(name(c.model))}</a>`).join(", ")}</details></li>`;
+      out += `<li>${esc(day(d))} · <details><summary>${esc(t("added", added.length))}</summary>${added.map(c => `<a href="#${esc(c.model)}">${esc(name(c.model))}</a>`).join(", ")}</details></li>`;
     else out += added.map(changeLine).join("");
     out += other.slice(0, 8).map(changeLine).join("");
-    if (other.length > 8) out += `<li class="src">${esc(d)} · +${other.length - 8} …</li>`;
+    if (other.length > 8) out += `<li class="src">${esc(day(d))} · +${other.length - 8} …</li>`;
     return out;
   }).join("");
   $("changes").innerHTML = `<h3>${esc(t("recent"))}</h3><ul>${items}</ul><div class="src">${esc(t("fullLog"))}</div>`;
@@ -692,12 +923,27 @@ function downloadCsv() {
 }
 const SIMPLE = ["q", "country", "licence", "ctx", "kvbits", "ram", "teacher", "recipe"];
 const CHECKS = ["world", "expert", "mlx", "llama", "verified"];
+// What "Reset filters" clears: everything that narrows the list. The comparison models, the Mac
+// view, the sort order and the language are views, not filters, and stay as they are.
+const FILTERS = ["q", "country", "licence", "ram", "teacher", "recipe"];
+const FILTER_CHECKS = ["mlx", "llama", "verified"];
+const tierBoxes = () => [...document.querySelectorAll("#tierchips input")];
+function filtersActive() {
+  return FILTERS.some(id => $(id).value !== ($(id).dataset.default ?? "")) || FILTER_CHECKS.some(id => $(id).checked) ||
+    tierBoxes().some(i => i.checked !== DEFAULT_TIERS.includes(i.value));
+}
+function resetFilters() {
+  for (const id of FILTERS) $(id).value = $(id).dataset.default ?? "";
+  for (const id of FILTER_CHECKS) $(id).checked = false;
+  tierBoxes().forEach(i => i.checked = DEFAULT_TIERS.includes(i.value));
+  render();
+}
 function saveState() {
   const p = new URLSearchParams();
   for (const id of SIMPLE) { const el = $(id); if (el.value && el.value !== el.dataset.default) p.set(id, el.value); }
   for (const id of CHECKS) if ($(id).checked) p.set(id, "1");
-  const tiers = [...document.querySelectorAll("#tierchips input:checked")].map(i => i.value).join(",");
-  const defaults = [...document.querySelectorAll("#tierchips input")].map(i => i.value).filter(v => DEFAULT_TIERS.includes(v)).join(",");
+  const tiers = tierBoxes().filter(i => i.checked).map(i => i.value).join(",");
+  const defaults = tierBoxes().map(i => i.value).filter(v => DEFAULT_TIERS.includes(v)).join(",");
   if (tiers !== defaults) p.set("tiers", tiers);
   if (sortKey !== "tier" || sortDir !== 1) p.set("sort", (sortDir < 0 ? "-" : "") + sortKey);
   if (picked.length) p.set("cmp", picked.join(","));
@@ -732,13 +978,25 @@ function loadState() {
   const p = new URLSearchParams(location.search);
   for (const id of SIMPLE) { $(id).dataset.default = $(id).value; if (p.has(id)) $(id).value = p.get(id); }
   for (const id of CHECKS) $(id).checked = p.get(id) === "1";
-  if (p.has("tiers")) { const set = p.get("tiers").split(","); document.querySelectorAll("#tierchips input").forEach(i => i.checked = set.includes(i.value)); }
+  if (p.has("tiers")) { const set = p.get("tiers").split(","); tierBoxes().forEach(i => i.checked = set.includes(i.value)); }
   if (p.has("sort")) { const s = p.get("sort"); sortDir = s.startsWith("-") ? -1 : 1; sortKey = s.replace(/^-/, ""); }
   if (p.has("cmp")) picked = p.get("cmp").split(",").filter(id => DATA.models.some(m => m.id === id)).slice(0, 4);
   if (p.get("lang") === "de") lang = "de";
 }
 
 // ── Language ───────────────────────────────────────────────────────────────
+// Options of a select that lists values found in the data: rebuilt per language, selection kept.
+function fillSelect(id, values, text) {
+  const keep = $(id).value;
+  $(id).innerHTML = `<option value="">${esc(t("all"))}</option>` + values.map(v => `<option value="${esc(v)}">${esc(text(v))}</option>`).join("");
+  $(id).value = keep;
+}
+// Countries on offer: those of the models in view, so without the comparison models only European
+// ones (plus the country a link has selected).
+function fillCountries() {
+  const inView = DATA.models.filter(m => m.tier !== "comparison" || $("world").checked || m.provider_country === $("country").value);
+  fillSelect("country", [...new Set(inView.map(m => m.provider_country))].sort((a, b) => countryName(a).localeCompare(countryName(b), lang)), countryName);
+}
 function applyLang() {
   document.documentElement.lang = lang;
   regionNames = new Intl.DisplayNames([lang], { type: "region" });
@@ -746,12 +1004,9 @@ function applyLang() {
   document.querySelectorAll("[data-t-title]").forEach(el => el.title = t(el.dataset.tTitle));
   $("q").placeholder = t("searchPh");
   document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
-  $("tierlist").innerHTML = Object.keys(DATA.tiers).map(tr => `<li><b>${esc(tierLabel(tr))}</b>: ${esc(tierText(tr))}</li>`).join("");
   document.querySelectorAll("#tierchips [data-tier]").forEach(el => el.textContent = tierLabel(el.dataset.tier));
-  const keep = $("country").value;
-  $("country").innerHTML = `<option value="">${esc(t("all"))}</option>` + [...new Set(DATA.models.map(m => m.provider_country))]
-    .sort((a, b) => countryName(a).localeCompare(countryName(b), lang)).map(c => `<option value="${esc(c)}">${esc(countryName(c))}</option>`).join("");
-  $("country").value = keep;
+  fillCountries();
+  fillSelect("licence", ["osi", "osi-aup", "custom", "nc", "unclear"].filter(v => DATA.models.some(m => m.license_class === v)), v => label("license_class", v));
   document.title = t("title");
   renderChanges();
   if (selected) detail(selected); else render();
@@ -762,33 +1017,44 @@ fetch("scorecard.json").then(r => r.json()).then(d => {
   DATA = d;
   $("tierchips").innerHTML = TIER_ORDER.filter(tr => tr !== "comparison" && d.models.some(m => m.tier === tr))
     .map(tr => `<label><input type="checkbox" value="${esc(tr)}" ${DEFAULT_TIERS.includes(tr) ? "checked" : ""}> <span data-tier="${esc(tr)}">${esc(tierLabel(tr))}</span></label>`).join("");
-  [...new Set(d.models.map(m => m.license_class))].sort().forEach(v => $("licence").insertAdjacentHTML("beforeend", `<option>${esc(v)}</option>`));
+  // The selects for country and licence are filled from the data before the link's state is read.
+  fillSelect("country", [...new Set(d.models.map(m => m.provider_country))], countryName);
+  fillSelect("licence", [...new Set(d.models.map(m => m.license_class))], v => v);
   $("worldbox").hidden = !d.models.some(m => m.tier === "comparison");
   loadState();
   // Sorting by click or keyboard on the column headers.
   const sortBy = k => { if (!k) return; sortDir = sortKey === k ? -sortDir : 1; sortKey = k; render(); };
   $("head").onclick = e => sortBy(e.target.closest("th")?.dataset.k);
   $("head").onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); sortBy(e.target.dataset.k); } };
-  // Rows: click or Enter opens the details; the first column picks models for comparison.
+  $("sortsel").onchange = () => { sortKey = $("sortsel").value; sortDir = 1; render(); };
+  $("sortdir").onclick = () => { sortDir = -sortDir; render(); };
+  // Rows: a click on the row or on the model name opens the details (the name is a link, so it
+  // also works from the keyboard and opens in a new tab on request); the first column picks
+  // models for comparison.
   $("rows").onclick = e => {
+    if (e.target.closest("[data-reset]")) { resetFilters(); return; }
     const box = e.target.closest("input[data-pick]");
     if (box) { const id = box.dataset.pick; picked = box.checked ? [...picked, id].slice(0, 4) : picked.filter(x => x !== id); render(); return; }
-    if (e.target.closest("td.pick")) return;
-    const tr = e.target.closest("tr"); if (tr) detail(tr.dataset.id);
+    if (e.target.closest("td.c-pick")) return;
+    if (e.target.closest("a.mname") && (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0)) return;
+    const tr = e.target.closest("tr[data-id]");
+    if (tr) { e.preventDefault(); detail(tr.dataset.id); }
   };
-  $("rows").onkeydown = e => { if ((e.key === "Enter" || e.key === " ") && e.target.matches("tr")) { e.preventDefault(); detail(e.target.dataset.id); } };
   $("pclose").onclick = closePanel;
   $("backdrop").onclick = closePanel;
   document.addEventListener("keydown", e => { if (e.key === "Escape" && document.body.classList.contains("panel-open")) closePanel(); });
   $("cmpbtn").onclick = () => $("compare").scrollIntoView({ behavior: "smooth" });
+  $("reset").onclick = resetFilters;
   $("csv").onclick = downloadCsv;
   $("copy").onclick = () => copyText(shareUrl(), $("copy"), t("copyLink"));
   document.querySelectorAll(".lang button").forEach(b => b.onclick = () => { lang = b.dataset.lang; applyLang(); });
+  $("world").addEventListener("change", fillCountries);
   document.querySelectorAll(".filters input, .filters select").forEach(el => el.addEventListener(el.type === "search" ? "input" : "change", render));
   applyLang();
   // Deep links: #model-id opens the details.
   const open = () => { const id = decodeURIComponent(location.hash.slice(1)); if (d.models.some(m => m.id === id)) detail(id); };
   window.addEventListener("hashchange", open);
+  window.addEventListener("resize", fitTable);
   open();
 });
 </script>
