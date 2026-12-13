@@ -82,12 +82,12 @@ CURATED_ORGS = {"mlx-community", "lmstudio-community", "ggml-org", "unsloth"}
 HBD_ORG = "here-be-dragons-ai"
 
 TIERS = {
-    "A": "European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
-    "B": "European provider and open licence, but data or compute undisclosed, or control outside Europe",
+    "A": "European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
+    "B": "European provider, open licence and weights of European origin, but not every condition of A is met",
     "C": "European provider, but a non-European base model or a custom licence",
     "pending": "Licence unclear; tier withheld until checked",
     "excluded": "Non-commercial licence",
-    "comparison": "Provider outside Europe: shown for comparison with the same facts, without a tier",
+    "comparison": "Provider outside Europe, shown for comparison with the same facts and without a tier",
 }
 PUBLISHER_ORDER = ["official", "curated", "organisation", "hbd", "individual", "unknown"]
 # Ranking of builds: our own (hbd) count like any other organisation (decided 2026-10-30).
@@ -267,6 +267,35 @@ class Data:
         return None
 
     # -- tiers -----------------------------------------------------------------
+    def criteria(self, m):
+        """The conditions of tier A for a European model with a usable licence, in the order the
+        Space shows them: `met` is yes or no (weights: `partly` for a European base model, which
+        is enough for B), `value` the confirmed value the rule read. Empty for models whose tier is
+        not A, B or C (comparison, excluded, pending). `tier` is computed from this list alone."""
+        if m["region"] == "non-europe" or m["license_class"] in {"nc", "unclear"}:
+            return []
+        origin = self.confirmed(m, "origin")
+        control = self.confirmed(m, "control")
+        data = self.confirmed(m, "data")
+        compute = self.confirmed(m, "compute")
+        own = origin in {"scratch", "continued-own"}
+        european = own or origin in {"continued-european", "finetune-european"}
+        yes = lambda ok: "yes" if ok else "no"
+        checks = [
+            ("licence", yes(m["license_class"] in {"osi", "osi-aup"}), m["license_class"]),
+            ("weights", "yes" if own else "partly" if european else "no", origin),
+            ("control", yes(control in {"independent", "acquired-europe"}), control),
+            ("data", yes(data in {"open", "documented"}), data),
+            # A (decided 2026-10-30): training data at least documented, and either open data or
+            # European compute.
+            ("data_or_compute", yes(data == "open" or compute in {"eu", "europe"}), compute),
+        ]
+        if m["license_class"] == "osi-aup":
+            # No use policy of a third party that can change the terms later.
+            third_party = m["terms_can_change"] == "yes" and m.get("terms_owner") == "third-party"
+            checks.append(("terms", yes(not third_party), "third-party" if third_party else "own"))
+        return [{"id": i, "met": met, "value": value} for i, met, value in checks]
+
     def tier(self, m):
         if m["region"] == "non-europe":
             return "comparison"
@@ -274,22 +303,10 @@ class Data:
             return "excluded"
         if m["license_class"] == "unclear":
             return "pending"
-        origin = self.confirmed(m, "origin")
-        control = self.confirmed(m, "control")
-        data = self.confirmed(m, "data")
-        compute = self.confirmed(m, "compute")
-        open_licence = m["license_class"] in {"osi", "osi-aup"}
-        own = origin in {"scratch", "continued-own"}
-        european = own or origin in {"continued-european", "finetune-european"}
-        # A (decided 2026-10-30): training data at least documented, and either open data or
-        # European compute; no use policy of a third party that can change the terms later.
-        third_party_terms = (m["license_class"] == "osi-aup" and m["terms_can_change"] == "yes"
-                             and m.get("terms_owner") == "third-party")
-        if (open_licence and own and control in {"independent", "acquired-europe"}
-                and data in {"open", "documented"} and (data == "open" or compute in {"eu", "europe"})
-                and not third_party_terms):
+        met = {c["id"]: c["met"] for c in self.criteria(m)}
+        if all(v == "yes" for v in met.values()):
             return "A"
-        if open_licence and european:
+        if met["licence"] == "yes" and met["weights"] in {"yes", "partly"}:
             return "B"
         return "C"
 

@@ -2,7 +2,7 @@
  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
  "bomFormat": "CycloneDX",
  "specVersion": "1.6",
- "serialNumber": "urn:uuid:6bcca73d-ba32-5b5b-bbde-2ea5fbe77fc0",
+ "serialNumber": "urn:uuid:4c34eeb7-5563-5ad8-88f4-634af29fbdf5",
  "version": 1,
  "metadata": {
   "timestamp": "2026-12-08T00:00:00Z",
@@ -67,11 +67,11 @@
   "properties": [
    {
     "name": "sovereign-models:tier_rule:A",
-    "value": "European provider, independent, own weights, open licence, training data at least documented, and open data or European compute"
+    "value": "European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe"
    },
    {
     "name": "sovereign-models:tier_rule:B",
-    "value": "European provider and open licence, but data or compute undisclosed, or control outside Europe"
+    "value": "European provider, open licence and weights of European origin, but not every condition of A is met"
    },
    {
     "name": "sovereign-models:tier_rule:C",
@@ -87,7 +87,7 @@
    },
    {
     "name": "sovereign-models:tier_rule:comparison",
-    "value": "Provider outside Europe: shown for comparison with the same facts, without a tier"
+    "value": "Provider outside Europe, shown for comparison with the same facts and without a tier"
    }
   ]
  },
@@ -110,7 +110,7 @@
    "group": "BSC-LT",
    "name": "ALIA-40b-instruct-2606",
    "version": "70c037ff3ef449f6716be15d4a9fea49d27b32cd",
-   "description": "ALIA 40B Instruct 2606 by Barcelona Supercomputing Center (BSC) (ES). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
+   "description": "ALIA 40B Instruct 2606 by Barcelona Supercomputing Center (BSC) (ES). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
    "licenses": [
     {
      "license": {
@@ -345,7 +345,7 @@
    "group": "swiss-ai",
    "name": "Apertus-v1.5-70B",
    "version": "b212ebf8758bcd8200cc26b83a3f14759a94aa56",
-   "description": "Apertus 1.5 70B by Swiss AI Initiative (ETH Zurich, EPFL) (CH). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
+   "description": "Apertus 1.5 70B by Swiss AI Initiative (ETH Zurich, EPFL) (CH). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
    "licenses": [
     {
      "license": {
@@ -786,7 +786,7 @@
    "group": "swiss-ai",
    "name": "Apertus-v1.5-8B",
    "version": "1519de0ae7f3d114879291810a58259966f64c99",
-   "description": "Apertus 1.5 8B by Swiss AI Initiative (ETH Zurich, EPFL) (CH). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
+   "description": "Apertus 1.5 8B by Swiss AI Initiative (ETH Zurich, EPFL) (CH). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
    "licenses": [
     {
      "license": {
@@ -1235,7 +1235,7 @@
    "group": "danish-foundation-models",
    "name": "DFM-Mimir-v1.8",
    "version": "30485dbad6f3ce50d09eaa963b8a8fce53a4290c",
-   "description": "DFM Mimir v1.8 by Danish Foundation Models (SDU, Aarhus University, University of Copenhagen, Alexandra Institute) (DK). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
+   "description": "DFM Mimir v1.8 by Danish Foundation Models (SDU, Aarhus University, University of Copenhagen, Alexandra Institute) (DK). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
    "licenses": [
     {
      "license": {
@@ -1538,7 +1538,7 @@
    "group": "domyn",
    "name": "Domyn-Edge-SFT",
    "version": "d4b028edf7fc895a7e2e41df7d46cdafb40fb56e",
-   "description": "Domyn Edge SFT by Domyn (formerly iGenius) (IT). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
+   "description": "Domyn Edge SFT by Domyn (formerly iGenius) (IT). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
    "licenses": [
     {
      "license": {
@@ -1763,7 +1763,7 @@
    "group": "utter-project",
    "name": "EuroLLM-22B-Instruct-2512",
    "version": "e689d865bb4ef02485e6f61a2035cbcd79592abe",
-   "description": "EuroLLM 22B Instruct 2512 by EuroLLM consortium (Unbabel, IST Lisbon, U. Edinburgh, ...) (PT). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
+   "description": "EuroLLM 22B Instruct 2512 by EuroLLM consortium (Unbabel, IST Lisbon, U. Edinburgh, ...) (PT). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
    "licenses": [
     {
      "license": {
@@ -2051,7 +2051,7 @@
    "group": "utter-project",
    "name": "EuroLLM-9B-Instruct-2512",
    "version": "3dcf0d2fdca79437374e961445db788db296e14c",
-   "description": "EuroLLM 9B Instruct 2512 by EuroLLM consortium (Unbabel, IST Lisbon, U. Edinburgh, ...) (PT). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
+   "description": "EuroLLM 9B Instruct 2512 by EuroLLM consortium (Unbabel, IST Lisbon, U. Edinburgh, ...) (PT). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
    "licenses": [
     {
      "license": {
@@ -2349,7 +2349,7 @@
    "group": "OpenLLM-France",
    "name": "Lucie-7B-Instruct-v1.1",
    "version": "5242dfecd662b2637176df3caad15a9d0fec6c0f",
-   "description": "Lucie 7B Instruct 1.1 by OpenLLM-France / LINAGORA (FR). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
+   "description": "Lucie 7B Instruct 1.1 by OpenLLM-France / LINAGORA (FR). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
    "licenses": [
     {
      "license": {
@@ -2587,7 +2587,7 @@
    "group": "OpenLLM-France",
    "name": "Luciole-23B-Instruct-1.1",
    "version": "5b9bd1d7ab3033bb80c35a9bf95143ffdb16463f",
-   "description": "Luciole 23B Instruct 1.1 by OpenLLM-France / LINAGORA (FR). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
+   "description": "Luciole 23B Instruct 1.1 by OpenLLM-France / LINAGORA (FR). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
    "licenses": [
     {
      "license": {
@@ -2898,7 +2898,7 @@
    "group": "OpenLLM-France",
    "name": "Luciole-23B-Thinking-1.1",
    "version": "6eb237af4fdec686714b511e3e3916d17ed7f47b",
-   "description": "Luciole 23B Thinking 1.1 by OpenLLM-France / LINAGORA (FR). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
+   "description": "Luciole 23B Thinking 1.1 by OpenLLM-France / LINAGORA (FR). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
    "licenses": [
     {
      "license": {
@@ -3208,7 +3208,7 @@
    "group": "OpenLLM-France",
    "name": "Luciole-8B-Instruct-1.1",
    "version": "885d19beb8c7e64f3e8638657de31878da11c9db",
-   "description": "Luciole 8B Instruct 1.1 by OpenLLM-France / LINAGORA (FR). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
+   "description": "Luciole 8B Instruct 1.1 by OpenLLM-France / LINAGORA (FR). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
    "licenses": [
     {
      "license": {
@@ -3519,7 +3519,7 @@
    "group": "sapienzanlp",
    "name": "Minerva-7B-instruct-v1.0",
    "version": "d1fc0f0e589ae879c5ac763e0e4206a4d14a3f6d",
-   "description": "Minerva 7B Instruct by Sapienza NLP (IT). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
+   "description": "Minerva 7B Instruct by Sapienza NLP (IT). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
    "licenses": [
     {
      "license": {
@@ -3759,7 +3759,7 @@
    "group": "openeurollm",
    "name": "oellm-9b-256k-sft",
    "version": "aa328efb891af0174b634af2704252eccda2154a",
-   "description": "OELLM 9B 256K SFT by OpenEuroLLM consortium (coordinated by Charles University; co-led by AMD Silo AI) (CZ). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
+   "description": "OELLM 9B 256K SFT by OpenEuroLLM consortium (coordinated by Charles University; co-led by AMD Silo AI) (CZ). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
    "licenses": [
     {
      "license": {
@@ -4009,7 +4009,7 @@
    "group": "OVHaiLLM",
    "name": "Olala-v1.0-mini-7A1B",
    "version": "94836be2ae9bfd5c7c7e7f68f481c9f14f2ee6ea",
-   "description": "Olala v1.0 mini 7A1B by OVHcloud (OVH Groupe; OVHai LLM) (FR). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
+   "description": "Olala v1.0 mini 7A1B by OVHcloud (OVH Groupe; OVHai LLM) (FR). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
    "licenses": [
     {
      "license": {
@@ -4580,7 +4580,7 @@
    "group": "PleIAs",
    "name": "Pleias-RAG-1B",
    "version": "b8c3f1ab2c13e1d44305eee46662310cdbfd72a1",
-   "description": "Pleias RAG 1B by Pleias (FR). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
+   "description": "Pleias RAG 1B by Pleias (FR). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
    "licenses": [
     {
      "license": {
@@ -4808,7 +4808,7 @@
    "group": "openeurollm",
    "name": "prelude-base",
    "version": "a33d6928281001ff4bbd3abd33d4ccf8b75547df",
-   "description": "Prelude 9B Base by OpenEuroLLM consortium (coordinated by Charles University; co-led by AMD Silo AI) (CZ). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
+   "description": "Prelude 9B Base by OpenEuroLLM consortium (coordinated by Charles University; co-led by AMD Silo AI) (CZ). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
    "licenses": [
     {
      "license": {
@@ -5060,7 +5060,7 @@
    "group": "BSC-LT",
    "name": "salamandra-7b-instruct",
    "version": "a3ed5452fafb3698a0423b1a18bfb5888f4e611b",
-   "description": "Salamandra 7B Instruct by Barcelona Supercomputing Center (BSC) (ES). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
+   "description": "Salamandra 7B Instruct by Barcelona Supercomputing Center (BSC) (ES). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
    "licenses": [
     {
      "license": {
@@ -5268,7 +5268,7 @@
    "group": "TildeAI",
    "name": "TildeOpen-30b-64k",
    "version": "e4c6ad4d87756665566e8e3fd9a23d3a413f2489",
-   "description": "TildeOpen 30B 64k by Tilde (LV). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open data or European compute",
+   "description": "TildeOpen 30B 64k by Tilde (LV). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
    "licenses": [
     {
      "license": {
@@ -5473,7 +5473,7 @@
    "group": "amalia-llm",
    "name": "AMALIA-9B-0626-DPO",
    "version": "c4614b9b5c7b4fe303fa20902e692fc7dface640",
-   "description": "AMALIA 9B 0626 DPO by AMALIA consortium (NOVA University Lisbon, IST, U. Coimbra, U. Porto, U. Minho, FCT) (PT). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "description": "AMALIA 9B 0626 DPO by AMALIA consortium (NOVA University Lisbon, IST, U. Coimbra, U. Porto, U. Minho, FCT) (PT). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
    "licenses": [
     {
      "license": {
@@ -5780,7 +5780,7 @@
    "group": "speakleash",
    "name": "Bielik-11B-v3.2-Instruct",
    "version": "d3f2b586a4849b781a27fd468e986cc3446041cf",
-   "description": "Bielik 11B v3.2 Instruct by SpeakLeash, ACK Cyfronet AGH (PL). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "description": "Bielik 11B v3.2 Instruct by SpeakLeash, ACK Cyfronet AGH (PL). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
    "licenses": [
     {
      "license": {
@@ -6053,7 +6053,7 @@
    "group": "mistralai",
    "name": "Devstral-Small-2-24B-Instruct-2512",
    "version": "d9ff3a2e073c5593f4d4fef4513eb067e862839f",
-   "description": "Devstral Small 2 24B by Mistral AI (FR). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "description": "Devstral Small 2 24B by Mistral AI (FR). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
    "licenses": [
     {
      "license": {
@@ -6239,7 +6239,7 @@
    "group": "domyn",
    "name": "Domyn-Small-v1.0",
    "version": "5e1071ad685b8e7bc1fb9fa5637b377b817a1730",
-   "description": "Domyn Small v1.0 by Domyn (formerly iGenius) (IT). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "description": "Domyn Small v1.0 by Domyn (formerly iGenius) (IT). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
    "licenses": [
     {
      "license": {
@@ -6481,7 +6481,7 @@
    "group": "kyutai",
    "name": "helium-1-2b",
    "version": "5764947fc2e782982c24f363eacd9baea3e821f8",
-   "description": "Helium 1 2B by Kyutai (FR). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "description": "Helium 1 2B by Kyutai (FR). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
    "licenses": [
     {
      "license": {
@@ -6698,7 +6698,7 @@
    "group": "Aleph-Alpha",
    "name": "Bienenelfe-1",
    "version": "89dc958db810bb8d6371403b129b246d88095ddb",
-   "description": "Bienenelfe 1 by Aleph Alpha (DE). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "description": "Bienenelfe 1 by Aleph Alpha (DE). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
    "licenses": [
     {
      "license": {
@@ -6982,7 +6982,7 @@
    "group": "Aleph-Alpha",
    "name": "Bienenelfe-1.1",
    "version": "bedf8f6910453e42025b63ce207366ecd13b8609",
-   "description": "Bienenelfe 1.1 by Aleph Alpha (DE). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "description": "Bienenelfe 1.1 by Aleph Alpha (DE). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
    "licenses": [
     {
      "license": {
@@ -7333,7 +7333,7 @@
    "group": "mistralai",
    "name": "Magistral-Small-2509",
    "version": "a31cc96ab10cf19bc42c628fedf1e359e0853c49",
-   "description": "Magistral Small 2509 by Mistral AI (FR). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "description": "Magistral Small 2509 by Mistral AI (FR). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
    "licenses": [
     {
      "license": {
@@ -7560,7 +7560,7 @@
    "group": "mistralai",
    "name": "Ministral-3-14B-Instruct-2512",
    "version": "d5c22c88d8d86ab6a1eb7a0a804720a111810dee",
-   "description": "Ministral 3 14B Instruct by Mistral AI (FR). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "description": "Ministral 3 14B Instruct by Mistral AI (FR). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
    "licenses": [
     {
      "license": {
@@ -7801,7 +7801,7 @@
    "group": "mistralai",
    "name": "Ministral-3-3B-Instruct-2512",
    "version": "d07744a1b69c36ce86636d90ac03c7ca710d40d4",
-   "description": "Ministral 3 3B Instruct by Mistral AI (FR). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "description": "Ministral 3 3B Instruct by Mistral AI (FR). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
    "licenses": [
     {
      "license": {
@@ -8052,7 +8052,7 @@
    "group": "mistralai",
    "name": "Ministral-3-8B-Instruct-2512",
    "version": "d2ff65a33fc5f72d77a65a2bc366feefd44ca320",
-   "description": "Ministral 3 8B Instruct by Mistral AI (FR). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "description": "Ministral 3 8B Instruct by Mistral AI (FR). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
    "licenses": [
     {
      "license": {
@@ -8303,7 +8303,7 @@
    "group": "mistralai",
    "name": "Mistral-Small-3.2-24B-Instruct-2506",
    "version": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
-   "description": "Mistral Small 3.2 24B by Mistral AI (FR). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "description": "Mistral Small 3.2 24B by Mistral AI (FR). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
    "licenses": [
     {
      "license": {
@@ -8507,7 +8507,7 @@
    "group": "mistralai",
    "name": "Mistral-Small-4-119B-2603",
    "version": "7ecb947bde3885a67436a956c76681660eb32456",
-   "description": "Mistral Small 4 119B by Mistral AI (FR). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "description": "Mistral Small 4 119B by Mistral AI (FR). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
    "licenses": [
     {
      "license": {
@@ -8696,7 +8696,7 @@
    "group": "CYFRAGOVPL",
    "name": "PLLuM-12B-chat-2512",
    "version": "19a26cf61648be90c78fe8d57cb13aafac457474",
-   "description": "PLLuM 12B chat 2512 by PLLuM / HIVE AI (Polish Ministry of Digital Affairs, NASK and partners) (PL). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "description": "PLLuM 12B chat 2512 by PLLuM / HIVE AI (Polish Ministry of Digital Affairs, NASK and partners) (PL). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
    "licenses": [
     {
      "license": {
@@ -9021,7 +9021,7 @@
    "group": "ellamind",
    "name": "sui-1-24b",
    "version": "2a570278af05e3855d0e8a54e5d77d1c72c67236",
-   "description": "sui-1 24B by ellamind (DE). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "description": "sui-1 24B by ellamind (DE). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
    "licenses": [
     {
      "license": {
@@ -9240,7 +9240,7 @@
    "group": "AlmawaveLabs",
    "name": "Velvet-14B",
    "version": "8b284698ed73862e5b70c66e1fc07d47b70118a5",
-   "description": "Velvet 14B by Almawave (IT). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "description": "Velvet 14B by Almawave (IT). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
    "licenses": [
     {
      "license": {
@@ -9470,7 +9470,7 @@
    "group": "AlmawaveLabs",
    "name": "Velvet2-3B",
    "version": "f36ebe942894130d86199d3abe70d0f7a7a4d446",
-   "description": "Velvet2 3B by Almawave (IT). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "description": "Velvet2 3B by Almawave (IT). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
    "licenses": [
     {
      "license": {
@@ -9695,7 +9695,7 @@
    "group": "LumiOpen",
    "name": "Viking-33B",
    "version": "c602e48643e379ae31c2158acb44c956d9d311c0",
-   "description": "Viking 33B by Silo AI (AMD) (FI). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "description": "Viking 33B by Silo AI (AMD) (FI). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
    "licenses": [
     {
      "license": {
@@ -9898,7 +9898,7 @@
    "group": "VillanovaAI",
    "name": "Villanova2-15B-A3B",
    "version": "c7311aa203a6468ca329085bbceecb2eee59c618",
-   "description": "Villanova2 15B-A3B by Villanova.ai (IT). Tier B: European provider and open licence, but data or compute undisclosed, or control outside Europe",
+   "description": "Villanova2 15B-A3B by Villanova.ai (IT). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
    "licenses": [
     {
      "license": {
@@ -16423,7 +16423,7 @@
    "group": "microsoft",
    "name": "Aion-1.0-Instruct-2.3B",
    "version": "c29e95f3e7ad3df7f539aba7c362d3f654091563",
-   "description": "Aion 1.0 Instruct 2.3B by Microsoft Corporation (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Aion 1.0 Instruct 2.3B by Microsoft Corporation (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -16668,7 +16668,7 @@
    "group": "CohereLabs",
    "name": "command-a-plus-05-2026-bf16",
    "version": "5fb6fde5fd12ff89356aae552e11883bc49f069b",
-   "description": "Command A+ (05-2026) by Cohere (CA). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Command A+ (05-2026) by Cohere (CA). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -16906,7 +16906,7 @@
    "group": "deepseek-ai",
    "name": "DeepSeek-V4-Pro-0813",
    "version": "72e1d3230f6c080a530b0a1d46f8eb4602340597",
-   "description": "DeepSeek-V4-Pro-0813 by DeepSeek (Hangzhou DeepSeek Artificial Intelligence Co., Ltd.) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "DeepSeek-V4-Pro-0813 by DeepSeek (Hangzhou DeepSeek Artificial Intelligence Co., Ltd.) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -17144,7 +17144,7 @@
    "group": "deepseek-ai",
    "name": "DeepSeek-V4.1-Flash-1017",
    "version": "08c8657f02291e11b6f6b63e0e16014f8e748518",
-   "description": "DeepSeek-V4.1-Flash-1017 by DeepSeek (Hangzhou DeepSeek Artificial Intelligence Co., Ltd.) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "DeepSeek-V4.1-Flash-1017 by DeepSeek (Hangzhou DeepSeek Artificial Intelligence Co., Ltd.) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -17370,7 +17370,7 @@
    "group": "Amazon-FMR",
    "name": "Ergo",
    "version": "6c3135eb42c8ef2ae46eb693e1a503f57432ff26",
-   "description": "Amazon Ergo by Amazon (Frontier Model Research) (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Amazon Ergo by Amazon (Frontier Model Research) (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -17607,7 +17607,7 @@
    "group": "baidu",
    "name": "ERNIE-5.5-Flash-Base",
    "version": "028544b2ffceea189b2d8768ed2b9d09b06f2343",
-   "description": "ERNIE 5.5 Flash Base by Baidu, Inc. (ERNIE team) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "ERNIE 5.5 Flash Base by Baidu, Inc. (ERNIE team) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -17836,7 +17836,7 @@
    "group": "baidu",
    "name": "ERNIE-5.5-Flash-Preview",
    "version": "32b76b6af10728554292bfc0f53e5dbb827109b4",
-   "description": "ERNIE 5.5 Flash Preview by Baidu, Inc. (ERNIE team) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "ERNIE 5.5 Flash Preview by Baidu, Inc. (ERNIE team) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -18066,7 +18066,7 @@
    "group": "LGAI-EXAONE",
    "name": "EXAONE-4.5-33B",
    "version": "570aa4b15a4f45ba1133072b45f50198f6e3b4fd",
-   "description": "EXAONE 4.5 33B by LG AI Research (KR). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "EXAONE 4.5 33B by LG AI Research (KR). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -18291,7 +18291,7 @@
    "group": "tiiuae",
    "name": "Falcon-H1-34B-Instruct",
    "version": "6e6890e26cba1f58b1e6ee70d654ddf054f9fce8",
-   "description": "Falcon-H1 34B Instruct by Technology Innovation Institute (TII) (AE). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Falcon-H1 34B Instruct by Technology Innovation Institute (TII) (AE). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -18505,7 +18505,7 @@
    "group": "tiiuae",
    "name": "Falcon-H1R-7B",
    "version": "a6f74bf181389908efd6970878d7ee2b42f5d417",
-   "description": "Falcon-H1R 7B by Technology Innovation Institute (TII) (AE). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Falcon-H1R 7B by Technology Innovation Institute (TII) (AE). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -18734,7 +18734,7 @@
    "group": "RecursiveSI",
    "name": "flint-v1.1",
    "version": "db1fdc0fbffecf3b1df4fa2b0d44b75e5237e469",
-   "description": "Flint 1.1 by Recursive (Recursive Superintelligence, Inc.) (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Flint 1.1 by Recursive (Recursive Superintelligence, Inc.) (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -18946,7 +18946,7 @@
    "group": "google",
    "name": "gemma-4-26B-A4B-it",
    "version": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
-   "description": "Gemma 4 26B A4B IT by Google LLC (Google DeepMind) (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Gemma 4 26B A4B IT by Google LLC (Google DeepMind) (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -19153,7 +19153,7 @@
    "group": "google",
    "name": "gemma-4-31B-it",
    "version": "842da3794eaa0b77d5f08bae87a17459d91ff475",
-   "description": "Gemma 4 31B IT by Google LLC (Google DeepMind) (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Gemma 4 31B IT by Google LLC (Google DeepMind) (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -19360,7 +19360,7 @@
    "group": "zai-org",
    "name": "GLM-5.3",
    "version": "ba32f8c19c8738e2c57c71798c601d477a7bf844",
-   "description": "GLM-5.3 by Z.ai (Zhipu AI; Z.AI Co., Ltd.) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "GLM-5.3 by Z.ai (Zhipu AI; Z.AI Co., Ltd.) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -19609,7 +19609,7 @@
    "group": "zai-org",
    "name": "GLM-5.3-Flash",
    "version": "46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
-   "description": "GLM-5.3-Flash by Z.ai (Zhipu AI; Z.AI Co., Ltd.) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "GLM-5.3-Flash by Z.ai (Zhipu AI; Z.AI Co., Ltd.) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -19824,7 +19824,7 @@
    "group": "openai",
    "name": "gpt-oss-120b",
    "version": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
-   "description": "gpt-oss-120b by OpenAI (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "gpt-oss-120b by OpenAI (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -20035,7 +20035,7 @@
    "group": "openai",
    "name": "gpt-oss-20b",
    "version": "6cee5e81ee83917806bbde320786a8fb61efebee",
-   "description": "gpt-oss-20b by OpenAI (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "gpt-oss-20b by OpenAI (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -20246,7 +20246,7 @@
    "group": "tokyotech-llm",
    "name": "GPT-OSS-Swallow-120B-RL-v0.1",
    "version": "abcea5cae2096884f540d964fd60aa8700be3847",
-   "description": "GPT-OSS-Swallow 120B RL v0.1 by Swallow LLM (Institute of Science Tokyo / AIST) (JP). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "GPT-OSS-Swallow 120B RL v0.1 by Swallow LLM (Institute of Science Tokyo / AIST) (JP). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -20515,7 +20515,7 @@
    "group": "ibm-granite",
    "name": "granite-4.2-30b",
    "version": "9e668ce1c538387ef24d3644e9b0606647762636",
-   "description": "Granite 4.2 30B by IBM (International Business Machines Corporation) (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Granite 4.2 30B by IBM (International Business Machines Corporation) (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -20740,7 +20740,7 @@
    "group": "ibm-granite",
    "name": "granite-4.2-8b",
    "version": "a7042144125ce5ae64f89610e8289647fc000b9a",
-   "description": "Granite 4.2 8B by IBM (International Business Machines Corporation) (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Granite 4.2 8B by IBM (International Business Machines Corporation) (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -20965,7 +20965,7 @@
    "group": "tencent",
    "name": "Hy4",
    "version": "d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d",
-   "description": "Tencent Hy4 by Tencent (Hy / Hunyuan team) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Tencent Hy4 by Tencent (Hy / Hunyuan team) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -21191,7 +21191,7 @@
    "group": "tencent",
    "name": "Hy4-flash",
    "version": "1e3e4005da28b6ef7f53c1298b09c8e00bfc659e",
-   "description": "Tencent Hy4 flash by Tencent (Hy / Hunyuan team) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Tencent Hy4 flash by Tencent (Hy / Hunyuan team) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -21435,7 +21435,7 @@
    "group": "naver-hyperclovax",
    "name": "HyperCLOVAX-SEED-Think-32B",
    "version": "3c2b6338613c4e5ede30788d868363125a262934",
-   "description": "HyperCLOVA X SEED 32B Think by NAVER Cloud / NAVER Corp. (KR). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "HyperCLOVA X SEED 32B Think by NAVER Cloud / NAVER Corp. (KR). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -21688,7 +21688,7 @@
    "group": "thinkingmachines",
    "name": "Inkling-2-Mini",
    "version": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
-   "description": "Inkling 2 Mini by Thinking Machines Lab, Inc. (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Inkling 2 Mini by Thinking Machines Lab, Inc. (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -22090,7 +22090,7 @@
    "group": "thinkingmachines",
    "name": "Inkling-2-Small",
    "version": "885d78bfca61a7e9a498e33cfa7ad35850533b8c",
-   "description": "Inkling 2 Small by Thinking Machines Lab, Inc. (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Inkling 2 Small by Thinking Machines Lab, Inc. (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -22477,7 +22477,7 @@
    "group": "ai21labs",
    "name": "AI21-Jamba2-3B",
    "version": "525c6c8e1d9f5bddedfbdc1dbb0ade2df84230c9",
-   "description": "Jamba2 3B by AI21 Labs (IL). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Jamba2 3B by AI21 Labs (IL). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -22707,7 +22707,7 @@
    "group": "ai21labs",
    "name": "AI21-Jamba2-Mini",
    "version": "24cbbd23e3df170f254aa601d907cdf416ffd344",
-   "description": "Jamba2 Mini by AI21 Labs (IL). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Jamba2 Mini by AI21 Labs (IL). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -22937,7 +22937,7 @@
    "group": "LGAI-EXAONE",
    "name": "K-EXAONE-2.0-750B-A37B",
    "version": "fec0c8dd25fdd20ffd09869d5af5277966d5523d",
-   "description": "K-EXAONE 2.0 750B-A37B by LG AI Research (KR). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "K-EXAONE 2.0 750B-A37B by LG AI Research (KR). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -23167,7 +23167,7 @@
    "group": "IFM",
    "name": "K2-Horizon-32B",
    "version": "ddf8fe2bf05b403790061f7d458cb31f22d9761f",
-   "description": "K2-Horizon 32B by Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) / Institute of Foundation Models (IFM) (AE). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "K2-Horizon 32B by Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) / Institute of Foundation Models (IFM) (AE). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -23387,7 +23387,7 @@
    "group": "IFM",
    "name": "K2-Horizon-375B-A23B",
    "version": "7a17b47a74b9371e71ed64b4080192e01caa6174",
-   "description": "K2-Horizon 375B-A23B by Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) / Institute of Foundation Models (IFM) (AE). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "K2-Horizon 375B-A23B by Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) / Institute of Foundation Models (IFM) (AE). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -23607,7 +23607,7 @@
    "group": "moonshotai",
    "name": "Kimi-K3.1-Pro",
    "version": "80aff651e9b2d2f5b9f70f92a0a7a77054418e16",
-   "description": "Kimi K3.1 Pro by Moonshot AI (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Kimi K3.1 Pro by Moonshot AI (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -23838,7 +23838,7 @@
    "group": "inclusionAI",
    "name": "Ling-3.1-flash-1019",
    "version": "2109a6863fb14361eecc346ef98b3db88b8cdaee",
-   "description": "Ling-3.1-flash-1019 by Ant Group (inclusionAI; Ant Intelligence (Hang Zhou) Technology Co., Ltd.) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Ling-3.1-flash-1019 by Ant Group (inclusionAI; Ant Intelligence (Hang Zhou) Technology Co., Ltd.) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -24087,7 +24087,7 @@
    "group": "llm-jp",
    "name": "llm-jp-4.1-32b-a3b-thinking",
    "version": "cda260706786758045e5e96bf4d738bbc01155b5",
-   "description": "llm-jp-4.1 32B-A3B thinking by LLM-jp / National Institute of Informatics (NII) (JP). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "llm-jp-4.1 32B-A3B thinking by LLM-jp / National Institute of Informatics (NII) (JP). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -24348,7 +24348,7 @@
    "group": "llm-jp",
    "name": "llm-jp-4.1-33b-thinking",
    "version": "de581ee4353568c480d47129948d1be99f02f4ff",
-   "description": "llm-jp-4.1 33B thinking by LLM-jp / National Institute of Informatics (NII) (JP). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "llm-jp-4.1 33B thinking by LLM-jp / National Institute of Informatics (NII) (JP). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -24609,7 +24609,7 @@
    "group": "meituan-longcat",
    "name": "LongCat-2.5",
    "version": "60032d966e6369b822f0e61d2eff01368d38b111",
-   "description": "LongCat-2.5 by Meituan (LongCat team) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "LongCat-2.5 by Meituan (LongCat team) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -24835,7 +24835,7 @@
    "group": "MiniMaxAI",
    "name": "MiniMax-M3.1-Flash",
    "version": "ce7f4df87d2e05262f5775f373dac4772f134041",
-   "description": "MiniMax-M3.1-Flash by MiniMax (MiniMax Group Inc.) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "MiniMax-M3.1-Flash by MiniMax (MiniMax Group Inc.) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -25061,7 +25061,7 @@
    "group": "meta-models",
    "name": "Muse-Glimmer-30B",
    "version": "1297fd7dfeac4598948a5d15886968435c81c2b7",
-   "description": "Muse Glimmer 30B by Meta Platforms, Inc. (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Muse Glimmer 30B by Meta Platforms, Inc. (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -25277,7 +25277,7 @@
    "group": "meta-models",
    "name": "Muse-Spark-Open-816B-A42B",
    "version": "a604fa753b672b5dca3304d8648cf756120e29db",
-   "description": "Muse Spark Open 816B-A42B by Meta Platforms, Inc. (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Muse Spark Open 816B-A42B by Meta Platforms, Inc. (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -25507,7 +25507,7 @@
    "group": "nvidia",
    "name": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
    "version": "a9904d24bcc1d289a1950fa9d2b978c47cf903b9",
-   "description": "NVIDIA Nemotron 3.5 Lightning 30B-A3B by NVIDIA Corporation (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "NVIDIA Nemotron 3.5 Lightning 30B-A3B by NVIDIA Corporation (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -26102,7 +26102,7 @@
    "group": "nvidia",
    "name": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
    "version": "fb0ee0bc6b3f70342afd8d84cb80dbadbaa8a1fe",
-   "description": "NVIDIA Nemotron 3.5 Super VL 120B-A12B by NVIDIA Corporation (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "NVIDIA Nemotron 3.5 Super VL 120B-A12B by NVIDIA Corporation (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -26722,7 +26722,7 @@
    "group": "allenai",
    "name": "Olmo-3-7B-Instruct",
    "version": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc",
-   "description": "Olmo 3 7B Instruct by Allen Institute for AI (Ai2) (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Olmo 3 7B Instruct by Allen Institute for AI (Ai2) (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -27017,7 +27017,7 @@
    "group": "allenai",
    "name": "Olmo-3.1-32B-Instruct",
    "version": "ac0587e4a7744a551c059d8cd17ba220bc940dae",
-   "description": "Olmo 3.1 32B Instruct by Allen Institute for AI (Ai2) (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Olmo 3.1 32B Instruct by Allen Institute for AI (Ai2) (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -27327,7 +27327,7 @@
    "group": "microsoft",
    "name": "Phi-4-reasoning-vision-15B",
    "version": "c3e4fac79ddace21976ced56fbf1564b8bd8c89f",
-   "description": "Phi-4-Reasoning-Vision-15B by Microsoft Corporation (US). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Phi-4-Reasoning-Vision-15B by Microsoft Corporation (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -27560,7 +27560,7 @@
    "group": "pfnet",
    "name": "plamo-3-nict-2604-31b-base",
    "version": "e26c257e2175b05db69f01b52f4edf6fa4118f53",
-   "description": "PLaMo 3 NICT 2604 31B Base by Preferred Networks (PFN) (JP). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "PLaMo 3 NICT 2604 31B Base by Preferred Networks (PFN) (JP). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -27778,7 +27778,7 @@
    "group": "aisingapore",
    "name": "Qwen-SEA-LION-v5-27B",
    "version": "47cf8c8f3a406762c9d0ce2b0615d34855c9131a",
-   "description": "Qwen-SEA-LION v5 27B by AI Singapore (SG). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Qwen-SEA-LION v5 27B by AI Singapore (SG). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -28059,7 +28059,7 @@
    "group": "aisingapore",
    "name": "Qwen-SEA-LION-v5-397B-A17B-Plus",
    "version": "611a0cbea98da16e1b469b441351a5cd9537ea62",
-   "description": "Qwen-SEA-LION v5 397B-A17B Plus by AI Singapore (SG). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Qwen-SEA-LION v5 397B-A17B Plus by AI Singapore (SG). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -28374,7 +28374,7 @@
    "group": "tokyotech-llm",
    "name": "Qwen3-Swallow-32B-RL-v0.2",
    "version": "23d2fa7d64e60fe693382883537bae5fc892aa36",
-   "description": "Qwen3-Swallow 32B RL v0.2 by Swallow LLM (Institute of Science Tokyo / AIST) (JP). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Qwen3-Swallow 32B RL v0.2 by Swallow LLM (Institute of Science Tokyo / AIST) (JP). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -28643,7 +28643,7 @@
    "group": "Qwen",
    "name": "Qwen3.8-27B",
    "version": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
-   "description": "Qwen3.8-27B by Alibaba Cloud (Qwen team) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Qwen3.8-27B by Alibaba Cloud (Qwen team) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -28850,7 +28850,7 @@
    "group": "Qwen",
    "name": "Qwen3.8-Flash-Next",
    "version": "812d96e10a0dd82b69d749e68693698cf6c36daa",
-   "description": "Qwen3.8-Flash-Next by Alibaba Cloud (Qwen team) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Qwen3.8-Flash-Next by Alibaba Cloud (Qwen team) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -29056,7 +29056,7 @@
    "group": "Qwen",
    "name": "Qwen4-35B-A3B",
    "version": "849378c8db0d4537b7c6731738147378729d8920",
-   "description": "Qwen4-35B-A3B by Alibaba Cloud (Qwen team) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Qwen4-35B-A3B by Alibaba Cloud (Qwen team) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -29258,7 +29258,7 @@
    "group": "KRAFTON",
    "name": "Raon-1-mini",
    "version": "0e4f53b9a81dd0fac2da1cf0967a8a960b9f7e25",
-   "description": "Raon-1 mini by KRAFTON, Inc. (KRAFTON AI) (KR). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Raon-1 mini by KRAFTON, Inc. (KRAFTON AI) (KR). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -29458,7 +29458,7 @@
    "group": "sarvamai",
    "name": "sarvam-105b-1711-bf16",
    "version": "a57c9d7a039433d097809c065ab6e71890950fd5",
-   "description": "Sarvam-105B-1711 by Sarvam AI (IN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Sarvam-105B-1711 by Sarvam AI (IN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -29688,7 +29688,7 @@
    "group": "sarvamai",
    "name": "sarvam-30b",
    "version": "2784c524a2f2a08f597adc5530d13ec66079e347",
-   "description": "Sarvam-30B by Sarvam AI (IN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Sarvam-30B by Sarvam AI (IN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -29898,7 +29898,7 @@
    "group": "upstage",
    "name": "Solar-Open2-250B",
    "version": "9190fbe63a2ad8e17fc766ccceb36de7c66f004b",
-   "description": "Solar Open 2 250B-A15B by Upstage (KR). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Solar Open 2 250B-A15B by Upstage (KR). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -30127,7 +30127,7 @@
    "group": "CohereLabs",
    "name": "tiny-aya-global",
    "version": "4694bd755a1e47bc65376ea9bc8d822d6911f4c1",
-   "description": "Tiny Aya Global by Cohere (CA). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Tiny Aya Global by Cohere (CA). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -30378,7 +30378,7 @@
    "group": "XingChen-AGI",
    "name": "Xing4.1-Preview",
    "version": "0b056837dd19d4348e8d71395b340e7af0236382",
-   "description": "Xing4.1-Preview by China Telecom Artificial Intelligence Technology (Beijing) Co., Ltd. (TeleAI / XingChen AGI) (CN). Comparison: Provider outside Europe: shown for comparison with the same facts, without a tier",
+   "description": "Xing4.1-Preview by China Telecom Artificial Intelligence Technology (Beijing) Co., Ltd. (TeleAI / XingChen AGI) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {

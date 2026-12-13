@@ -232,6 +232,8 @@ def main():
             "cache_layout": layout,
             "teachers": m["teachers"],
             "max_context": max_ctx,
+            # The conditions of tier A and whether the model meets each, as the tier rule read them.
+            "tier_checks": d.criteria(m),
         })
 
     order = list(TIERS)
