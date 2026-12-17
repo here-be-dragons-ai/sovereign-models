@@ -809,7 +809,7 @@ function detail(id) {
     ${why(m)}
     ${allFlags.length ? `<p><b>${esc(t("flagsW"))}:</b> ${allFlags.map(f => `<span class="flag">${esc(label("flag", f))}</span>`).join("")}</p>` : ""}
     <p class="meta">${badge("provider", t("providerRepo") + (m.repo_verified_org ? " ✓ verified" : ""))}${link("https://huggingface.co/" + m.hf_repo, m.hf_repo)}${m.hf_revision ? ` @ ${link(`https://huggingface.co/${m.hf_repo}/tree/${m.hf_revision}`, m.hf_revision.slice(0, 12))} <span class="src">(${esc(t("pinned"))} ${esc(day(m.hf_fetched))})</span>` : ""}<br>
-      ${esc(t("paramsLine", fmt(m.params_b)))} · ${esc(t("ctxWord"))} ${esc(m.context || "?")} · <code>${esc(m.model_type)}</code> · ${esc(m.modalities)}</p>
+      ${esc(t("paramsLine", fmt(m.params_b)))} · ${esc(t("ctxWord"))} ${esc(m.context || "?")}${m.model_type && !m.model_type.startsWith("(") ? ` · <code>${esc(m.model_type)}</code>` : ""} · ${esc(m.modalities)}</p>
     <h3>${esc(t("facts"))}</h3>
     <div class="src legend">${esc(t("issuersLegend"))} ${Object.keys(ISSUER).map(k => badge(k, issuerLabel(k))).join("")}<br>
       ${esc(t("countRule"))} ${esc(t("lastReviewed"))} ${esc(day(m.last_reviewed))}.</div>

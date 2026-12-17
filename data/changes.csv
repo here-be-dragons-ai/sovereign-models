@@ -368,3 +368,8 @@ date,model,field,old,new,reason
 2026-12-08,ergo,mlx_vlm,unsupported,not checked,"mlx-vlm 0.8.3 knows the Ergo model type; the MXFP4 release cannot be load-checked (bf16 and FP8 only)"
 2026-12-17,mistral-5-flash,model,,listed,"Mistral 5 Flash Preview released (2026-12-17): pre-trained from scratch with NVIDIA; custom licence, so tier C"
 2026-12-17,mistral-5-nano,model,,listed,"Mistral 5 Nano Preview released (2026-12-17): pre-trained from scratch with NVIDIA; custom licence, so tier C"
+2026-12-17,mistral-5-flash,params_b,,435.5,"Counted from the safetensors headers (the Hub gives no count for this format); includes vision encoder and MTP layers"
+2026-12-17,mistral-5-flash,context,,1048576,"Read from params.json (Mistral format, no config.json)"
+2026-12-17,mistral-5-nano,params_b,,100.2,"Counted from the safetensors headers (the Hub gives no count for this format); includes vision encoder and MTP layers"
+2026-12-17,mistral-5-nano,context,,1048576,"Read from params.json (Mistral format, no config.json)"
+2026-12-17,mistral-large-4,params_b,,1053.2,"Counted from the safetensors headers (the Hub gives no count for this format); includes vision encoder and MTP layers"
