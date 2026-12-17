@@ -118,7 +118,7 @@ CLUSTERS = {
 }
 # Compute named without a location: the region stays unknown.
 UNLOCATED = {"dgx cloud", "nvidia dgx cloud", "dgx cloud lepton", "lepton", "coreweave", "aws", "azure",
-             "google cloud", "gcp", "oci"}
+             "google cloud", "gcp", "oci", "nvidia dsx ai factory platform", "nvidia dsx"}
 
 
 def _site_key(site):

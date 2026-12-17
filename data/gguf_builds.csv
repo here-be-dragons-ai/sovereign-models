@@ -1307,3 +1307,5 @@ qwen4-35b-a3b,Chungulus/Qwen4-35B-A3B-GGUF,2796,1,2026-12-04
 qwen4-35b-a3b,freriadoc/Qwen4-35B-A3B-Avalon-GGUF,2783,1,2026-12-05
 qwen4-35b-a3b,Shokou1/Looped-Qwen4-35B-A3B-2x-q4,2527,1,2026-12-04
 qwen4-35b-a3b,anik-jha/Qwen4-35B-A3B-16GB-GGUF,2441,9,2026-12-04
+mistral-5-nano,danil-van/NemoChonk-Nano-95B-A7B-MC-GGUF,0,2,2026-12-17
+mistral-5-nano,mrfakename/NemoChonk-Nano-95B-A7B-Preview-GGUF,0,0,2026-12-17

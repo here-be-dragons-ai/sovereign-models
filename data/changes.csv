@@ -366,3 +366,5 @@ date,model,field,old,new,reason
 2026-12-07,flung-8b,model,,listed,"New: FLUNG 8B, Black Forest Labs' first language model (a language flow model, trained from scratch); excluded for its non-commercial licence (CC BY-NC 4.0)"
 2026-12-07,qwen4-35b-a3b,model,,listed,"New comparison model: Qwen4-35B-A3B, the first open Qwen4 release (Apache-2.0)"
 2026-12-08,ergo,mlx_vlm,unsupported,not checked,"mlx-vlm 0.8.3 knows the Ergo model type; the MXFP4 release cannot be load-checked (bf16 and FP8 only)"
+2026-12-17,mistral-5-flash,model,,listed,"Mistral 5 Flash Preview released (2026-12-17): pre-trained from scratch with NVIDIA; custom licence, so tier C"
+2026-12-17,mistral-5-nano,model,,listed,"Mistral 5 Nano Preview released (2026-12-17): pre-trained from scratch with NVIDIA; custom licence, so tier C"
