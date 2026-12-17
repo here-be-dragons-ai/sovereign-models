@@ -116,3 +116,5 @@ flint-v1.1,supported,FlintForCausalLM,,2026-12-03,v1.1.0
 embla-1.1,unsupported,EmblaForCausalLM,architecture not registered in the converter,2026-12-03,v1.1.0
 flung-8b,unsupported,FlungModel,architecture not registered in the converter,2026-12-07,v1.1.1
 qwen4-35b-a3b,supported,Qwen4MoeForConditionalGeneration,,2026-12-07,v1.1.1
+mistral-5-nano,not checked,,no config.json: checkpoint in Mistral format (params.json),2026-12-17,v1.2.0
+mistral-5-flash,not checked,,no config.json: checkpoint in Mistral format (params.json),2026-12-17,v1.2.0

@@ -1453,3 +1453,17 @@ family,qwen4,noncommercial,no,https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/mai
 family,qwen4,use_policy_binding,no,https://huggingface.co/Qwen/Qwen4-35B-A3B,,2026-12-07,claude-opus-5-5
 family,qwen4,inherited_terms,no,https://huggingface.co/Qwen/Qwen4-35B-A3B,,2026-12-07,claude-opus-5-5
 family,qwen4,policy_updatable,no,https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/LICENSE,,2026-12-07,claude-opus-5-5
+family,mistral-5,init_random,yes,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview,Pretrained from scratch with no base model,2026-12-17,claude-opus-5-5
+family,mistral-5,base_model,none,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview,Pretrained from scratch with no base model,2026-12-17,claude-opus-5-5
+family,mistral-5,post_training_only,no,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview,Pretrained from scratch with no base model,2026-12-17,claude-opus-5-5
+family,mistral-5,data_downloadable,not stated,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview,,2026-12-17,claude-opus-5-5
+family,mistral-5,datasets_named,no,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview,,2026-12-17,claude-opus-5-5
+family,mistral-5,data_shares,no,https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview,Pretraining data mix of 91.31% Mistral and 8.69% NVIDIA data,2026-12-17,claude-opus-5-5
+family,mistral-5,pretraining_site,NVIDIA DSX AI Factory Platform,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview,Pretraining ran on the NVIDIA DSX AI Factory Platform,2026-12-17,claude-opus-5-5
+family,mistral-5,licence_text,custom,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/LICENSE.md,This license is a modified version of the MIT license.,2026-12-17,claude-opus-5-5
+family,mistral-5,licence_modified,yes,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/LICENSE.md,operates a Model as a Service business,2026-12-17,claude-opus-5-5
+family,mistral-5,licence_modified,yes,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/LICENSE.md,exceeds 1 billion US dollars,2026-12-17,claude-opus-5-5
+family,mistral-5,noncommercial,no,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview,for commercial and non-commercial use,2026-12-17,claude-opus-5-5
+family,mistral-5,use_policy_binding,no,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/LICENSE.md,,2026-12-17,claude-opus-5-5
+family,mistral-5,inherited_terms,no,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview,Pretrained from scratch with no base model,2026-12-17,claude-opus-5-5
+family,mistral-5,policy_updatable,no,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/LICENSE.md,,2026-12-17,claude-opus-5-5
