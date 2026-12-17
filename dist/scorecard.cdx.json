@@ -2,7 +2,7 @@
  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
  "bomFormat": "CycloneDX",
  "specVersion": "1.6",
- "serialNumber": "urn:uuid:128d5de3-c7c0-5ca1-b000-9d5f354eb054",
+ "serialNumber": "urn:uuid:85850cf6-5be5-5d6a-8ccf-415c0067f482",
  "version": 1,
  "metadata": {
   "timestamp": "2026-12-17T00:00:00Z",
@@ -14649,7 +14649,7 @@
     {
      "type": "distribution",
      "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/tree/6c0166e17ab8a3d504ff1553804abec9fb0993dc",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-17"
     },
     {
      "type": "model-card",
@@ -14832,7 +14832,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-12-01"
+     "value": "2026-12-17"
     },
     {
      "name": "sovereign-models:last_reviewed",

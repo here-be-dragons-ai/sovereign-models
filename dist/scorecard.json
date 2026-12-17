@@ -19194,11 +19194,11 @@
    "ai_act_summary": "no",
    "cop_signatory": "yes",
    "modalities": "text, image",
-   "params_b": "",
-   "context": "",
-   "model_type": "(config: HTTP 404)",
-   "size_4bit_gb": "",
-   "size_8bit_gb": "",
+   "params_b": "435.5",
+   "context": "1048576",
+   "model_type": "",
+   "size_4bit_gb": "245.0",
+   "size_8bit_gb": "462.7",
    "mlx_vlm": "not checked",
    "mlx_vlm_detail": "no config.json: checkpoint in Mistral format (params.json)",
    "mlx_vlm_checked": "2026-12-17 0.8.5",
@@ -19374,7 +19374,7 @@
    "gguf_list": [],
    "cache_layout": null,
    "teachers": [],
-   "max_context": null,
+   "max_context": 1048576,
    "tier_checks": [
     {
      "id": "licence",
@@ -19424,11 +19424,11 @@
    "ai_act_summary": "no",
    "cop_signatory": "yes",
    "modalities": "text, image",
-   "params_b": "",
-   "context": "",
-   "model_type": "(config: HTTP 404)",
-   "size_4bit_gb": "",
-   "size_8bit_gb": "",
+   "params_b": "100.2",
+   "context": "1048576",
+   "model_type": "",
+   "size_4bit_gb": "56.4",
+   "size_8bit_gb": "106.5",
    "mlx_vlm": "not checked",
    "mlx_vlm_detail": "no config.json: checkpoint in Mistral format (params.json)",
    "mlx_vlm_checked": "2026-12-17 0.8.5",
@@ -19627,7 +19627,7 @@
    ],
    "cache_layout": null,
    "teachers": [],
-   "max_context": null,
+   "max_context": 1048576,
    "tier_checks": [
     {
      "id": "licence",
@@ -19677,11 +19677,11 @@
    "ai_act_summary": "yes",
    "cop_signatory": "yes",
    "modalities": "text, image",
-   "params_b": "",
+   "params_b": "1053.2",
    "context": "1048576",
    "model_type": "mistral_large4",
-   "size_4bit_gb": "",
-   "size_8bit_gb": "",
+   "size_4bit_gb": "592.4",
+   "size_8bit_gb": "1119.0",
    "mlx_vlm": "not checked",
    "mlx_vlm_detail": "check failed: HTTPError: HTTP Error 404: Not Found",
    "mlx_vlm_checked": "2026-12-01 0.8.1",
@@ -19715,7 +19715,7 @@
    "notes": "MoE ~1T total / ~52B active incl. embeddings (128 routed experts, 4 active, 1 shared), 1M context, text and image input. Official NVFP4 checkpoint. Not gated.",
    "hf_repo": "mistralai/Mistral-Large-4-1T-A52B",
    "hf_revision": "6c0166e17ab8a3d504ff1553804abec9fb0993dc",
-   "hf_fetched": "2026-12-01",
+   "hf_fetched": "2026-12-17",
    "hf_created": "2026-09-30",
    "last_reviewed": "2026-10-29",
    "provider_notes": "",
@@ -19992,7 +19992,7 @@
      "value": "europe"
     }
    ],
-   "last_changed": "2026-12-01",
+   "last_changed": "2026-12-17",
    "first_listed": "2026-10-29"
   },
   {
@@ -41289,6 +41289,46 @@
  "changes": [
   {
    "date": "2026-12-17",
+   "model": "mistral-large-4",
+   "field": "params_b",
+   "old": "",
+   "new": "1053.2",
+   "reason": "Counted from the safetensors headers (the Hub gives no count for this format); includes vision encoder and MTP layers"
+  },
+  {
+   "date": "2026-12-17",
+   "model": "mistral-5-nano",
+   "field": "context",
+   "old": "",
+   "new": "1048576",
+   "reason": "Read from params.json (Mistral format, no config.json)"
+  },
+  {
+   "date": "2026-12-17",
+   "model": "mistral-5-nano",
+   "field": "params_b",
+   "old": "",
+   "new": "100.2",
+   "reason": "Counted from the safetensors headers (the Hub gives no count for this format); includes vision encoder and MTP layers"
+  },
+  {
+   "date": "2026-12-17",
+   "model": "mistral-5-flash",
+   "field": "context",
+   "old": "",
+   "new": "1048576",
+   "reason": "Read from params.json (Mistral format, no config.json)"
+  },
+  {
+   "date": "2026-12-17",
+   "model": "mistral-5-flash",
+   "field": "params_b",
+   "old": "",
+   "new": "435.5",
+   "reason": "Counted from the safetensors headers (the Hub gives no count for this format); includes vision encoder and MTP layers"
+  },
+  {
+   "date": "2026-12-17",
    "model": "mistral-5-nano",
    "field": "model",
    "old": "",
@@ -42046,46 +42086,6 @@
    "old": "A",
    "new": "B",
    "reason": "Category A now requires training data at least documented (decided 2026-10-30, external review); Velvet discloses only \"publicly available sources\""
-  },
-  {
-   "date": "2026-10-30",
-   "model": "sui-1-24b",
-   "field": "data",
-   "old": "open",
-   "new": "documented",
-   "reason": "Rubric with verified quotes; rules decided 2026-10-30 (post-training keeps the origin; open data across the whole lineage)"
-  },
-  {
-   "date": "2026-10-30",
-   "model": "qwen3.8-27b",
-   "field": "template_check",
-   "old": "suspicious",
-   "new": "needs review",
-   "reason": "Rubric with verified quotes; rules decided 2026-10-30 (post-training keeps the origin; open data across the whole lineage)"
-  },
-  {
-   "date": "2026-10-30",
-   "model": "poro-2-8b",
-   "field": "flags",
-   "old": "acquired non-EU; custom licence; non-European base model",
-   "new": "acquired non-Europe; custom licence; non-European base model",
-   "reason": "Flags reworded: binding use policy, whether it can change and whether a third party issues it; owned outside the EU (2026-10-30)"
-  },
-  {
-   "date": "2026-10-30",
-   "model": "poro-2-8b",
-   "field": "control",
-   "old": "acquired-non-eu",
-   "new": "acquired-non-europe",
-   "reason": "Control values renamed: owner in Europe outside the EU/EEA is acquired-europe and does not cap the category (decided 2026-10-30); -non-eu became -non-europe"
-  },
-  {
-   "date": "2026-10-30",
-   "model": "phi-4-reasoning-vision-15b",
-   "field": "origin",
-   "old": "continued-own",
-   "new": "scratch",
-   "reason": "Rubric with verified quotes; rules decided 2026-10-30 (post-training keeps the origin; open data across the whole lineage)"
   }
  ]
 }

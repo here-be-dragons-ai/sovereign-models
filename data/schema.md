@@ -193,7 +193,11 @@ personal account), in that order; ties by downloads or bits.
   fields the memory estimate needs: layers, KV heads, head dims, layer types, the number of KV
   caches per layer type where layers share them (`kv_stores`), sliding window, MLA, Mamba and
   xLSTM dimensions). `revision` is the full commit id the repo had on the day in
-  `fetched`; `config.json` and the model card are read at exactly that commit.
+  `fetched`; `config.json` and the model card are read at exactly that commit. Where the Hub
+  gives no parameter count, it is counted from the safetensors headers (packed 4-bit weights
+  count twice, scale tensors not at all), like the Hub's count over every tensor in the files,
+  including a vision encoder and MTP layers. A repo in Mistral's own format has `params.json`
+  instead of `config.json`: the context comes from there, and `model_type` stays empty.
 - `hf_namespaces.csv` (`scripts/classify_namespaces.py`): whether each cited Hub namespace is an
   organisation or a user, and whether the Hub has verified it. `fullname` is the display name of
   an organisation; it stays empty for personal accounts.
