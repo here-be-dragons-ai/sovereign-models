@@ -1,0 +1,58 @@
+--- original/default
++++ build/default
+@@ -1,26 +1,22 @@
+ {#- SYNTH 3B release template. Matches the fine-tune text exactly: tools as a JSON list in the system turn,
+     "{reasoning strength: X}" after each user message, calls as <tool_call> blocks, tool results in a user turn.
+-    Strengths low / medium / high; every generation prompt opens <think>, so reasoning parsers (vLLM qwen3) can split
+-    trace and answer. Default "low" with tools and "medium" without; a requested "none" is treated as "low".
++    Strength defaults to "none" with tools (no <think>, as the tool data was trained) and "medium" without.
+     Override, strongest first: a tag in the last user message; the variable reasoning_strength (API
+     chat_template_kwargs, LM Studio model setting); a "{reasoning strength: X}" tag in the system prompt (removed there). -#}
+ {{- bos_token -}}
+-{%- set levels = ["low", "medium", "high"] -%}
++{%- set levels = ["none", "low", "medium", "high"] -%}
+ {%- set sys_text = messages[0].content if messages[0].role == "system" else "" -%}
+ {%- set sys_strength = "" -%}
+ {%- if "{reasoning strength: " in sys_text -%}
+     {%- set sys_strength = sys_text.split("{reasoning strength: ")[1].split("}")[0] | trim -%}
+     {%- set sys_text = (sys_text.split("{reasoning strength: ")[0] + sys_text.split("{reasoning strength: ")[1].split("}", 1)[1]) | trim -%}
+ {%- endif -%}
+-{%- set req = (reasoning_strength | trim | lower) if reasoning_strength is defined else "" -%}
+-{%- set req = "low" if req == "none" else req -%}
+-{%- set sys_strength = "low" if sys_strength == "none" else sys_strength -%}
+-{%- if req in levels -%}
+-    {%- set strength = req -%}
++{%- if reasoning_strength is defined and reasoning_strength | trim | lower in levels -%}
++    {%- set strength = reasoning_strength | trim | lower -%}
+ {%- elif sys_strength in levels -%}
+     {%- set strength = sys_strength -%}
+ {%- else -%}
+-    {%- set strength = "low" if tools else "medium" -%}
++    {%- set strength = "none" if tools else "medium" -%}
+ {%- endif -%}
+ {%- set default_system = "You are a helpful assistant with access to the following functions. Use them if required." -%}
+ {%- if tools -%}
+@@ -39,7 +35,7 @@
+     {%- set prev_role = messages[loop.index0 - 1].role if loop.index0 > 0 else "" -%}
+     {%- set next_role = messages[loop.index0 + 1].role if loop.index0 + 1 < messages | length else "" -%}
+     {%- if m.role == "user" -%}
+-        {{- "<|im_start|>user\n" + m.content.replace("{reasoning strength: none}", "{reasoning strength: low}") -}}
++        {{- "<|im_start|>user\n" + m.content -}}
+         {%- if "{reasoning strength:" not in m.content -%}
+             {{- "\n\n{reasoning strength: " + strength + "}" -}}
+         {%- endif -%}
+@@ -67,5 +63,13 @@
+     {%- endif -%}
+ {%- endfor -%}
+ {%- if add_generation_prompt -%}
+-    {{- "<|im_start|>assistant\n<think>\n" -}}
++    {#- a strength written into the last user message wins over the default -#}
++    {%- set ns = namespace(gen=strength) -%}
++    {%- for m in messages -%}
++        {%- if m.role == "user" -%}
++            {%- set ns.gen = "none" if "{reasoning strength: none}" in m.content else (strength if "{reasoning strength:" not in m.content else "tagged") -%}
++        {%- endif -%}
++    {%- endfor -%}
++    {{- "<|im_start|>assistant\n" -}}
++    {%- if ns.gen != "none" -%}{{- "<think>\n" -}}{%- endif -%}
+ {%- endif -%}

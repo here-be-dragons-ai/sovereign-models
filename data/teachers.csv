@@ -163,7 +163,6 @@ amalia-0626,judge,Qwen3Guard,foreign,classifying EuroBlocks prompts to select sa
 amalia-0626,judge,Deita Quality Scorer,foreign,filtering synthetic SFT entries below score 5
 fastwebmiia,posttraining,Phi 3.5 (Microsoft),foreign,"synthetic examples for fine-tuning, under 1% of the training data"
 muse-spark,posttraining,Unnamed generative AI models,unknown,"synthetic ideal responses, golden training datasets and image captions (AI Act summary 2.5)"
-muse-glimmer,pretraining,Muse Spark,own,"distillation teacher (""distilled from Muse Spark""; stage not stated)"
 mistral-large-4,posttraining,Internal Mistral models,own,synthetic training data (AI Act summary 2.5; stage not stated)
 mistral-large-4,posttraining,Unnamed third-party models,unknown,synthetic datasets from third-party providers (AI Act summary 2.5)
 comet,midtraining,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B,foreign,"healing after compression: writes the training responses (text, agentic trajectories, images, video) for token-level distillation"
@@ -193,7 +192,6 @@ nemotron-3.5,judge,Kimi K3 and K3 V5,foreign,verification and filtering of arXiv
 nemotron-3.5,judge,Qwen3-235B-A22B-Instruct-2507-FP8,foreign,reward judging of arXiv science RL data
 nemotron-3.5,judge,Super 3.5 r14,own,difficulty profiling of arXiv science RL data
 longcat-2.5,posttraining,"LongCat-2.5 domain experts (agent, reasoning, interaction)",own,multi-teacher on-policy distillation (MOPD) into the final model
-ling-3.1-flash,posttraining,Ling-2.6 series models,own,"synthetic data (instruction following, reasoning, coding, writing, knowledge); stage not specified in AI Act summary"
 olala-v1.0-mini,pretraining,Unnamed models (via Nemotron-CC v2 synthetic subsets),unknown,"1,388.1B tokens of synthetic English text (QA pairs, rewrites, knowledge extraction, distillation) in the pre-training mix"
 olala-v1.0-mini,midtraining,Gemma-4-26B-A4B,foreign,Active Reading study notes over Wikipedia in 29 languages; per the report also rewriting and judging the program-verified math problems (annealing)
 olala-v1.0-mini,midtraining,Gemma-4-31B,foreign,"rewriting and judging Math-Enrich-Multilingual and Active Reading over ProofWiki, per the dataset cards (the report names Gemma-4-26B-A4B for the math rewriting)"
@@ -255,3 +253,20 @@ ergo,posttraining,"Amazon Nova 2 Lite, Amazon Nova Premier",own,synthetic traini
 ergo,posttraining,Unnamed third-party models,unknown,synthetic or augmented training data (AI Act summary 2.5; not named)
 embla-1,posttraining,Unnamed open model (Embla 1.1 environments),unknown,"generated tool schemas, SQLite worlds, tasks and verifiers of 68 synthetic RL environments for Embla 1.1"
 flung,judge,Qwen3.5-122B-A10B,foreign,rates chat completions for the DPO pairs and judges general chat and instruction following in RL
+minervae,midtraining,Qwen3.5-35B-A3B,foreign,"reading-comprehension QA generated from Italian Wikipedia (WIKI-TO-RCQA-ITALIAN, 3.6B tokens, Stage III annealing)"
+minervae,midtraining,TranslateGemma-27B,foreign,"translating five English math sets of the Dolma 3 Dolmino mixture into Italian (about 2B tokens, Stage III)"
+minervae,posttraining,"Qwen3.5-35B-A3B, Qwen3.5-0.8B",foreign,preferred and rejected answers of the code and math pairs of DROMEDARIO 3-DPO
+minervae,posttraining,"Claude 3 Opus, GPT-3.5 Turbo",foreign,preferred and rejected answers of the third-party EVOL-DPO-ita pairs used for DPO
+minervae,judge,ArmoRM,foreign,ranking answers of the SFT model to build the other DROMEDARIO 3-DPO pairs
+bienenelfe-mini,pretraining,Gemma-4-26B-A4B,foreign,"synthetic data (AI Act summary 2.5); for Bienenelfe 1, whose data Bienenelfe Mini reuses, rephrasing English Common Crawl"
+bienenelfe-mini,pretraining,Mistral-NeMo-12B,european,"synthetic data (AI Act summary 2.5); for Bienenelfe 1, rephrasing German web data"
+bienenelfe-mini,posttraining,"GLM-5.2, GLM-5.3, GLM-5.3-Flash, Qwen3.8-27B",foreign,synthetic training data (AI Act summary 2.5; stage not stated)
+bienenelfe-mini,posttraining,Gemma-4-31B-it,foreign,synthetic training data (AI Act summary 2.5; stage and purpose not stated)
+bienenelfe-mini,posttraining,"Kimi-K2.6, DeepSeek-V4.1-Flash",foreign,synthetic training data (AI Act summary 2.5; stage and purpose not stated)
+bienenelfe-mini,posttraining,"DeepSeek-V4.1-Flash-Abliterated, Qwen3.8-27B-Uncensored-Heretic",foreign,abliterated community variants: examples of harmful requests that the model is trained to refuse
+bienenelfe-mini,posttraining,Bienenelfe 1.1,own,on-policy distillation teacher in the rl-opd revisions
+bienenelfe-mini,judge,Qwen3-32B,foreign,"listed in the AI Act summary (2.5); for Bienenelfe 1, annotations for the pre-training quality classifiers"
+medibaguette,pretraining,TranslateGemma 12B,foreign,"translating MIRIAD question-answer pairs into French, German and Dutch"
+medibaguette,pretraining,Gemma 3 models,foreign,generating or translating part of the medical SYNTH mix (models not named individually)
+medibaguette,posttraining,Gemma-4-31B-it,foreign,writing the round-2 RL conversations and their rubrics
+medibaguette,judge,Gemma-4-31B-it,foreign,rubric reward judge in RL round 2

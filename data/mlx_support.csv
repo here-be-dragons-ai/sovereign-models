@@ -6,12 +6,13 @@ apertus-1.5-70b,unsupported,apertus1p5,not in the release; port open as Blaizzy/
 apertus-1.5-8b,unsupported,apertus1p5,not in the release; port open as Blaizzy/mlx-vlm#1847,2026-12-01,0.8.1
 bggpt-gemma-3-27b-it,loads,gemma3,,2026-12-01,0.8.1
 bielik-11b-v3.2,not checked,,config.json: HTTP 403 (gated?),2026-12-01,0.8.1
+bienenelfe-mini,unsupported,bienenelfe1,model type not in mlx-vlm,2026-12-19,0.8.5
 borealis2-26b,loads,gemma4,,2026-12-01,0.8.1
 comet-60b,loads,nemotron_h_omni,,2026-12-01,0.8.1
 command-a-plus,fails,cohere2_vision,model init: ValueError: hidden_size must be divisible by num_heads (got `hidden_size`: 4096 and `num_heads`: 128).,2026-12-01,0.8.1
 cvetka-r1-27b,loads,qwen3_5,,2026-12-01,0.8.1
 deepseek-v4-pro-0813,not checked,deepseek_v4,quantized tensors (scales) the check does not handle,2026-12-01,0.8.1
-deepseek-v4.1-flash,loads,deepseek_v41,"FP8 release, scales not checked",2026-12-01,0.8.1
+deepseek-v4.1-flash,loads,deepseek_v41,"FP8 release, scales not checked",2026-12-19,0.8.5
 devstral-small-2,loads,mistral3,"FP8 release, scales not checked",2026-12-01,0.8.1
 dfm-mimir-1.8,loads,hrm_text,,2026-12-01,0.8.1
 domyn-edge-sft,unsupported,domynedge,model type not in mlx-vlm,2026-12-01,0.8.1
@@ -59,7 +60,7 @@ kolibri-1.1,unsupported,kolibri1_1,model type not in mlx-vlm,2026-12-03,0.8.1
 lara-mini-base,not checked,,config.json: HTTP 403 (gated?),2026-12-01,0.8.1
 latxa-3-122b-a10b,loads,qwen3_5_moe,,2026-12-01,0.8.1
 latxa-3.1-70b-v2,loads,llama,,2026-12-01,0.8.1
-ling-3.1-flash-1019,loads,bailing_hybrid,"FP8 release, scales not checked",2026-12-01,0.8.1
+ling-3.2-flash,unsupported,bailing_moe_v3_vl,model type not in mlx-vlm,2026-12-19,0.8.5
 llama-3.1-estllm-70b-instruct-1126,loads,llama,,2026-12-03,0.8.1
 llama-krikri-8b-instruct-v1.5,loads,llama,,2026-12-01,0.8.1
 llama-pllum-70b-chat-2512,loads,llama,,2026-12-01,0.8.1
@@ -71,7 +72,9 @@ luciole-23b,loads,nemotron,,2026-12-01,0.8.1
 luciole-23b-thinking,loads,nemotron,,2026-12-01,0.8.1
 luciole-8b,loads,nemotron_h,,2026-12-01,0.8.1
 magistral-small-2509,loads,mistral3,,2026-12-01,0.8.1
+medibaguette-2b-chat,unsupported,qwen3_5_engram,model type not in mlx-vlm,2026-12-19,0.8.5
 minerva-7b,loads,mistral,,2026-12-01,0.8.1
+minervae-20b-a3b,fails,gpt_oss,"72 missing, e.g. language_model.model.layers.0.mlp.experts.gate_proj.weight; 72 unexpected, e.g. language_model.model.layers.0.mlp.experts.down_proj",2026-12-19,0.8.5
 minimax-m3.1-flash,not checked,minimax_m3_vl,mxfp8 release: the load check covers bf16 and FP8 weights only,2026-12-01,0.8.1
 ministral-3-14b,loads,mistral3,"FP8 release, scales not checked",2026-12-01,0.8.1
 ministral-3-3b,loads,mistral3,"FP8 release, scales not checked",2026-12-01,0.8.1
@@ -82,7 +85,7 @@ mistral-large-4,not checked,,check failed: HTTPError: HTTP Error 404: Not Found,
 mistral-small-3.2,loads,mistral3,,2026-12-01,0.8.1
 mistral-small-4,loads,mistral3,"FP8 release, scales not checked",2026-12-01,0.8.1
 munin-2.0,loads,nemotron_h,,2026-12-01,0.8.1
-muse-glimmer-30b,loads,muse_glimmer,,2026-12-01,0.8.1
+muse-glimmer-1.5-30b,loads,muse_glimmer,,2026-12-19,0.8.5
 muse-spark-open,not checked,,config.json: HTTP 403 (gated?),2026-12-01,0.8.1
 nemotron-3.5-lightning-30b,loads,nemotron_h,,2026-12-01,0.8.1
 nemotron-3.5-super-vl-120b,loads,nemotron_h_omni,,2026-12-01,0.8.1
@@ -109,6 +112,7 @@ sarvam-105b-1711,unsupported,sarvam_mla,model type not in mlx-vlm,2026-12-01,0.8
 sarvam-30b,unsupported,sarvam_moe,model type not in mlx-vlm,2026-12-01,0.8.1
 solar-open2-250b,unsupported,solar_open2,model type not in mlx-vlm,2026-12-01,0.8.1
 sui-1-24b,loads,mistral3,,2026-12-01,0.8.1
+testo-3b,loads,qwen3_5_text,,2026-12-19,0.8.5
 teuken-7b-instruct-0.6,loads,llama,,2026-12-01,0.8.1
 tildeopen-30b,loads,llama,,2026-12-01,0.8.1
 tiny-aya-global,not checked,,config.json: HTTP 403 (gated?),2026-12-01,0.8.1
