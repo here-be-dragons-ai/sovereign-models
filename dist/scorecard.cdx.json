@@ -2,10 +2,10 @@
  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
  "bomFormat": "CycloneDX",
  "specVersion": "1.6",
- "serialNumber": "urn:uuid:85850cf6-5be5-5d6a-8ccf-415c0067f482",
+ "serialNumber": "urn:uuid:dfb668c7-ca3e-56c2-8e36-3a4423cd5656",
  "version": 1,
  "metadata": {
-  "timestamp": "2026-12-17T00:00:00Z",
+  "timestamp": "2026-12-19T00:00:00Z",
   "component": {
    "type": "data",
    "bom-ref": "sovereign-models-scorecard",
@@ -19,7 +19,7 @@
     ]
    },
    "name": "sovereign-models-scorecard",
-   "version": "2026-12-17",
+   "version": "2026-12-19",
    "description": "Open-weight language models rated on sovereignty from a European point of view: provider and control, origin of the weights, licence, training data and compute. Tiers are computed by rules; every fact has a source.",
    "licenses": [
     {
@@ -3743,6 +3743,271 @@
   },
   {
    "type": "machine-learning-model",
+   "bom-ref": "model:minervae-20b-a3b",
+   "supplier": {
+    "name": "Sapienza NLP",
+    "address": {
+     "country": "IT"
+    }
+   },
+   "manufacturer": {
+    "name": "Sapienza NLP",
+    "address": {
+     "country": "IT"
+    }
+   },
+   "group": "sapienzanlp",
+   "name": "MinervaE-20B-A3B-Instruct",
+   "version": "150ee985b5de669b5aa9676808d27db27abdaf8d",
+   "description": "MinervaE 20B-A3B Instruct by Sapienza NLP (IT). Tier A: European provider, independent, own weights, open licence, training data at least documented, and open training data or training in Europe",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/sapienzanlp/MinervaE-20B-A3B-Instruct@150ee985b5de669b5aa9676808d27db27abdaf8d",
+   "pedigree": {
+    "notes": "Origin of the weights: scratch"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct/tree/150ee985b5de669b5aa9676808d27db27abdaf8d",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-19"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct/blob/150ee985b5de669b5aa9676808d27db27abdaf8d/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: not listed (2026-10-07) [issuer: official; checked: yes; scope: provider; retrieved: 2026-10-08; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct",
+     "comment": "provider_id: Developed by: SapienzaNLP & Babelscape; published in the sapienzanlp organisation [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054329/https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://minerva-ai.org/en/docs/tech-page",
+     "comment": "origin: \"MinervaE is trained from scratch, not adapted from an English model\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054418/https://minerva-ai.org/en/docs/tech-page]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct",
+     "comment": "license_class: License: Apache License 2.0; no use policy [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054329/https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct",
+     "comment": "terms_can_change: plain Apache 2.0; no use policy, no update clause [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054329/https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Base",
+     "comment": "data: sources per stage and shares of processed tokens per stage and language group; 'open weights + open data + full training documentation' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054243/https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Base]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://minerva-ai.org/en/docs/tech-page",
+     "comment": "data: \"uses only open data and is released with its weights, data and recipe\"; the theses collection is not released [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054418/https://minerva-ai.org/en/docs/tech-page]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Base",
+     "comment": "compute: \"512 NVIDIA A100 64GB (128 nodes, CINECA's Leonardo)\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054243/https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Base]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://minerva-ai.org/en/docs/tech-page",
+     "comment": "compute: \"Pretraining was a single end-to-end run on the Leonardo CINECA supercomputer\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054418/https://minerva-ai.org/en/docs/tech-page]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Base",
+     "comment": "training_hardware: 512 NVIDIA A100 64GB [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054243/https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Base]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://minerva-ai.org/en/docs/tech-page",
+     "comment": "ai_act_summary: not stated (no AI Act training summary on the cards or the tech page, 2026-12-19) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054418/https://minerva-ai.org/en/docs/tech-page]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://minerva-ai.org/en/docs/tech-page",
+     "comment": "teacher_status: generators of synthetic, translated and preference data named on the base card and the tech page [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054418/https://minerva-ai.org/en/docs/tech-page]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://minerva-ai.org/en/docs/tech-page",
+     "comment": "recipe: weights, data and recipe released; trained with the public Megatron-Bridge framework; no intermediate checkpoints [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054418/https://minerva-ai.org/en/docs/tech-page]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct",
+     "comment": "languages: Italian and English as pivot languages plus the other 22 official EU languages [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054329/https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Base",
+     "comment": "teacher:Qwen3.5-35B-A3B: \"reading-comprehension QA generated from Italian Wikipedia with Qwen3.5-35B-A3B\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054243/https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Base]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Base",
+     "comment": "teacher:TranslateGemma-27B: math sets \"translated into Italian with TranslateGemma-27B\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054243/https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Base]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://minerva-ai.org/en/docs/tech-page",
+     "comment": "teacher:Qwen3.5-35B-A3B, Qwen3.5-0.8B: \"Code and math: Qwen3.5-35B-A3B preferred, Qwen3.5-0.8B rejected\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054418/https://minerva-ai.org/en/docs/tech-page]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://minerva-ai.org/en/docs/tech-page",
+     "comment": "teacher:Claude 3 Opus, GPT-3.5 Turbo: EVOL-DPO-ita: \"preferred answers from Claude 3 Opus, rejected from GPT-3.5 Turbo\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054418/https://minerva-ai.org/en/docs/tech-page]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://minerva-ai.org/en/docs/tech-page",
+     "comment": "teacher:ArmoRM: answers of the SFT model \"ranked by ArmoRM\" for the other DROMEDARIO 3-DPO pairs [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054418/https://minerva-ai.org/en/docs/tech-page]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "modelArchitecture": "gpt_oss"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "A"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "minervae-20b-a3b"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "MinervaE 20B-A3B Instruct"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "MinervaE"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "Sapienza NLP"
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "IT"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "eu"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "independent"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "scratch"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "osi"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "apache-2.0"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "open"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "eu"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "code+data"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "foreign"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "nvidia"
+    },
+    {
+     "name": "sovereign-models:languages",
+     "value": "it;en;bg;hr;cs;da;nl;et;fi;fr;de;el;hu;ga;lv;lt;mt;pl;pt;ro;sk;sl;es;sv"
+    },
+    {
+     "name": "sovereign-models:eu_languages",
+     "value": "24"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-19"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-19"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Qwen3.5-35B-A3B (midtraining, foreign): reading-comprehension QA generated from Italian Wikipedia (WIKI-TO-RCQA-ITALIAN, 3.6B tokens, Stage III annealing)"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "TranslateGemma-27B (midtraining, foreign): translating five English math sets of the Dolma 3 Dolmino mixture into Italian (about 2B tokens, Stage III)"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Qwen3.5-35B-A3B, Qwen3.5-0.8B (posttraining, foreign): preferred and rejected answers of the code and math pairs of DROMEDARIO 3-DPO"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Claude 3 Opus, GPT-3.5 Turbo (posttraining, foreign): preferred and rejected answers of the third-party EVOL-DPO-ita pairs used for DPO"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "ArmoRM (judge, foreign): ranking answers of the SFT model to build the other DROMEDARIO 3-DPO pairs"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
    "bom-ref": "model:oellm-9b-256k-sft",
    "supplier": {
     "name": "OpenEuroLLM consortium (coordinated by Charles University; co-led by AMD Silo AI)",
@@ -6037,6 +6302,311 @@
   },
   {
    "type": "machine-learning-model",
+   "bom-ref": "model:bienenelfe-mini",
+   "supplier": {
+    "name": "Aleph Alpha",
+    "address": {
+     "country": "DE"
+    }
+   },
+   "manufacturer": {
+    "name": "Aleph Alpha",
+    "address": {
+     "country": "DE"
+    }
+   },
+   "group": "Aleph-Alpha",
+   "name": "Bienenelfe-Mini",
+   "version": "4c0e8a1dcd3dbdf94ae16ec5eebb3cd19d9fc1d5",
+   "description": "Bienenelfe Mini by Aleph Alpha (DE). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/Aleph-Alpha/Bienenelfe-Mini@4c0e8a1dcd3dbdf94ae16ec5eebb3cd19d9fc1d5",
+   "pedigree": {
+    "notes": "Origin of the weights: scratch"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/tree/4c0e8a1dcd3dbdf94ae16ec5eebb3cd19d9fc1d5",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-19"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/4c0e8a1dcd3dbdf94ae16ec5eebb3cd19d9fc1d5/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://siliconangle.com/2026/09/16/cohere-and-aleph-alpha-agree-to-merge-in-reported-20b-deal/",
+     "comment": "control: definitive merger agreement 2026-09-16 [issuer: press; checked: yes; scope: provider; retrieved: 2026-10-08; snapshot: https://web.archive.org/web/20261008131234/https://siliconangle.com/2026/09/16/cohere-and-aleph-alpha-agree-to-merge-in-reported-20b-deal/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: Aleph Alpha listed (2026-10-07) [issuer: official; checked: yes; scope: provider; retrieved: 2026-10-08; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+     "comment": "provider_id: Model provider: Aleph Alpha GmbH [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053302/https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+     "comment": "origin: \"Bienenelfe-Mini was trained from scratch and does not continue from a Bienenelfe checkpoint\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053302/https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf",
+     "comment": "origin: Model dependencies: None [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053053/https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/main/LICENSE",
+     "comment": "license_class: Apache License 2.0; the card: no acceptable use policy [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053354/https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/main/LICENSE]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+     "comment": "terms_can_change: \"we do not impose conditions in addition to the license\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053302/https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf",
+     "comment": "data: large public datasets named (Common Crawl, Nemotron-CC v2 and v2.1, HPLT 3.0, FinePDFs, ...), not used as is; 62.5% English, 23.9% German, 13.6% code [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053053/https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+     "comment": "data: uses the training data, synthetic data and curation pipeline of Bienenelfe 1; no new pre-training data [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053302/https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://aleph-alpha.com/downloads/bienenelfe_mini_-_tech_report.pdf",
+     "comment": "compute: \"They are built in Germany, trained in Germany and Finland\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261215112804/https://aleph-alpha.com/downloads/bienenelfe_mini_-_tech_report.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+     "comment": "training_hardware: pre-training on 128, then 256 B200 GPUs [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053302/https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf",
+     "comment": "ai_act_summary: Public Summary of Training Content, version 1.3.2, last update 2026-12-12, versioned model name Bienenelfe-Mini; linked from the card [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053053/https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf",
+     "comment": "teacher_status: section 2.5 lists the models used to generate synthetic data [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053053/https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+     "comment": "recipe: the licence covers only the weights and configuration files, not code, architecture or training methods; intermediate checkpoints released [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053302/https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+     "comment": "languages: Languages: German, English [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053302/https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf",
+     "comment": "teacher:Gemma-4-26B-A4B: AI Act summary 2.5 [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053053/https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf",
+     "comment": "teacher:Mistral-NeMo-12B: AI Act summary 2.5 (Mistral-Nemo-12B) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053053/https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf",
+     "comment": "teacher:Gemma-4-31B-it: AI Act summary 2.5 (Gemma4 31B it) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053053/https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf",
+     "comment": "teacher:GLM-5.2, GLM-5.3, GLM-5.3-Flash, Qwen3.8-27B: AI Act summary 2.5 [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053053/https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf",
+     "comment": "teacher:Kimi-K2.6, DeepSeek-V4.1-Flash: AI Act summary 2.5 [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053053/https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf",
+     "comment": "teacher:DeepSeek-V4.1-Flash-Abliterated, Qwen3.8-27B-Uncensored-Heretic: \"The abliterated models were used to generate examples of harmful requests\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053053/https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf",
+     "comment": "teacher:Qwen3-32B: AI Act summary 2.5 [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053053/https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+     "comment": "teacher:Bienenelfe 1.1: on-policy distillation \"with the frozen Bienenelfe 1.1 checkpoint as the teacher\" (rl-opd revisions) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053302/https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "modelArchitecture": "bienenelfe1"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "B"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "bienenelfe-mini"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "Bienenelfe Mini"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "Bienenelfe Mini"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "Aleph Alpha"
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "DE"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "eu"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "merger-pending-non-europe"
+    },
+    {
+     "name": "sovereign-models:majority_owner",
+     "value": "Cohere (CA), merger pending"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "scratch"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "osi"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "apache-2.0"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "documented"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "eu"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "yes"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "yes"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "weights"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "foreign"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "nvidia"
+    },
+    {
+     "name": "sovereign-models:languages",
+     "value": "de;en"
+    },
+    {
+     "name": "sovereign-models:eu_languages",
+     "value": "2"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-19"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-19"
+    },
+    {
+     "name": "sovereign-models:flag",
+     "value": "merger pending non-Europe"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Gemma-4-26B-A4B (pretraining, foreign): synthetic data (AI Act summary 2.5); for Bienenelfe 1, whose data Bienenelfe Mini reuses, rephrasing English Common Crawl"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Mistral-NeMo-12B (pretraining, european): synthetic data (AI Act summary 2.5); for Bienenelfe 1, rephrasing German web data"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "GLM-5.2, GLM-5.3, GLM-5.3-Flash, Qwen3.8-27B (posttraining, foreign): synthetic training data (AI Act summary 2.5; stage not stated)"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Gemma-4-31B-it (posttraining, foreign): synthetic training data (AI Act summary 2.5; stage and purpose not stated)"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Kimi-K2.6, DeepSeek-V4.1-Flash (posttraining, foreign): synthetic training data (AI Act summary 2.5; stage and purpose not stated)"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "DeepSeek-V4.1-Flash-Abliterated, Qwen3.8-27B-Uncensored-Heretic (posttraining, foreign): abliterated community variants: examples of harmful requests that the model is trained to refuse"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Bienenelfe 1.1 (posttraining, own): on-policy distillation teacher in the rl-opd revisions"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Qwen3-32B (judge, foreign): listed in the AI Act summary (2.5); for Bienenelfe 1, annotations for the pre-training quality classifiers"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
    "bom-ref": "model:devstral-small-2",
    "supplier": {
     "name": "Mistral AI",
@@ -7539,6 +8109,257 @@
     {
      "name": "sovereign-models:teacher",
      "value": "Mistral Large 2 (judge, own): difficulty filtering of RL math problems"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "model:medibaguette-2b-chat",
+   "supplier": {
+    "name": "Pleias",
+    "address": {
+     "country": "FR"
+    }
+   },
+   "manufacturer": {
+    "name": "Pleias",
+    "address": {
+     "country": "FR"
+    }
+   },
+   "group": "PleIAs",
+   "name": "medibaguette-2b-chat",
+   "version": "bffd4e3da90b14d8d3a74653511cafcc689ff12b",
+   "description": "medibaguette 2B chat by Pleias (FR). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/PleIAs/medibaguette-2b-chat@bffd4e3da90b14d8d3a74653511cafcc689ff12b",
+   "pedigree": {
+    "notes": "Origin of the weights: scratch"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/PleIAs/medibaguette-2b-chat/tree/bffd4e3da90b14d8d3a74653511cafcc689ff12b",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-19"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/PleIAs/medibaguette-2b-chat/blob/bffd4e3da90b14d8d3a74653511cafcc689ff12b/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: Pleias listed (2026-10-07) [issuer: official; checked: yes; scope: provider; retrieved: 2026-10-08; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/medibaguette-2b-chat",
+     "comment": "provider_id: \"Made by François Remy, Yannick Detrois and Pieter Delobelle (Pleias)\"; published in the PleIAs organisation [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053527/https://huggingface.co/PleIAs/medibaguette-2b-chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/medibaguette-2b-base",
+     "comment": "origin: \"pretrained from scratch on 92B tokens at the NVIDIA Open Model Codefest\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053441/https://huggingface.co/PleIAs/medibaguette-2b-base]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/medibaguette-2b-chat",
+     "comment": "license_class: weights under Apache-2.0; Gemma Terms of Use apply to the generated training data, not to the model [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053527/https://huggingface.co/PleIAs/medibaguette-2b-chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/medibaguette-2b-chat",
+     "comment": "terms_can_change: plain Apache 2.0 [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053527/https://huggingface.co/PleIAs/medibaguette-2b-chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/medibaguette-2b-chat",
+     "comment": "data: the medical SYNTH mix with shares of the rows per source; RL prompts described [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053527/https://huggingface.co/PleIAs/medibaguette-2b-chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/datasets/PleIAs/medical-synth-combined-dataset",
+     "comment": "data: the pre-training mix published as a dataset [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053809/https://huggingface.co/datasets/PleIAs/medical-synth-combined-dataset]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/medibaguette-2b-chat",
+     "comment": "compute: not stated; \"on up to 8 NVIDIA B300 GPUs\" at the NVIDIA Open Model Codefest [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053527/https://huggingface.co/PleIAs/medibaguette-2b-chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://blogs.nvidia.com/blog/european-public-sector-open-models/",
+     "comment": "compute: \"Deutsche Telekom and T-Systems have provided the compute infrastructure for teams to train and deploy large language models\"; no site [issuer: community; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053211/https://blogs.nvidia.com/blog/european-public-sector-open-models/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/medibaguette-2b-chat",
+     "comment": "training_hardware: up to 8 NVIDIA B300 GPUs [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053527/https://huggingface.co/PleIAs/medibaguette-2b-chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/medibaguette-2b-chat",
+     "comment": "ai_act_summary: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053527/https://huggingface.co/PleIAs/medibaguette-2b-chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/medibaguette-2b-chat",
+     "comment": "teacher_status: TranslateGemma 12B, Gemma 3 models and Gemma 4 31B named [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053527/https://huggingface.co/PleIAs/medibaguette-2b-chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/medibaguette-2b-chat",
+     "comment": "recipe: model code (megatron-engram plug-in) and the pre-training data mix released; no intermediate checkpoints [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053527/https://huggingface.co/PleIAs/medibaguette-2b-chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/medibaguette-2b-chat",
+     "comment": "languages: by rows 80% English, 6.7% German, 6.7% Dutch, 5.8% French, 0.6% Italian [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053527/https://huggingface.co/PleIAs/medibaguette-2b-chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/medibaguette-2b-chat",
+     "comment": "teacher:TranslateGemma 12B: MIRIAD question-answer pairs \"translated with TranslateGemma 12B\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053527/https://huggingface.co/PleIAs/medibaguette-2b-chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/medibaguette-2b-chat",
+     "comment": "teacher:Gemma 3 models: \"Part of it was generated or translated with Gemma 3 models\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053527/https://huggingface.co/PleIAs/medibaguette-2b-chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/medibaguette-2b-chat",
+     "comment": "teacher:Gemma-4-31B-it: \"google/gemma-4-31B-it wrote the round-2 conversations and their rubrics\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053527/https://huggingface.co/PleIAs/medibaguette-2b-chat]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "modelArchitecture": "qwen3_5_engram"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "B"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "medibaguette-2b-chat"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "medibaguette 2B chat"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "medibaguette"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "Pleias"
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "FR"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "eu"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "independent"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "scratch"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "osi"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "apache-2.0"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "documented"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "yes"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "code+data"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "foreign"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "nvidia"
+    },
+    {
+     "name": "sovereign-models:languages",
+     "value": "en;de;nl;fr;it"
+    },
+    {
+     "name": "sovereign-models:eu_languages",
+     "value": "5"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-19"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-19"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "TranslateGemma 12B (pretraining, foreign): translating MIRIAD question-answer pairs into French, German and Dutch"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Gemma 3 models (pretraining, foreign): generating or translating part of the medical SYNTH mix (models not named individually)"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Gemma-4-31B-it (posttraining, foreign): writing the round-2 RL conversations and their rubrics"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Gemma-4-31B-it (judge, foreign): rubric reward judge in RL round 2"
     }
    ]
   },
@@ -9219,6 +10040,221 @@
     {
      "name": "sovereign-models:teacher",
      "value": "Unnamed frontier closed-source model (posttraining, unknown): ~22K citation-grounded summary SFT examples"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "model:testo-3b",
+   "supplier": {
+    "name": "Pleias",
+    "address": {
+     "country": "FR"
+    }
+   },
+   "manufacturer": {
+    "name": "Pleias",
+    "address": {
+     "country": "FR"
+    }
+   },
+   "group": "PleIAs",
+   "name": "testo-3b",
+   "version": "6e31ed3f9c9cbdb47ed2f1f266c703a2d284c676",
+   "description": "Testo-3B by Pleias (FR). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/PleIAs/testo-3b@6e31ed3f9c9cbdb47ed2f1f266c703a2d284c676",
+   "pedigree": {
+    "notes": "Origin of the weights: scratch"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/PleIAs/testo-3b/tree/6e31ed3f9c9cbdb47ed2f1f266c703a2d284c676",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-19"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/PleIAs/testo-3b/blob/6e31ed3f9c9cbdb47ed2f1f266c703a2d284c676/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: Pleias listed (2026-10-07) [issuer: official; checked: yes; scope: provider; retrieved: 2026-10-08; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/testo-3b",
+     "comment": "provider_id: \"an early checkpoint of a 3B model by Pleias\"; published in the PleIAs organisation [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053613/https://huggingface.co/PleIAs/testo-3b]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/testo-3b",
+     "comment": "origin: \"Trained from scratch on 70B tokens of SYNTH\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053613/https://huggingface.co/PleIAs/testo-3b]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/testo-3b",
+     "comment": "license_class: Apache 2.0 (card and metadata); no use policy [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053613/https://huggingface.co/PleIAs/testo-3b]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/testo-3b",
+     "comment": "terms_can_change: plain Apache 2.0 [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053613/https://huggingface.co/PleIAs/testo-3b]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://pleias.ai/blog/testo",
+     "comment": "data: \"59B tokens of a new SYNTH corpus, seeded on Wikipedia, in nine languages\", then tool-calling and long-document fine-tuning [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219022943/https://pleias.ai/blog/testo]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/datasets/PleIAs/SYNTH",
+     "comment": "data: the published SYNTH dataset linked from the card (CC-BY-4.0) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053725/https://huggingface.co/datasets/PleIAs/SYNTH]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://pleias.ai/blog/testo",
+     "comment": "compute: not stated (the blog names an H100 only for serving) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219022943/https://pleias.ai/blog/testo]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://pleias.ai/blog/testo",
+     "comment": "training_hardware: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219022943/https://pleias.ai/blog/testo]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/testo-3b",
+     "comment": "ai_act_summary: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053613/https://huggingface.co/PleIAs/testo-3b]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/datasets/PleIAs/SYNTH",
+     "comment": "teacher_status: synthetic data 'generated with models allowing for output reuse'; the generating models are not named for the new corpus [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053725/https://huggingface.co/datasets/PleIAs/SYNTH]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/testo-3b",
+     "comment": "recipe: weights only; no training code or configs [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053613/https://huggingface.co/PleIAs/testo-3b]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/PleIAs/testo-3b",
+     "comment": "languages: \"Nine languages: English, French, German, Spanish, Italian, Portuguese, Dutch, Greek and Danish\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053613/https://huggingface.co/PleIAs/testo-3b]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "modelArchitecture": "qwen3_5_text"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "B"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "testo-3b"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "Testo-3B"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "Testo"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "Pleias"
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "FR"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "eu"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "independent"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "scratch"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "osi"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "apache-2.0"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "documented"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "yes"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "weights"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:languages",
+     "value": "en;fr;de;es;it;pt;nl;el;da"
+    },
+    {
+     "name": "sovereign-models:eu_languages",
+     "value": "9"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-19"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-19"
     }
    ]
   },
@@ -17568,9 +18604,9 @@
     }
    },
    "group": "deepseek-ai",
-   "name": "DeepSeek-V4.1-Flash-1017",
-   "version": "08c8657f02291e11b6f6b63e0e16014f8e748518",
-   "description": "DeepSeek-V4.1-Flash-1017 by DeepSeek (Hangzhou DeepSeek Artificial Intelligence Co., Ltd.) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
+   "name": "DeepSeek-V4.1-Flash-1214",
+   "version": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+   "description": "DeepSeek-V4.1-Flash-1214 by DeepSeek (Hangzhou DeepSeek Artificial Intelligence Co., Ltd.) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -17578,19 +18614,19 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/deepseek-ai/DeepSeek-V4.1-Flash-1017@08c8657f02291e11b6f6b63e0e16014f8e748518",
+   "purl": "pkg:huggingface/deepseek-ai/DeepSeek-V4.1-Flash-1214@1589ebaad349c28fa53ee02584ff0b48c1728522",
    "pedigree": {
     "notes": "Origin of the weights: scratch"
    },
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/tree/08c8657f02291e11b6f6b63e0e16014f8e748518",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/1589ebaad349c28fa53ee02584ff0b48c1728522",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-19"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/08c8657f02291e11b6f6b63e0e16014f8e748518/README.md"
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md"
     },
     {
      "type": "evidence",
@@ -17694,7 +18730,7 @@
     },
     {
      "name": "sovereign-models:name",
-     "value": "DeepSeek-V4.1-Flash-1017"
+     "value": "DeepSeek-V4.1-Flash-1214"
     },
     {
      "name": "sovereign-models:family",
@@ -17766,7 +18802,7 @@
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-12-01"
+     "value": "2026-12-19"
     },
     {
      "name": "sovereign-models:last_reviewed",
@@ -24248,7 +25284,7 @@
   },
   {
    "type": "machine-learning-model",
-   "bom-ref": "model:ling-3.1-flash-1019",
+   "bom-ref": "model:ling-3.2-flash",
    "supplier": {
     "name": "Ant Group (inclusionAI; Ant Intelligence (Hang Zhou) Technology Co., Ltd.)",
     "address": {
@@ -24262,9 +25298,9 @@
     }
    },
    "group": "inclusionAI",
-   "name": "Ling-3.1-flash-1019",
-   "version": "2109a6863fb14361eecc346ef98b3db88b8cdaee",
-   "description": "Ling-3.1-flash-1019 by Ant Group (inclusionAI; Ant Intelligence (Hang Zhou) Technology Co., Ltd.) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
+   "name": "Ling-3.2-flash",
+   "version": "e3042e5f03c61d012b1574a0956bb03b16f464fc",
+   "description": "Ling-3.2-flash by Ant Group (inclusionAI; Ant Intelligence (Hang Zhou) Technology Co., Ltd.) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
@@ -24272,19 +25308,19 @@
      }
     }
    ],
-   "purl": "pkg:huggingface/inclusionAI/Ling-3.1-flash-1019@2109a6863fb14361eecc346ef98b3db88b8cdaee",
+   "purl": "pkg:huggingface/inclusionAI/Ling-3.2-flash@e3042e5f03c61d012b1574a0956bb03b16f464fc",
    "pedigree": {
-    "notes": "Origin of the weights: scratch"
+    "notes": "Origin of the weights: unknown"
    },
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/tree/2109a6863fb14361eecc346ef98b3db88b8cdaee",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
+     "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/tree/e3042e5f03c61d012b1574a0956bb03b16f464fc",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-19"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md"
+     "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/blob/e3042e5f03c61d012b1574a0956bb03b16f464fc/README.md"
     },
     {
      "type": "evidence",
@@ -24313,79 +25349,63 @@
     },
     {
      "type": "evidence",
-     "url": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019",
-     "comment": "provider_id: official inclusionAI org [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261112210221/https://huggingface.co/inclusionAI/Ling-3.1-flash-1019]"
+     "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+     "comment": "provider_id: published in the inclusionAI organisation [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053943/https://huggingface.co/inclusionAI/Ling-3.2-flash]"
     },
     {
      "type": "evidence",
-     "url": "https://github.com/inclusionAI",
-     "comment": "provider_id: verified GitHub org: \"open-source projects from Ant Group\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261031223907/https://github.com/inclusionAI]"
+     "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+     "comment": "origin: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053943/https://huggingface.co/inclusionAI/Ling-3.2-flash]"
     },
     {
      "type": "evidence",
-     "url": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019",
-     "comment": "license_class: license: mit (card metadata); no LICENSE file in repo [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261112210221/https://huggingface.co/inclusionAI/Ling-3.1-flash-1019]"
+     "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+     "comment": "license_class: License: mit (card metadata); no LICENSE file [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053943/https://huggingface.co/inclusionAI/Ling-3.2-flash]"
     },
     {
      "type": "evidence",
-     "url": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019",
-     "comment": "terms_can_change: plain MIT [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261112210221/https://huggingface.co/inclusionAI/Ling-3.1-flash-1019]"
+     "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+     "comment": "terms_can_change: MIT; no use policy [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053943/https://huggingface.co/inclusionAI/Ling-3.2-flash]"
     },
     {
      "type": "evidence",
-     "url": "https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.1_TDS-Summary.pdf",
-     "comment": "origin: \"Model dependencies: NA\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261112210133/https://us.aws.cdn.hf.co/xet-bridge-us/6ab4e14901dd5d7024e23f06/9e81ac19d972b68b2171a2dc6e0b56c6ca283fbc14afcd147a0ce03254147315?response-content-disposition=inline%3B+filename*%3DUTF-8%27%27Ling-3.1_TDS-Summary.pdf%3B+filename%3D%22Ling-3.1_TDS-Summary.pdf%22%3B&response-content-type=application%2Fpdf&xip=SRw8gx2Fp_s&X-Xet-Cas-Uid=public&user_id=public&Expires=1794520892&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNmFiNGUxNDkwMWRkNWQ3MDI0ZTIzZjA2LzllODFhYzE5ZDk3MmI2OGIyMTcxYTJkYzZlMGI1NmM2Y2EyODNmYmMxNGFmY2QxNDdhMGNlMDMyNTQxNDczMTVcXD9yZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3TGluZy0zLjFfVERTLVN1bW1hcnkucGRmJTNCK2ZpbGVuYW1lJTNEJTIyTGluZy0zLjFfVERTLVN1bW1hcnkucGRmJTIyJTNCJnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1hcHBsaWNhdGlvbiUyRnBkZiZ4aXA9U1J3OGd4MkZwX3MmWC1YZXQtQ2FzLVVpZD1wdWJsaWMmdXNlcl9pZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc5NDUyMDg5Mn19fV19&Signature=MEUCIQDRukzfz5ngHmXcnRRzo4GD1sDffJLr0sVZad3V%7ElIEVQIgEWR9qvj6MzCOzM4dOxVDe0Jbbqxba6p6gpvZ0tm-1OE_&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256]"
+     "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+     "comment": "data: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053943/https://huggingface.co/inclusionAI/Ling-3.2-flash]"
     },
     {
      "type": "evidence",
-     "url": "https://huggingface.co/inclusionAI/Ling-3.1-flash",
-     "comment": "origin: \"builds upon Ling-3.0-flash with improvements in architecture\"; start weights not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261112210151/https://huggingface.co/inclusionAI/Ling-3.1-flash]"
+     "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+     "comment": "compute: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053943/https://huggingface.co/inclusionAI/Ling-3.2-flash]"
     },
     {
      "type": "evidence",
-     "url": "https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.1_TDS-Summary.pdf",
-     "comment": "data: The training data includes text from Common Crawl; other sources by category only [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261112210133/https://us.aws.cdn.hf.co/xet-bridge-us/6ab4e14901dd5d7024e23f06/9e81ac19d972b68b2171a2dc6e0b56c6ca283fbc14afcd147a0ce03254147315?response-content-disposition=inline%3B+filename*%3DUTF-8%27%27Ling-3.1_TDS-Summary.pdf%3B+filename%3D%22Ling-3.1_TDS-Summary.pdf%22%3B&response-content-type=application%2Fpdf&xip=SRw8gx2Fp_s&X-Xet-Cas-Uid=public&user_id=public&Expires=1794520892&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNmFiNGUxNDkwMWRkNWQ3MDI0ZTIzZjA2LzllODFhYzE5ZDk3MmI2OGIyMTcxYTJkYzZlMGI1NmM2Y2EyODNmYmMxNGFmY2QxNDdhMGNlMDMyNTQxNDczMTVcXD9yZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3TGluZy0zLjFfVERTLVN1bW1hcnkucGRmJTNCK2ZpbGVuYW1lJTNEJTIyTGluZy0zLjFfVERTLVN1bW1hcnkucGRmJTIyJTNCJnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1hcHBsaWNhdGlvbiUyRnBkZiZ4aXA9U1J3OGd4MkZwX3MmWC1YZXQtQ2FzLVVpZD1wdWJsaWMmdXNlcl9pZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc5NDUyMDg5Mn19fV19&Signature=MEUCIQDRukzfz5ngHmXcnRRzo4GD1sDffJLr0sVZad3V%7ElIEVQIgEWR9qvj6MzCOzM4dOxVDe0Jbbqxba6p6gpvZ0tm-1OE_&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256]"
+     "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+     "comment": "training_hardware: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053943/https://huggingface.co/inclusionAI/Ling-3.2-flash]"
     },
     {
      "type": "evidence",
-     "url": "https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.1_TDS-Summary.pdf",
-     "comment": "compute: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261112210133/https://us.aws.cdn.hf.co/xet-bridge-us/6ab4e14901dd5d7024e23f06/9e81ac19d972b68b2171a2dc6e0b56c6ca283fbc14afcd147a0ce03254147315?response-content-disposition=inline%3B+filename*%3DUTF-8%27%27Ling-3.1_TDS-Summary.pdf%3B+filename%3D%22Ling-3.1_TDS-Summary.pdf%22%3B&response-content-type=application%2Fpdf&xip=SRw8gx2Fp_s&X-Xet-Cas-Uid=public&user_id=public&Expires=1794520892&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNmFiNGUxNDkwMWRkNWQ3MDI0ZTIzZjA2LzllODFhYzE5ZDk3MmI2OGIyMTcxYTJkYzZlMGI1NmM2Y2EyODNmYmMxNGFmY2QxNDdhMGNlMDMyNTQxNDczMTVcXD9yZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3TGluZy0zLjFfVERTLVN1bW1hcnkucGRmJTNCK2ZpbGVuYW1lJTNEJTIyTGluZy0zLjFfVERTLVN1bW1hcnkucGRmJTIyJTNCJnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1hcHBsaWNhdGlvbiUyRnBkZiZ4aXA9U1J3OGd4MkZwX3MmWC1YZXQtQ2FzLVVpZD1wdWJsaWMmdXNlcl9pZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc5NDUyMDg5Mn19fV19&Signature=MEUCIQDRukzfz5ngHmXcnRRzo4GD1sDffJLr0sVZad3V%7ElIEVQIgEWR9qvj6MzCOzM4dOxVDe0Jbbqxba6p6gpvZ0tm-1OE_&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256]"
+     "url": "https://huggingface.co/inclusionAI/AI-Transparency",
+     "comment": "ai_act_summary: summaries up to Ling-3.1, none for Ling-3.2 (2026-12-19) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053855/https://huggingface.co/inclusionAI/AI-Transparency]"
     },
     {
      "type": "evidence",
-     "url": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019",
-     "comment": "training_hardware: not stated (H200/GB300 named for inference only) [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261112210221/https://huggingface.co/inclusionAI/Ling-3.1-flash-1019]"
+     "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+     "comment": "teacher_status: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053943/https://huggingface.co/inclusionAI/Ling-3.2-flash]"
     },
     {
      "type": "evidence",
-     "url": "https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.1_TDS-Summary.pdf",
-     "comment": "ai_act_summary: \"Ling-3.1 LLM (Ling-3.1-flash, with several upcoming domain enhanced versions)\"; placed on Union market 2026-10-14 [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261112210133/https://us.aws.cdn.hf.co/xet-bridge-us/6ab4e14901dd5d7024e23f06/9e81ac19d972b68b2171a2dc6e0b56c6ca283fbc14afcd147a0ce03254147315?response-content-disposition=inline%3B+filename*%3DUTF-8%27%27Ling-3.1_TDS-Summary.pdf%3B+filename%3D%22Ling-3.1_TDS-Summary.pdf%22%3B&response-content-type=application%2Fpdf&xip=SRw8gx2Fp_s&X-Xet-Cas-Uid=public&user_id=public&Expires=1794520892&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNmFiNGUxNDkwMWRkNWQ3MDI0ZTIzZjA2LzllODFhYzE5ZDk3MmI2OGIyMTcxYTJkYzZlMGI1NmM2Y2EyODNmYmMxNGFmY2QxNDdhMGNlMDMyNTQxNDczMTVcXD9yZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3TGluZy0zLjFfVERTLVN1bW1hcnkucGRmJTNCK2ZpbGVuYW1lJTNEJTIyTGluZy0zLjFfVERTLVN1bW1hcnkucGRmJTIyJTNCJnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1hcHBsaWNhdGlvbiUyRnBkZiZ4aXA9U1J3OGd4MkZwX3MmWC1YZXQtQ2FzLVVpZD1wdWJsaWMmdXNlcl9pZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc5NDUyMDg5Mn19fV19&Signature=MEUCIQDRukzfz5ngHmXcnRRzo4GD1sDffJLr0sVZad3V%7ElIEVQIgEWR9qvj6MzCOzM4dOxVDe0Jbbqxba6p6gpvZ0tm-1OE_&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256]"
+     "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+     "comment": "recipe: weights only [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053943/https://huggingface.co/inclusionAI/Ling-3.2-flash]"
     },
     {
      "type": "evidence",
-     "url": "https://aial.ie/research/gpai-training-transparency/",
-     "comment": "ai_act_summary: tracker lists no Ant summary (checked 2026-11-12); provider's own summary found [issuer: academic; checked: yes; scope: family; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20260923170646/https://aial.ie/research/gpai-training-transparency/]"
-    },
-    {
-     "type": "evidence",
-     "url": "https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.1_TDS-Summary.pdf",
-     "comment": "languages: \"Multilingual, with strong English / Chinese coverage, including substantial representation across EU official languages\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261112210133/https://us.aws.cdn.hf.co/xet-bridge-us/6ab4e14901dd5d7024e23f06/9e81ac19d972b68b2171a2dc6e0b56c6ca283fbc14afcd147a0ce03254147315?response-content-disposition=inline%3B+filename*%3DUTF-8%27%27Ling-3.1_TDS-Summary.pdf%3B+filename%3D%22Ling-3.1_TDS-Summary.pdf%22%3B&response-content-type=application%2Fpdf&xip=SRw8gx2Fp_s&X-Xet-Cas-Uid=public&user_id=public&Expires=1794520892&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNmFiNGUxNDkwMWRkNWQ3MDI0ZTIzZjA2LzllODFhYzE5ZDk3MmI2OGIyMTcxYTJkYzZlMGI1NmM2Y2EyODNmYmMxNGFmY2QxNDdhMGNlMDMyNTQxNDczMTVcXD9yZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3TGluZy0zLjFfVERTLVN1bW1hcnkucGRmJTNCK2ZpbGVuYW1lJTNEJTIyTGluZy0zLjFfVERTLVN1bW1hcnkucGRmJTIyJTNCJnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1hcHBsaWNhdGlvbiUyRnBkZiZ4aXA9U1J3OGd4MkZwX3MmWC1YZXQtQ2FzLVVpZD1wdWJsaWMmdXNlcl9pZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc5NDUyMDg5Mn19fV19&Signature=MEUCIQDRukzfz5ngHmXcnRRzo4GD1sDffJLr0sVZad3V%7ElIEVQIgEWR9qvj6MzCOzM4dOxVDe0Jbbqxba6p6gpvZ0tm-1OE_&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256]"
-    },
-    {
-     "type": "evidence",
-     "url": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019",
-     "comment": "recipe: weights and modeling code (base checkpoint released separately); no training code or data [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261112210221/https://huggingface.co/inclusionAI/Ling-3.1-flash-1019]"
-    },
-    {
-     "type": "evidence",
-     "url": "https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.1_TDS-Summary.pdf",
-     "comment": "teacher:Ling-2.6 series models: \"We generate synthetic data using previously available generative AI models from Ling-2.6 series\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-11-12; snapshot: https://web.archive.org/web/20261112210133/https://us.aws.cdn.hf.co/xet-bridge-us/6ab4e14901dd5d7024e23f06/9e81ac19d972b68b2171a2dc6e0b56c6ca283fbc14afcd147a0ce03254147315?response-content-disposition=inline%3B+filename*%3DUTF-8%27%27Ling-3.1_TDS-Summary.pdf%3B+filename%3D%22Ling-3.1_TDS-Summary.pdf%22%3B&response-content-type=application%2Fpdf&xip=SRw8gx2Fp_s&X-Xet-Cas-Uid=public&user_id=public&Expires=1794520892&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNmFiNGUxNDkwMWRkNWQ3MDI0ZTIzZjA2LzllODFhYzE5ZDk3MmI2OGIyMTcxYTJkYzZlMGI1NmM2Y2EyODNmYmMxNGFmY2QxNDdhMGNlMDMyNTQxNDczMTVcXD9yZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3TGluZy0zLjFfVERTLVN1bW1hcnkucGRmJTNCK2ZpbGVuYW1lJTNEJTIyTGluZy0zLjFfVERTLVN1bW1hcnkucGRmJTIyJTNCJnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1hcHBsaWNhdGlvbiUyRnBkZiZ4aXA9U1J3OGd4MkZwX3MmWC1YZXQtQ2FzLVVpZD1wdWJsaWMmdXNlcl9pZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc5NDUyMDg5Mn19fV19&Signature=MEUCIQDRukzfz5ngHmXcnRRzo4GD1sDffJLr0sVZad3V%7ElIEVQIgEWR9qvj6MzCOzM4dOxVDe0Jbbqxba6p6gpvZ0tm-1OE_&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256]"
+     "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+     "comment": "languages: not listed [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219053943/https://huggingface.co/inclusionAI/Ling-3.2-flash]"
     }
    ],
    "modelCard": {
     "modelParameters": {
-     "task": "text-generation",
-     "modelArchitecture": "bailing_hybrid"
+     "modelArchitecture": "bailing_moe_v3_vl"
     }
    },
    "properties": [
@@ -24399,15 +25419,15 @@
     },
     {
      "name": "sovereign-models:id",
-     "value": "ling-3.1-flash-1019"
+     "value": "ling-3.2-flash"
     },
     {
      "name": "sovereign-models:name",
-     "value": "Ling-3.1-flash-1019"
+     "value": "Ling-3.2-flash"
     },
     {
      "name": "sovereign-models:family",
-     "value": "Ling-3.1-flash"
+     "value": "Ling-3.2"
     },
     {
      "name": "sovereign-models:provider",
@@ -24427,7 +25447,7 @@
     },
     {
      "name": "sovereign-models:origin",
-     "value": "scratch"
+     "value": "unknown"
     },
     {
      "name": "sovereign-models:license_class",
@@ -24447,7 +25467,7 @@
     },
     {
      "name": "sovereign-models:ai_act_summary",
-     "value": "yes"
+     "value": "no"
     },
     {
      "name": "sovereign-models:cop_signatory",
@@ -24463,35 +25483,23 @@
     },
     {
      "name": "sovereign-models:teacher_origin",
-     "value": "own"
+     "value": "unknown"
     },
     {
      "name": "sovereign-models:training_hardware",
      "value": "unknown"
     },
     {
-     "name": "sovereign-models:languages",
-     "value": "en;zh"
-    },
-    {
-     "name": "sovereign-models:eu_languages",
-     "value": "1"
-    },
-    {
      "name": "sovereign-models:modalities",
-     "value": "text"
+     "value": "text, image"
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-12-01"
+     "value": "2026-12-19"
     },
     {
      "name": "sovereign-models:last_reviewed",
-     "value": "2026-11-12"
-    },
-    {
-     "name": "sovereign-models:teacher",
-     "value": "Ling-2.6 series models (posttraining, own): synthetic data (instruction following, reasoning, coding, writing, knowledge); stage not specified in AI Act summary"
+     "value": "2026-12-19"
     }
    ]
   },
@@ -25471,7 +26479,7 @@
   },
   {
    "type": "machine-learning-model",
-   "bom-ref": "model:muse-glimmer-30b",
+   "bom-ref": "model:muse-glimmer-1.5-30b",
    "supplier": {
     "name": "Meta Platforms, Inc.",
     "address": {
@@ -25485,29 +26493,29 @@
     }
    },
    "group": "meta-models",
-   "name": "Muse-Glimmer-30B",
-   "version": "1297fd7dfeac4598948a5d15886968435c81c2b7",
-   "description": "Muse Glimmer 30B by Meta Platforms, Inc. (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
+   "name": "Muse-Glimmer-1.5-30B",
+   "version": "4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa",
+   "description": "Muse Glimmer 1.5 30B by Meta Platforms, Inc. (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
    "licenses": [
     {
      "license": {
-      "id": "Apache-2.0"
+      "name": "apache-2.0 (plus a binding use policy)"
      }
     }
    ],
-   "purl": "pkg:huggingface/meta-models/Muse-Glimmer-30B@1297fd7dfeac4598948a5d15886968435c81c2b7",
+   "purl": "pkg:huggingface/meta-models/Muse-Glimmer-1.5-30B@4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa",
    "pedigree": {
-    "notes": "Origin of the weights: scratch"
+    "notes": "Origin of the weights: unknown"
    },
    "externalReferences": [
     {
      "type": "distribution",
-     "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B/tree/1297fd7dfeac4598948a5d15886968435c81c2b7",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/tree/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-19"
     },
     {
      "type": "model-card",
-     "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/1297fd7dfeac4598948a5d15886968435c81c2b7/README.md"
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md"
     },
     {
      "type": "evidence",
@@ -25531,53 +26539,63 @@
     },
     {
      "type": "evidence",
-     "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
-     "comment": "provider_id: \"Authors: Meta Superintelligence Lab\"; meta-models organisation [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029170913/https://huggingface.co/meta-models/Muse-Glimmer-30B]"
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "comment": "provider_id: Authors: Meta Superintelligence Labs; published in meta-models [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261218211032/https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B]"
     },
     {
      "type": "evidence",
-     "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
-     "comment": "origin: \"distilled from Muse Spark\"; dense architecture unlike the Spark MoE [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029170913/https://huggingface.co/meta-models/Muse-Glimmer-30B]"
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "comment": "origin: \"Built on the Muse Glimmer 1.0 architecture\"; initialisation not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261218211032/https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B]"
     },
     {
      "type": "evidence",
-     "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/main/LICENSE",
-     "comment": "license_class: Apache 2.0, unmodified; USAGE_POLICY.md not referenced by the licence [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029171039/https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/main/LICENSE]"
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "comment": "license_class: Apache 2.0, and \"must not be used ... in any other way that is prohibited by the Apache 2.0 License terms or the Muse Glimmer 1.5 Usage Policy\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261218211032/https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B]"
     },
     {
      "type": "evidence",
-     "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/main/LICENSE",
-     "comment": "terms_can_change: plain Apache 2.0; the separate usage policy is not incorporated [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029171039/https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/main/LICENSE]"
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/LICENSE",
+     "comment": "license_class: Apache License, Version 2.0 [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054111/https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/LICENSE]"
     },
     {
      "type": "evidence",
-     "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
-     "comment": "data: \"publicly available data, data provided by third parties and information from Meta's products and services\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029170913/https://huggingface.co/meta-models/Muse-Glimmer-30B]"
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/USAGE_POLICY.md",
+     "comment": "terms_can_change: \"The most recent copy of this policy can be found at\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261219054157/https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/USAGE_POLICY.md]"
     },
     {
      "type": "evidence",
-     "url": "https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster/",
-     "comment": "compute: Prometheus (New Albany, Ohio) \"used to train our Muse foundational models\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029165942/https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster/]"
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "comment": "data: data described by category only [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261218211032/https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B]"
     },
     {
      "type": "evidence",
-     "url": "https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster/",
-     "comment": "training_hardware: NVIDIA GB200/GB300 NVL72 [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029165942/https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster/]"
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "comment": "compute: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261218211032/https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B]"
     },
     {
      "type": "evidence",
-     "url": "https://aial.ie/research/gpai-training-transparency/evals/meta-muse-glimmer/",
-     "comment": "ai_act_summary: Muse Glimmer summary V1 (10 Aug 2026) [issuer: academic; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029165512/https://aial.ie/research/gpai-training-transparency/evals/meta-muse-glimmer/]"
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "comment": "training_hardware: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261218211032/https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B]"
     },
     {
      "type": "evidence",
-     "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
-     "comment": "recipe: \"Released Artifacts\": weights, 4-bit weights, drafter, encoder; no training code or data [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029170913/https://huggingface.co/meta-models/Muse-Glimmer-30B]"
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "comment": "ai_act_summary: not stated; none found for 1.5 on 2026-12-19 [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261218211032/https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B]"
     },
     {
      "type": "evidence",
-     "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
-     "comment": "teacher:Muse Spark: \"distilled from Muse Spark\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029170913/https://huggingface.co/meta-models/Muse-Glimmer-30B]"
+     "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+     "comment": "teacher_status: not stated (the card mentions quantization-aware distillation of the quantized builds from the BF16 model only) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261218211224/https://research.meta.ai/blog/muse-glimmer-1-5]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "comment": "recipe: weights; muse-inference is an inference engine [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261218211032/https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "comment": "languages: not listed [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-19; snapshot: https://web.archive.org/web/20261218211032/https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B]"
     }
    ],
    "modelCard": {
@@ -25597,15 +26615,15 @@
     },
     {
      "name": "sovereign-models:id",
-     "value": "muse-glimmer-30b"
+     "value": "muse-glimmer-1.5-30b"
     },
     {
      "name": "sovereign-models:name",
-     "value": "Muse Glimmer 30B"
+     "value": "Muse Glimmer 1.5 30B"
     },
     {
      "name": "sovereign-models:family",
-     "value": "Muse Glimmer"
+     "value": "Muse Glimmer 1.5"
     },
     {
      "name": "sovereign-models:provider",
@@ -25625,11 +26643,11 @@
     },
     {
      "name": "sovereign-models:origin",
-     "value": "scratch"
+     "value": "unknown"
     },
     {
      "name": "sovereign-models:license_class",
-     "value": "osi"
+     "value": "osi-aup"
     },
     {
      "name": "sovereign-models:license",
@@ -25641,11 +26659,11 @@
     },
     {
      "name": "sovereign-models:compute",
-     "value": "non-europe"
+     "value": "unknown"
     },
     {
      "name": "sovereign-models:ai_act_summary",
-     "value": "yes"
+     "value": "unknown"
     },
     {
      "name": "sovereign-models:cop_signatory",
@@ -25653,7 +26671,7 @@
     },
     {
      "name": "sovereign-models:terms_can_change",
-     "value": "no"
+     "value": "yes"
     },
     {
      "name": "sovereign-models:recipe",
@@ -25661,27 +26679,31 @@
     },
     {
      "name": "sovereign-models:teacher_origin",
-     "value": "own"
+     "value": "unknown"
     },
     {
      "name": "sovereign-models:training_hardware",
-     "value": "nvidia"
+     "value": "unknown"
     },
     {
      "name": "sovereign-models:modalities",
-     "value": "text,image"
+     "value": "text, image"
     },
     {
      "name": "sovereign-models:hf_fetched",
-     "value": "2026-12-01"
+     "value": "2026-12-19"
     },
     {
      "name": "sovereign-models:last_reviewed",
-     "value": "2026-10-29"
+     "value": "2026-12-19"
     },
     {
-     "name": "sovereign-models:teacher",
-     "value": "Muse Spark (pretraining, own): distillation teacher (\"distilled from Muse Spark\"; stage not stated)"
+     "name": "sovereign-models:flag",
+     "value": "binding use policy"
+    },
+    {
+     "name": "sovereign-models:flag",
+     "value": "use policy can change"
     }
    ]
   },
@@ -31081,6 +32103,19 @@
   },
   {
    "type": "machine-learning-model",
+   "bom-ref": "teacher:bienenelfe-1-1",
+   "name": "Bienenelfe 1.1",
+   "scope": "excluded",
+   "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "teacher"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
    "bom-ref": "teacher:chatgpt",
    "name": "ChatGPT",
    "scope": "excluded",
@@ -31096,6 +32131,19 @@
    "type": "machine-learning-model",
    "bom-ref": "teacher:claude-via-capybara-claude-15k-ita",
    "name": "Claude (via capybara-claude-15k-ita)",
+   "scope": "excluded",
+   "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "teacher"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "teacher:claude-3-opus-gpt-3-5-turbo",
+   "name": "Claude 3 Opus, GPT-3.5 Turbo",
    "scope": "excluded",
    "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
    "properties": [
@@ -31484,6 +32532,19 @@
   },
   {
    "type": "machine-learning-model",
+   "bom-ref": "teacher:glm-5-2-glm-5-3-glm-5-3-flash-qwen3-8-27b",
+   "name": "GLM-5.2, GLM-5.3, GLM-5.3-Flash, Qwen3.8-27B",
+   "scope": "excluded",
+   "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "teacher"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
    "bom-ref": "teacher:glm-5-2-glm-5-3-qwen3-8-27b",
    "name": "GLM-5.2, GLM-5.3, Qwen3.8-27B",
    "scope": "excluded",
@@ -31822,6 +32883,19 @@
   },
   {
    "type": "machine-learning-model",
+   "bom-ref": "teacher:gemma-3-models",
+   "name": "Gemma 3 models",
+   "scope": "excluded",
+   "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "teacher"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
    "bom-ref": "teacher:gemma-3-27b-2",
    "name": "Gemma 3-27B",
    "scope": "excluded",
@@ -31863,6 +32937,19 @@
    "type": "machine-learning-model",
    "bom-ref": "teacher:gemma-4-31b",
    "name": "Gemma-4-31B",
+   "scope": "excluded",
+   "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "teacher"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "teacher:gemma-4-31b-it",
+   "name": "Gemma-4-31B-it",
    "scope": "excluded",
    "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
    "properties": [
@@ -32084,19 +33171,6 @@
    "type": "machine-learning-model",
    "bom-ref": "teacher:larger-internal-inkling-model",
    "name": "Larger internal Inkling model",
-   "scope": "excluded",
-   "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
-   "properties": [
-    {
-     "name": "sovereign-models:role",
-     "value": "teacher"
-    }
-   ]
-  },
-  {
-   "type": "machine-learning-model",
-   "bom-ref": "teacher:ling-2-6-series-models",
-   "name": "Ling-2.6 series models",
    "scope": "excluded",
    "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
    "properties": [
@@ -32435,19 +33509,6 @@
    "type": "machine-learning-model",
    "bom-ref": "teacher:mixtral-8x7b-v0-1",
    "name": "Mixtral-8x7B-v0.1",
-   "scope": "excluded",
-   "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
-   "properties": [
-    {
-     "name": "sovereign-models:role",
-     "value": "teacher"
-    }
-   ]
-  },
-  {
-   "type": "machine-learning-model",
-   "bom-ref": "teacher:muse-spark",
-   "name": "Muse Spark",
    "scope": "excluded",
    "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
    "properties": [
@@ -33083,6 +34144,19 @@
   },
   {
    "type": "machine-learning-model",
+   "bom-ref": "teacher:qwen3-5-35b-a3b-qwen3-5-0-8b",
+   "name": "Qwen3.5-35B-A3B, Qwen3.5-0.8B",
+   "scope": "excluded",
+   "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "teacher"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
    "bom-ref": "teacher:qwen3-5-35b-a3b-base",
    "name": "Qwen3.5-35B-A3B-Base",
    "scope": "excluded",
@@ -33304,6 +34378,32 @@
   },
   {
    "type": "machine-learning-model",
+   "bom-ref": "teacher:translategemma-12b",
+   "name": "TranslateGemma 12B",
+   "scope": "excluded",
+   "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "teacher"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "teacher:translategemma-27b",
+   "name": "TranslateGemma-27B",
+   "scope": "excluded",
+   "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "teacher"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
    "bom-ref": "teacher:unnamed-llm-judge",
    "name": "Unnamed LLM judge",
    "scope": "excluded",
@@ -33486,7 +34586,7 @@
   },
   {
    "type": "machine-learning-model",
-   "bom-ref": "teacher:gemma-4-31b-it",
+   "bom-ref": "teacher:gemma-4-31b-it-2",
    "name": "gemma-4-31B-it",
    "scope": "excluded",
    "description": "Teacher or judge model named in the training documentation of a listed model; not part of the shipped weights. Stage, origin and purpose are on the model that used it (sovereign-models:teacher).",
@@ -33670,6 +34770,7 @@
     "model:luciole-23b-thinking",
     "model:luciole-8b",
     "model:minerva-7b",
+    "model:minervae-20b-a3b",
     "model:oellm-9b-256k-sft",
     "model:olala-v1.0-mini",
     "model:pleias-rag-1b",
@@ -33678,12 +34779,14 @@
     "model:tildeopen-30b",
     "model:amalia-9b-0626",
     "model:bielik-11b-v3.2",
+    "model:bienenelfe-mini",
     "model:devstral-small-2",
     "model:domyn-small",
     "model:helium-1-2b",
     "model:kolibri-1",
     "model:kolibri-1.1",
     "model:magistral-small-2509",
+    "model:medibaguette-2b-chat",
     "model:ministral-3-14b",
     "model:ministral-3-3b",
     "model:ministral-3-8b",
@@ -33691,6 +34794,7 @@
     "model:mistral-small-4",
     "model:pllum-12b-chat-2512",
     "model:sui-1-24b",
+    "model:testo-3b",
     "model:velvet-14b",
     "model:velvet2-3b",
     "model:viking-33b",
@@ -33752,12 +34856,12 @@
     "model:k2-horizon-32b",
     "model:k2-horizon-375b",
     "model:kimi-k3.1-pro",
-    "model:ling-3.1-flash-1019",
+    "model:ling-3.2-flash",
     "model:llm-jp-4.1-32b-a3b-thinking",
     "model:llm-jp-4.1-33b-thinking",
     "model:longcat-2.5",
     "model:minimax-m3.1-flash",
-    "model:muse-glimmer-30b",
+    "model:muse-glimmer-1.5-30b",
     "model:muse-spark-open",
     "model:nemotron-3.5-lightning-30b",
     "model:nemotron-3.5-super-vl-120b",
@@ -33924,6 +35028,16 @@
    ]
   },
   {
+   "ref": "model:minervae-20b-a3b",
+   "dependsOn": [
+    "teacher:armorm",
+    "teacher:claude-3-opus-gpt-3-5-turbo",
+    "teacher:qwen3-5-35b-a3b",
+    "teacher:qwen3-5-35b-a3b-qwen3-5-0-8b",
+    "teacher:translategemma-27b"
+   ]
+  },
+  {
    "ref": "model:oellm-9b-256k-sft",
    "dependsOn": []
   },
@@ -33991,6 +35105,19 @@
    ]
   },
   {
+   "ref": "model:bienenelfe-mini",
+   "dependsOn": [
+    "teacher:bienenelfe-1-1",
+    "teacher:deepseek-v4-1-flash-abliterated-qwen3-8-27b-uncensored-heretic",
+    "teacher:gemma-4-26b-a4b",
+    "teacher:gemma-4-31b-it",
+    "teacher:glm-5-2-glm-5-3-glm-5-3-flash-qwen3-8-27b",
+    "teacher:kimi-k2-6-deepseek-v4-1-flash",
+    "teacher:mistral-nemo-12b",
+    "teacher:qwen3-32b"
+   ]
+  },
+  {
    "ref": "model:devstral-small-2",
    "dependsOn": []
   },
@@ -34037,6 +35164,14 @@
    "dependsOn": [
     "teacher:magistral-medium",
     "teacher:mistral-large-2"
+   ]
+  },
+  {
+   "ref": "model:medibaguette-2b-chat",
+   "dependsOn": [
+    "teacher:gemma-3-models",
+    "teacher:gemma-4-31b-it",
+    "teacher:translategemma-12b"
    ]
   },
   {
@@ -34091,6 +35226,10 @@
    "dependsOn": [
     "teacher:unnamed-frontier-closed-source-model"
    ]
+  },
+  {
+   "ref": "model:testo-3b",
+   "dependsOn": []
   },
   {
    "ref": "model:velvet-14b",
@@ -34443,10 +35582,8 @@
    "dependsOn": []
   },
   {
-   "ref": "model:ling-3.1-flash-1019",
-   "dependsOn": [
-    "teacher:ling-2-6-series-models"
-   ]
+   "ref": "model:ling-3.2-flash",
+   "dependsOn": []
   },
   {
    "ref": "model:llm-jp-4.1-32b-a3b-thinking",
@@ -34477,10 +35614,8 @@
    "dependsOn": []
   },
   {
-   "ref": "model:muse-glimmer-30b",
-   "dependsOn": [
-    "teacher:muse-spark"
-   ]
+   "ref": "model:muse-glimmer-1.5-30b",
+   "dependsOn": []
   },
   {
    "ref": "model:muse-spark-open",
@@ -34501,7 +35636,7 @@
     "teacher:gemini-3-and-gpt-5",
     "teacher:gemini-3-flash-preview-and-gpt-4o-mini",
     "teacher:gemma-2-2b-it-gemma-3-27b-it-gemma-3-4b-it",
-    "teacher:gemma-4-31b-it",
+    "teacher:gemma-4-31b-it-2",
     "teacher:glm-5-2",
     "teacher:glm-5-glm-4-7-glm-4-6-ring-1t-minimax-m2",
     "teacher:gpt-5-5",
@@ -34545,7 +35680,7 @@
     "teacher:gemini-3-and-gpt-5",
     "teacher:gemini-3-flash-preview-and-gpt-4o-mini",
     "teacher:gemma-2-2b-it-gemma-3-27b-it-gemma-3-4b-it",
-    "teacher:gemma-4-31b-it",
+    "teacher:gemma-4-31b-it-2",
     "teacher:glm-5-2",
     "teacher:glm-5-glm-4-7-glm-4-6-ring-1t-minimax-m2",
     "teacher:gpt-5-5",
@@ -34708,11 +35843,19 @@
    "dependsOn": []
   },
   {
+   "ref": "teacher:bienenelfe-1-1",
+   "dependsOn": []
+  },
+  {
    "ref": "teacher:chatgpt",
    "dependsOn": []
   },
   {
    "ref": "teacher:claude-via-capybara-claude-15k-ita",
+   "dependsOn": []
+  },
+  {
+   "ref": "teacher:claude-3-opus-gpt-3-5-turbo",
    "dependsOn": []
   },
   {
@@ -34832,6 +35975,10 @@
    "dependsOn": []
   },
   {
+   "ref": "teacher:glm-5-2-glm-5-3-glm-5-3-flash-qwen3-8-27b",
+   "dependsOn": []
+  },
+  {
    "ref": "teacher:glm-5-2-glm-5-3-qwen3-8-27b",
    "dependsOn": []
   },
@@ -34936,6 +36083,10 @@
    "dependsOn": []
   },
   {
+   "ref": "teacher:gemma-3-models",
+   "dependsOn": []
+  },
+  {
    "ref": "teacher:gemma-3-27b-2",
    "dependsOn": []
   },
@@ -34949,6 +36100,10 @@
   },
   {
    "ref": "teacher:gemma-4-31b",
+   "dependsOn": []
+  },
+  {
+   "ref": "teacher:gemma-4-31b-it",
    "dependsOn": []
   },
   {
@@ -35017,10 +36172,6 @@
   },
   {
    "ref": "teacher:larger-internal-inkling-model",
-   "dependsOn": []
-  },
-  {
-   "ref": "teacher:ling-2-6-series-models",
    "dependsOn": []
   },
   {
@@ -35125,10 +36276,6 @@
   },
   {
    "ref": "teacher:mixtral-8x7b-v0-1",
-   "dependsOn": []
-  },
-  {
-   "ref": "teacher:muse-spark",
    "dependsOn": []
   },
   {
@@ -35324,6 +36471,10 @@
    "dependsOn": []
   },
   {
+   "ref": "teacher:qwen3-5-35b-a3b-qwen3-5-0-8b",
+   "dependsOn": []
+  },
+  {
    "ref": "teacher:qwen3-5-35b-a3b-base",
    "dependsOn": []
   },
@@ -35392,6 +36543,14 @@
    "dependsOn": []
   },
   {
+   "ref": "teacher:translategemma-12b",
+   "dependsOn": []
+  },
+  {
+   "ref": "teacher:translategemma-27b",
+   "dependsOn": []
+  },
+  {
    "ref": "teacher:unnamed-llm-judge",
    "dependsOn": []
   },
@@ -35448,7 +36607,7 @@
    "dependsOn": []
   },
   {
-   "ref": "teacher:gemma-4-31b-it",
+   "ref": "teacher:gemma-4-31b-it-2",
    "dependsOn": []
   },
   {

@@ -818,16 +818,6 @@ family,solar-open-2,noncommercial,no,https://huggingface.co/upstage/Solar-Open2-
 family,solar-open-2,use_policy_binding,no,https://huggingface.co/upstage/Solar-Open2-250B,,2026-10-29,claude-opus-5-5
 family,solar-open-2,inherited_terms,no,https://huggingface.co/upstage/Solar-Open2-250B,,2026-10-29,claude-opus-5-5
 family,solar-open-2,policy_updatable,no,https://huggingface.co/upstage/Solar-Open2-250B/blob/main/LICENSE,,2026-10-29,claude-opus-5-5
-family,muse-glimmer,init_random,not stated,https://arxiv.org/abs/2610.24628,,2026-10-29,claude-opus-5-5
-family,muse-glimmer,base_model,none,https://aial.ie/research/gpai-training-transparency/evals/meta-muse-glimmer/,Is this a new or a fine-tuned model? New,2026-10-29,claude-opus-5-5
-family,muse-glimmer,data_downloadable,not stated,https://arxiv.org/abs/2610.24628,,2026-10-29,claude-opus-5-5
-family,muse-glimmer,datasets_named,no,https://arxiv.org/abs/2610.24628,,2026-10-29,claude-opus-5-5
-family,muse-glimmer,data_shares,no,https://arxiv.org/abs/2610.24628,,2026-10-29,claude-opus-5-5
-family,muse-glimmer,pretraining_site,Prometheus,https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster/,The first phase has already been completed and was used to train our Muse foundational models,2026-10-29,claude-opus-5-5
-family,muse-glimmer,licence_text,apache-2.0,https://huggingface.co/meta-models/Muse-Glimmer-30B,All artifacts are released under Apache 2.0:,2026-10-29,claude-opus-5-5
-family,muse-glimmer,licence_modified,no,https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/main/LICENSE,,2026-10-29,claude-opus-5-5
-family,muse-glimmer,noncommercial,no,https://huggingface.co/meta-models/Muse-Glimmer-30B,Muse Glimmer is intended for commercial and research use.,2026-10-29,claude-opus-5-5
-family,muse-glimmer,inherited_terms,no,https://huggingface.co/meta-models/Muse-Glimmer-30B,,2026-10-29,claude-opus-5-5
 family,pleias-rag,init_random,no,https://arxiv.org/abs/2504.18225,Our training approach is a form of mid-training: we continued the training of base models,2026-10-29,claude-opus-5-5
 family,pleias-rag,base_model,Pleias-1.2B-Preview,https://huggingface.co/PleIAs/Pleias-RAG-1B,base_model: - PleIAs/Pleias-1.2B-Preview language: - en,2026-10-29,claude-opus-5-5
 family,pleias-rag,base_model,Pleias-1.2B-Preview,https://arxiv.org/abs/2504.18225,Pleias-RAG-350m and Pleias-RAG-1B are mid-trained variants of two base models released by Pleias in December 2024,2026-10-29,claude-opus-5-5
@@ -952,8 +942,6 @@ family,latxa-3.1-v2,use_policy_binding,yes,https://huggingface.co/HiTZ/Latxa-Lla
 family,latxa-3.1-v2,policy_updatable,yes,https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/USE_POLICY.md,The most recent copy of this policy can be found at,2026-10-29,claude-opus-5-5
 family,llm-jp-4.1,base_scratch,yes,https://www.nii.ac.jp/news/release/2026/0403.html,大規模言語モデル（LLM）のフルスクラッチ学習を実施し、約86億パラメータ (*1) の「LLM-jp-4 8Bモデル」と約320億パラメータのMoEモデル (*2) 「LLM-jp-4 32B-A3Bモデル」,2026-10-29,claude-opus-5-5
 family,llm-jp-4.1,data_downloadable,nearly all,https://huggingface.co/datasets/llm-jp/llm-jp-4.1-thinking-sft-data,Some subsets cannot be redistributed due to licensing restrictions and are therefore not included.,2026-10-29,claude-opus-5-5
-family,muse-glimmer,use_policy_binding,no,https://huggingface.co/meta-models/Muse-Glimmer-30B,,2026-10-29,claude-opus-5-5
-family,muse-glimmer,policy_updatable,no,https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/main/LICENSE,,2026-10-29,claude-opus-5-5
 family,nemotron-3.5,base_scratch,yes,https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,Nemotron-3-Nano-30B-A3B-BF16 is a large language model (LLM) trained from scratch by NVIDIA,2026-10-29,claude-opus-5-5
 family,oellm-9b,data_downloadable,part,https://huggingface.co/openeurollm/oellm-9b-256k-sft,The run did not load the current public Tulu-3 mixture wholesale. It used a locally staged file,2026-10-29,claude-opus-5-5
 family,pleias-rag,base_scratch,yes,https://huggingface.co/PleIAs/Pleias-1.2B-Preview,"is a transformer base model, entirely pretrained from scratch, using an architecture similar to Llama/GPT-Neox",2026-10-29,claude-opus-5-5
@@ -1068,18 +1056,6 @@ family,ernie-5.5-flash,noncommercial,no,https://huggingface.co/baidu/ERNIE-5.5-F
 family,ernie-5.5-flash,use_policy_binding,yes,https://huggingface.co/baidu/ERNIE-5.5-Flash-Base/blob/main/LICENSE,"""Acceptable Use Policy"" means the policy in Exhibit A, which forms part of this Agreement.",2026-11-12,claude-opus-5-5
 family,ernie-5.5-flash,inherited_terms,no,https://huggingface.co/baidu/ERNIE-5.5-Flash-Base,,2026-11-12,claude-opus-5-5
 family,ernie-5.5-flash,policy_updatable,yes,https://huggingface.co/baidu/ERNIE-5.5-Flash-Base/blob/main/LICENSE,Licensor may revise this policy periodically.,2026-11-12,claude-opus-5-5
-family,ling-3.1-flash,init_random,not stated,https://huggingface.co/inclusionAI/Ling-3.1-flash,,2026-11-12,claude-opus-5-5
-family,ling-3.1-flash,base_model,none,https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.1_TDS-Summary.pdf,Model dependencies: NA,2026-11-12,claude-opus-5-5
-family,ling-3.1-flash,data_downloadable,part,https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.1_TDS-Summary.pdf,The training data includes text from Common Crawl,2026-11-12,claude-opus-5-5
-family,ling-3.1-flash,datasets_named,no,https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.1_TDS-Summary.pdf,,2026-11-12,claude-opus-5-5
-family,ling-3.1-flash,data_shares,no,https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.1_TDS-Summary.pdf,,2026-11-12,claude-opus-5-5
-family,ling-3.1-flash,pretraining_site,not stated,https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.1_TDS-Summary.pdf,,2026-11-12,claude-opus-5-5
-family,ling-3.1-flash,licence_text,mit,https://huggingface.co/inclusionAI/Ling-3.1-flash-1019,license: mit pipeline_tag: text-generation,2026-11-12,claude-opus-5-5
-family,ling-3.1-flash,licence_modified,no,https://huggingface.co/inclusionAI/Ling-3.1-flash-1019,,2026-11-12,claude-opus-5-5
-family,ling-3.1-flash,noncommercial,no,https://huggingface.co/inclusionAI/Ling-3.1-flash-1019,,2026-11-12,claude-opus-5-5
-family,ling-3.1-flash,use_policy_binding,no,https://huggingface.co/inclusionAI/Ling-3.1-flash-1019,,2026-11-12,claude-opus-5-5
-family,ling-3.1-flash,inherited_terms,no,https://huggingface.co/inclusionAI/Ling-3.1-flash-1019,,2026-11-12,claude-opus-5-5
-family,ling-3.1-flash,policy_updatable,no,https://huggingface.co/inclusionAI/Ling-3.1-flash-1019,,2026-11-12,claude-opus-5-5
 family,longcat-2.5,init_random,not stated,https://huggingface.co/meituan-longcat/LongCat-2.5,,2026-11-12,claude-opus-5-5
 family,longcat-2.5,data_downloadable,not stated,https://longcat.ai/blog/longcat-2.5/,,2026-11-12,claude-opus-5-5
 family,longcat-2.5,datasets_named,no,https://longcat.ai/blog/longcat-2.5/,,2026-11-12,claude-opus-5-5
@@ -1467,3 +1443,74 @@ family,mistral-5,noncommercial,no,https://huggingface.co/mistralai/NemoChonk-Nan
 family,mistral-5,use_policy_binding,no,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/LICENSE.md,,2026-12-17,claude-opus-5-5
 family,mistral-5,inherited_terms,no,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview,Pretrained from scratch with no base model,2026-12-17,claude-opus-5-5
 family,mistral-5,policy_updatable,no,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/LICENSE.md,,2026-12-17,claude-opus-5-5
+family,minervae,init_random,yes,https://minerva-ai.org/en/docs/tech-page,"MinervaE is trained from scratch, not adapted from an English model.",2026-12-19,claude-opus-5-5
+family,minervae,base_model,none,https://minerva-ai.org/en/docs/tech-page,"MinervaE is trained from scratch, not adapted from an English model.",2026-12-19,claude-opus-5-5
+family,minervae,data_downloadable,nearly all,https://minerva-ai.org/en/docs/tech-page,"uses only open data and is released with its weights, data and recipe",2026-12-19,claude-opus-5-5
+family,minervae,data_downloadable,nearly all,https://minerva-ai.org/en/docs/tech-page,The theses collection is used for training only and is not released with the data.,2026-12-19,claude-opus-5-5
+family,minervae,datasets_named,yes,https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Base,"Parallel: CCMatrix, OPUS-100, Europarl, ParaCrawl",2026-12-19,claude-opus-5-5
+family,minervae,data_shares,yes,https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Base,Share of processed tokens per stage,2026-12-19,claude-opus-5-5
+family,minervae,pretraining_site,Leonardo,https://minerva-ai.org/en/docs/tech-page,Pretraining was a single end-to-end run on the Leonardo CINECA supercomputer.,2026-12-19,claude-opus-5-5
+family,minervae,pretraining_site,Leonardo,https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Base,"512 NVIDIA A100 64GB (128 nodes, CINECA's Leonardo)",2026-12-19,claude-opus-5-5
+family,minervae,licence_text,apache-2.0,https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct,License: Apache License 2.0.,2026-12-19,claude-opus-5-5
+family,minervae,licence_modified,no,https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct,,2026-12-19,claude-opus-5-5
+family,minervae,noncommercial,no,https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct,,2026-12-19,claude-opus-5-5
+family,minervae,use_policy_binding,no,https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct,,2026-12-19,claude-opus-5-5
+family,minervae,inherited_terms,no,https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct,,2026-12-19,claude-opus-5-5
+family,minervae,policy_updatable,no,https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct,,2026-12-19,claude-opus-5-5
+family,bienenelfe-mini,init_random,yes,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini,Bienenelfe-Mini was trained from scratch and does not continue from a Bienenelfe checkpoint.,2026-12-19,claude-opus-5-5
+family,bienenelfe-mini,base_model,none,https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf,Model dependencies: None,2026-12-19,claude-opus-5-5
+family,bienenelfe-mini,data_downloadable,part,https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf,only parts of the datasets or subsets (or parts of subsets) have been used after cleaning and filtering,2026-12-19,claude-opus-5-5
+family,bienenelfe-mini,datasets_named,yes,https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf,List of large publicly available datasets: All of the listed datasets were not used as is.,2026-12-19,claude-opus-5-5
+family,bienenelfe-mini,data_shares,yes,https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf,"The pre-training corpus consists of approximately 62.5% English, 23.9% German and 13.6% source code.",2026-12-19,claude-opus-5-5
+family,bienenelfe-mini,pretraining_site,DE,https://aleph-alpha.com/downloads/bienenelfe_mini_-_tech_report.pdf,"They are built in Germany, trained in Germany and Finland",2026-12-19,claude-opus-5-5
+family,bienenelfe-mini,pretraining_site,FI,https://aleph-alpha.com/downloads/bienenelfe_mini_-_tech_report.pdf,"They are built in Germany, trained in Germany and Finland",2026-12-19,claude-opus-5-5
+family,bienenelfe-mini,licence_text,apache-2.0,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini,| Licence | Apache 2.0 |,2026-12-19,claude-opus-5-5
+family,bienenelfe-mini,licence_modified,no,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini,we do not impose conditions in addition to the license by e.g. implementing an acceptable use policy,2026-12-19,claude-opus-5-5
+family,bienenelfe-mini,noncommercial,no,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini,| Licence | Apache 2.0 |,2026-12-19,claude-opus-5-5
+family,bienenelfe-mini,use_policy_binding,no,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini,we do not impose conditions in addition to the license by e.g. implementing an acceptable use policy,2026-12-19,claude-opus-5-5
+family,bienenelfe-mini,inherited_terms,no,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini,,2026-12-19,claude-opus-5-5
+family,bienenelfe-mini,policy_updatable,no,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini,we do not impose conditions in addition to the license by e.g. implementing an acceptable use policy,2026-12-19,claude-opus-5-5
+family,testo,init_random,yes,https://huggingface.co/PleIAs/testo-3b,Trained from scratch on 70B tokens of SYNTH,2026-12-19,claude-opus-5-5
+family,testo,data_downloadable,part,https://pleias.ai/blog/testo,"We pretrained the model on 59B tokens of a new SYNTH corpus, seeded on Wikipedia, in nine languages",2026-12-19,claude-opus-5-5
+family,testo,datasets_named,yes,https://huggingface.co/PleIAs/testo-3b,Trained from scratch on 70B tokens of SYNTH,2026-12-19,claude-opus-5-5
+family,testo,data_shares,no,https://pleias.ai/blog/testo,,2026-12-19,claude-opus-5-5
+family,testo,pretraining_site,not stated,https://pleias.ai/blog/testo,,2026-12-19,claude-opus-5-5
+family,testo,licence_text,apache-2.0,https://huggingface.co/PleIAs/testo-3b,"Apache 2.0. For the data, cite",2026-12-19,claude-opus-5-5
+family,testo,licence_modified,no,https://huggingface.co/PleIAs/testo-3b,,2026-12-19,claude-opus-5-5
+family,testo,noncommercial,no,https://huggingface.co/PleIAs/testo-3b,,2026-12-19,claude-opus-5-5
+family,testo,use_policy_binding,no,https://huggingface.co/PleIAs/testo-3b,,2026-12-19,claude-opus-5-5
+family,testo,inherited_terms,no,https://huggingface.co/PleIAs/testo-3b,,2026-12-19,claude-opus-5-5
+family,testo,policy_updatable,no,https://huggingface.co/PleIAs/testo-3b,,2026-12-19,claude-opus-5-5
+family,medibaguette,init_random,yes,https://huggingface.co/PleIAs/medibaguette-2b-base,pretrained from scratch on 92B tokens at the NVIDIA Open Model Codefest,2026-12-19,claude-opus-5-5
+family,medibaguette,data_downloadable,part,https://huggingface.co/PleIAs/medibaguette-2b-base,45.9B tokens per epoch,2026-12-19,claude-opus-5-5
+family,medibaguette,datasets_named,yes,https://huggingface.co/PleIAs/medibaguette-2b-base,Shares of the rows (from a 1/64 sample): medical web text filtered from Ultra-FineWeb 65.5%,2026-12-19,claude-opus-5-5
+family,medibaguette,data_shares,yes,https://huggingface.co/PleIAs/medibaguette-2b-base,Shares of the rows (from a 1/64 sample): medical web text filtered from Ultra-FineWeb 65.5%,2026-12-19,claude-opus-5-5
+family,medibaguette,pretraining_site,not stated,https://huggingface.co/PleIAs/medibaguette-2b-base,,2026-12-19,claude-opus-5-5
+family,medibaguette,licence_text,apache-2.0,https://huggingface.co/PleIAs/medibaguette-2b-chat,The weights are released under the Apache-2.0 licence,2026-12-19,claude-opus-5-5
+family,medibaguette,licence_modified,no,https://huggingface.co/PleIAs/medibaguette-2b-chat,,2026-12-19,claude-opus-5-5
+family,medibaguette,noncommercial,no,https://huggingface.co/PleIAs/medibaguette-2b-chat,,2026-12-19,claude-opus-5-5
+family,medibaguette,use_policy_binding,no,https://huggingface.co/PleIAs/medibaguette-2b-chat,Part of it was generated or translated with Gemma 3 models (the Gemma Terms of Use apply to those outputs).,2026-12-19,claude-opus-5-5
+family,medibaguette,inherited_terms,no,https://huggingface.co/PleIAs/medibaguette-2b-chat,,2026-12-19,claude-opus-5-5
+family,medibaguette,policy_updatable,no,https://huggingface.co/PleIAs/medibaguette-2b-chat,,2026-12-19,claude-opus-5-5
+family,muse-glimmer-1.5,init_random,not stated,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B,,2026-12-19,claude-opus-5-5
+family,muse-glimmer-1.5,data_downloadable,not stated,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B,,2026-12-19,claude-opus-5-5
+family,muse-glimmer-1.5,datasets_named,no,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B,"Multimodal content sourced from publicly available data, data provided by third parties and information from Meta's products and services",2026-12-19,claude-opus-5-5
+family,muse-glimmer-1.5,data_shares,no,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B,,2026-12-19,claude-opus-5-5
+family,muse-glimmer-1.5,pretraining_site,not stated,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B,,2026-12-19,claude-opus-5-5
+family,muse-glimmer-1.5,licence_text,apache-2.0,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/LICENSE,"Apache License Version 2.0, January 2004",2026-12-19,claude-opus-5-5
+family,muse-glimmer-1.5,licence_modified,no,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/LICENSE,"Apache License Version 2.0, January 2004",2026-12-19,claude-opus-5-5
+family,muse-glimmer-1.5,noncommercial,no,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B,Muse Glimmer 1.5 is intended for commercial and research use.,2026-12-19,claude-opus-5-5
+family,muse-glimmer-1.5,use_policy_binding,yes,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B,in any other way that is prohibited by the Apache 2.0 License terms or the Muse Glimmer 1.5 Usage Policy,2026-12-19,claude-opus-5-5
+family,muse-glimmer-1.5,inherited_terms,no,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B,,2026-12-19,claude-opus-5-5
+family,muse-glimmer-1.5,policy_updatable,yes,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/USAGE_POLICY.md,The most recent copy of this policy can be found at,2026-12-19,claude-opus-5-5
+family,ling-3.2,init_random,not stated,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
+family,ling-3.2,data_downloadable,not stated,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
+family,ling-3.2,datasets_named,no,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
+family,ling-3.2,data_shares,no,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
+family,ling-3.2,pretraining_site,not stated,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
+family,ling-3.2,licence_text,mit,https://huggingface.co/inclusionAI/Ling-3.2-flash,License: mit,2026-12-19,claude-opus-5-5
+family,ling-3.2,licence_modified,no,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
+family,ling-3.2,noncommercial,no,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
+family,ling-3.2,use_policy_binding,no,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
+family,ling-3.2,inherited_terms,no,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
+family,ling-3.2,policy_updatable,no,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5

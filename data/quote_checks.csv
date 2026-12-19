@@ -416,10 +416,6 @@ a9758b2fdaf8b3df,https://arxiv.org/abs/2607.20062,found,snapshot; live 2607.2006
 a58c6ed77ab010dd,https://huggingface.co/upstage/Solar-Open2-250B/blob/main/LICENSE,found,snapshot; live LICENSE,2026-11-21
 51fe55f130423d73,https://huggingface.co/upstage/Solar-Open2-250B/blob/main/LICENSE,found,snapshot; live LICENSE,2026-11-21
 18a968aabd39b3be,https://huggingface.co/upstage/Solar-Open2-250B/blob/main/LICENSE,found,snapshot; live LICENSE,2026-11-21
-6b8e21334329fd70,https://aial.ie/research/gpai-training-transparency/evals/meta-muse-glimmer/,found,snapshot,2026-11-21
-061d4126e4c33fed,https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster/,found,snapshot,2026-11-21
-4cd33f65cfcd127d,https://huggingface.co/meta-models/Muse-Glimmer-30B,found,snapshot; live README.md,2026-11-21
-42d21a0cd86f521d,https://huggingface.co/meta-models/Muse-Glimmer-30B,found,snapshot; live README.md,2026-11-21
 a875ec2dbafeb0cf,https://arxiv.org/abs/2504.18225,found,snapshot; live 2504.18225,2026-11-21
 7620454d1f0aab4a,https://huggingface.co/PleIAs/Pleias-RAG-1B,found,snapshot; live README.md,2026-11-21
 0575b62d6c10ac6b,https://arxiv.org/abs/2504.18225,found,snapshot; live 2504.18225,2026-11-21
@@ -559,9 +555,6 @@ b986368b192a43fe,https://huggingface.co/baidu/ERNIE-5.5-Flash-Base,found,snapsho
 35933f04fbfd2052,https://huggingface.co/baidu/ERNIE-5.5-Flash-Base/blob/main/LICENSE,found,snapshot failed (URLError); live; live LICENSE,2026-11-21
 67fcd3dfb021f2ec,https://huggingface.co/baidu/ERNIE-5.5-Flash-Base/blob/main/LICENSE,found,snapshot failed (URLError); live; live LICENSE,2026-11-21
 b7c885cd3cd6ba4b,https://huggingface.co/baidu/ERNIE-5.5-Flash-Base/blob/main/LICENSE,found,snapshot failed (URLError); live; live LICENSE,2026-11-21
-441d8dfb07c89198,https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.1_TDS-Summary.pdf,found,snapshot failed (URLError); live,2026-11-21
-9c5e81a0bb91ed6d,https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.1_TDS-Summary.pdf,found,snapshot failed (URLError); live,2026-11-21
-6ca109784a32e78c,https://huggingface.co/inclusionAI/Ling-3.1-flash-1019,found,snapshot failed (URLError); live; live README.md,2026-11-21
 a95eba81fc0adddc,https://huggingface.co/meituan-longcat/LongCat-2.5/blob/main/LICENSE,found,snapshot failed (URLError); live; live LICENSE,2026-11-21
 d549a5050bcc015e,https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B/blob/main/Public-Summary-of-Training-Content.pdf,found,live; live Public-Summary-of-Training-Content.pdf,2026-11-21
 5ba307d68887a8c9,https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B/blob/main/Olala-v1.0-mini.pdf,found,live; live Olala-v1.0-mini.pdf,2026-11-21
@@ -743,3 +736,33 @@ e9d061b97fd55b62,https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/LICENSE,fou
 eba08ee0e8d2a3df,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/LICENSE.md,found,live; live LICENSE.md,2026-12-17
 6cfafb7652834230,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/LICENSE.md,found,live; live LICENSE.md,2026-12-17
 0195b3d1d1df825b,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview,found,live; live README.md,2026-12-17
+8b169f94d35387ac,https://minerva-ai.org/en/docs/tech-page,found,live,2026-12-19
+69d4501475ab43b9,https://minerva-ai.org/en/docs/tech-page,found,live,2026-12-19
+e76e3aa3a42ccd1d,https://minerva-ai.org/en/docs/tech-page,found,live,2026-12-19
+44fc12bd97d34b8d,https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Base,found,live; live README.md,2026-12-19
+acc608a74f0c9bf8,https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Base,found,live; live README.md,2026-12-19
+4af489eddf411c3c,https://minerva-ai.org/en/docs/tech-page,found,live,2026-12-19
+0e278690677ae956,https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Base,found,live; live README.md,2026-12-19
+dee5f0dc8c1565bb,https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct,found,live; live README.md,2026-12-19
+f80151cda39fa481,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini,found,live; live README.md,2026-12-19
+d9d90135ad1a4f1b,https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf,found,live,2026-12-19
+183db0d5ee57e52b,https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf,found,live,2026-12-19
+be2e82a421e614c6,https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf,found,live,2026-12-19
+b6545ab3042a5253,https://aleph-alpha.com/downloads/bienenelfe_mini_-_data_summary.pdf,found,live,2026-12-19
+7e524c5369488f73,https://aleph-alpha.com/downloads/bienenelfe_mini_-_tech_report.pdf,found,live,2026-12-19
+d271131512d0fb51,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini,found,live; live README.md,2026-12-19
+d98c081064e4dd10,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini,found,live; live README.md,2026-12-19
+a6bedd5c3f1c71d0,https://huggingface.co/PleIAs/testo-3b,found,live; live README.md,2026-12-19
+17c7ef76aeb0cabf,https://pleias.ai/blog/testo,found,live,2026-12-19
+361a24db484d79c8,https://huggingface.co/PleIAs/testo-3b,found,live; live README.md,2026-12-19
+15288c780ce61ad3,https://huggingface.co/PleIAs/medibaguette-2b-base,found,live; live README.md,2026-12-19
+5817442f39772368,https://huggingface.co/PleIAs/medibaguette-2b-base,found,live; live README.md,2026-12-19
+ae38ae089294a5a5,https://huggingface.co/PleIAs/medibaguette-2b-base,found,live; live README.md,2026-12-19
+61b7fb010600f74b,https://huggingface.co/PleIAs/medibaguette-2b-chat,found,live; live README.md,2026-12-19
+dc994a36530a01ba,https://huggingface.co/PleIAs/medibaguette-2b-chat,found,live; live README.md,2026-12-19
+649fc113929f2315,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B,found,live; live README.md,2026-12-19
+a8d93b0cb25d18d4,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/LICENSE,found,live; live LICENSE,2026-12-19
+e441cb48e5b37107,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B,found,live; live README.md,2026-12-19
+0544f31261405ccf,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B,found,live; live README.md,2026-12-19
+d84cf60696b5682b,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/USAGE_POLICY.md,found,live; live USAGE_POLICY.md,2026-12-19
+aea9a934d0113442,https://huggingface.co/inclusionAI/Ling-3.2-flash,found,live; live README.md,2026-12-19
