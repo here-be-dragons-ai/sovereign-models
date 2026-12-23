@@ -4,6 +4,8 @@ alia-40b,loads,llama,,2026-12-01,0.8.1
 amalia-9b-0626,loads,llama,,2026-12-01,0.8.1
 apertus-1.5-70b,unsupported,apertus1p5,not in the release; port open as Blaizzy/mlx-vlm#1847,2026-12-01,0.8.1
 apertus-1.5-8b,unsupported,apertus1p5,not in the release; port open as Blaizzy/mlx-vlm#1847,2026-12-01,0.8.1
+bggpt-4-g4-31b,loads,gemma4,,2026-12-23,0.8.6
+bggpt-4-q3.8-27b,loads,qwen3_5,,2026-12-23,0.8.6
 bggpt-gemma-3-27b-it,loads,gemma3,,2026-12-01,0.8.1
 bielik-11b-v3.2,not checked,,config.json: HTTP 403 (gated?),2026-12-01,0.8.1
 bienenelfe-mini,unsupported,bienenelfe1,model type not in mlx-vlm,2026-12-19,0.8.5
@@ -35,8 +37,8 @@ gams3-12b-instruct,loads,gemma3_text,,2026-12-01,0.8.1
 gemma-4-26b-a4b,loads,gemma4,,2026-12-01,0.8.1
 gemma-4-31b,loads,gemma4,,2026-12-01,0.8.1
 gervasio-70b-ptpt,loads,llama,,2026-12-01,0.8.1
-glm-5.3,loads,glm_moe_dsa,"FP8 release, scales not checked",2026-12-01,0.8.1
 glm-5.3-flash,loads,glm5_next,"FP8 release, scales not checked",2026-12-01,0.8.1
+glm-5.4,unsupported,glm_loop,model type not in mlx-vlm,2026-12-23,0.8.6
 gpt-oss-120b,not checked,gpt_oss,mxfp4 release: the load check covers bf16 and FP8 weights only,2026-12-01,0.8.1
 gpt-oss-20b,not checked,gpt_oss,mxfp4 release: the load check covers bf16 and FP8 weights only,2026-12-01,0.8.1
 gpt-oss-swallow-120b-rl,fails,gpt_oss,"108 missing, e.g. language_model.model.layers.0.mlp.experts.gate_proj.weight; 108 unexpected, e.g. language_model.model.layers.0.mlp.experts.gate_proj",2026-12-01,0.8.1
@@ -99,6 +101,7 @@ plamo-3-nict-2604-31b-base,not checked,,config.json: HTTP 403 (gated?),2026-12-0
 pleias-rag-1b,loads,llama,,2026-12-01,0.8.1
 pllum-12b-chat-2512,loads,mistral,,2026-12-01,0.8.1
 poro-2-8b,loads,llama,,2026-12-01,0.8.1
+poro-3-35b-a3b,loads,qwen3_5_moe,,2026-12-23,0.8.6
 prelude-9b-base,loads,qwen3,,2026-12-03,0.8.1
 qwen-sea-lion-v5-27b,loads,qwen3_5,,2026-12-01,0.8.1
 qwen-sea-lion-v5-397b-a17b-plus,loads,qwen4_exp,,2026-12-01,0.8.1
@@ -107,6 +110,7 @@ qwen3.8-27b,loads,qwen3_5,,2026-12-01,0.8.1
 qwen3.8-flash-next,loads,qwen4_exp,,2026-12-01,0.8.1
 qwen4-35b-a3b,loads,qwen4_moe,,2026-12-07,0.8.3
 raon-1-mini,not checked,raon1_mini,mxfp8 release: the load check covers bf16 and FP8 weights only,2026-12-01,0.8.1
+relic-y2k-20b-chat,loads,qwen3,,2026-12-23,0.8.6
 salamandra-7b,loads,llama,,2026-12-01,0.8.1
 sarvam-105b-1711,unsupported,sarvam_mla,model type not in mlx-vlm,2026-12-01,0.8.1
 sarvam-30b,unsupported,sarvam_moe,model type not in mlx-vlm,2026-12-01,0.8.1
@@ -117,6 +121,7 @@ teuken-7b-instruct-0.6,loads,llama,,2026-12-01,0.8.1
 tildeopen-30b,loads,llama,,2026-12-01,0.8.1
 tiny-aya-global,not checked,,config.json: HTTP 403 (gated?),2026-12-01,0.8.1
 velvet-14b,not checked,,config.json: HTTP 403 (gated?),2026-12-01,0.8.1
+velvet2-12b-a2.7b,not checked,,config.json: HTTP 403 (gated?),2026-12-23,0.8.6
 velvet2-3b,not checked,,config.json: HTTP 403 (gated?),2026-12-01,0.8.1
 viking-33b,loads,llama,,2026-12-01,0.8.1
 villanova2-15b-a3b,not checked,,config.json: HTTP 403 (gated?),2026-12-01,0.8.1

@@ -636,7 +636,6 @@ qwen3.8-27b,Anbeeld/Qwen3.8-27B-GGUF-Bartowski-SINQ,gguf,Qwen3.8-27B-IQ2_XXS-SIN
 qwen3.8-27b,incoai/Qwen3.8-27B-DFlash2-GGUF,gguf,Qwen3.8-27B-DFlash2-Q4_K_M.gguf,differs,diff: data/template_diffs/incoai__Qwen3.8-27B-DFlash2-GGUF.diff,content condition;long string literal,da00e52a9e791655,2026-12-01
 qwen3.8-27b,Arki05/Qwen3.8-27B-GGUF,gguf,Qwen3.8-27B-2.16bpw.gguf,differs,diff: data/template_diffs/Arki05__Qwen3.8-27B-GGUF.diff,content condition;long string literal,349dd875ac1d804b,2026-12-01
 qwen3.8-27b,prithivMLmods/Qwen3.8-27B-GGUF,gguf,Qwen3.8-27B.Q2_K.gguf,differs,diff: data/template_diffs/prithivMLmods__Qwen3.8-27B-GGUF.diff,content condition;long string literal,da00e52a9e791655,2026-12-01
-qwen3.8-27b,QQZ2026/Qwen3.8-27B-ZeroRefusal-UD-IQ4_XS-MTP-GGUF,gguf,Qwen3.8-27B-ZeroRefusal-UD-IQ4_XS-V3-Final-MTP.gguf,differs,diff: data/template_diffs/QQZ2026__Qwen3.8-27B-ZeroRefusal-UD-IQ4_XS-MTP-GGUF.diff,content condition;long string literal,da00e52a9e791655,2026-12-01
 qwen3.8-27b,mradermacher/Qwen3.8-27B-GGUF,gguf,Qwen3.8-27B.Q2_K.gguf,differs,diff: data/template_diffs/mradermacher__Qwen3.8-27B-GGUF.diff,content condition;long string literal,da00e52a9e791655,2026-12-01
 qwen3.8-27b,Abiray/Qwen3.8-27B-Q4_K_M-GGUF,gguf,Qwen3.8-27B-Q4_K_M.gguf,differs,diff: data/template_diffs/Abiray__Qwen3.8-27B-Q4_K_M-GGUF.diff,content condition;long string literal,da00e52a9e791655,2026-12-01
 qwen3.8-27b,6block/Qwen3.8-27B-GGUF,gguf,mtp-Qwen3.8-27B-Q8_0.gguf,differs,diff: data/template_diffs/6block__Qwen3.8-27B-GGUF.diff,content condition;long string literal,da00e52a9e791655,2026-12-01
@@ -736,16 +735,6 @@ deepseek-v4-pro-0813,qtum/DeepSeek-V4-Pro-0813-GGUF,gguf,DeepSeek-V4-Pro-0813-Q3
 deepseek-v4-pro-0813,ryant0000/DeepSeek-V4-Pro-0813-gguf,gguf,Q4_1/DeepSeek-V4-Pro-Q4_1-00001-of-00005.gguf,not checked,no chat template in the build,,,2026-12-01
 deepseek-v4-pro-0813,DevQuasar/deepseek-ai.DeepSeek-V4-Pro-0813-GGUF,gguf,Q4_K_M/deepseek-ai.DeepSeek-V4-Pro-0813.Q4_K_M-00001-of-00076.gguf,not checked,original has no template to compare,long string literal,bcc5c879c74574d6,2026-12-01
 deepseek-v4-pro-0813,pokey2025/dspark-DeepSeek-V4-Pro-0813.gguf,gguf,dspark-DeepSeek-V4-Pro-0813-IQ3_XXS-imx.gguf,not checked,original has no template to compare,long string literal,bcc5c879c74574d6,2026-12-01
-glm-5.3,zai-org/GLM-5.3,original,chat_template.jinja,reference,,content condition;long string literal,900953e56aee1dfe,2026-12-01
-glm-5.3,unsloth/GLM-5.3-GGUF,gguf,UD-IQ1_M/GLM-5.3-UD-IQ1_M-00001-of-00006.gguf,equivalent,diff: data/template_diffs/unsloth__GLM-5.3-GGUF.diff,content condition;long string literal,4805dfd8a01fb29a,2026-12-01
-glm-5.3,Scantist/GLM-5.3-SLIM-GGUF,gguf,GLM-5.3-UD-IQ2_M-E192-00001-of-00006.gguf,equivalent,diff: data/template_diffs/Scantist__GLM-5.3-SLIM-GGUF.diff,content condition;long string literal,4805dfd8a01fb29a,2026-12-01
-glm-5.3,peasantsmith/GLM-5.3-Maya-GGUF,gguf,refusal-directions/GLM-5.3-refusal-direction.gguf,not checked,no chat template in the build,,,2026-12-01
-glm-5.3,SixVolts/GLM-5.3-ewaste-edition-GGUF,gguf,GLM-5.3-MTP-Q3_K_M-sc.gguf,equivalent,diff: data/template_diffs/SixVolts__GLM-5.3-ewaste-edition-GGUF.diff,content condition;long string literal,93421a9524f51694,2026-12-01
-glm-5.3,DevQuasar/zai-org.GLM-5.3-GGUF,gguf,Q6_K/zai-org.GLM-5.3.Q6_K-00001-of-00046.gguf,equivalent,diff: data/template_diffs/DevQuasar__zai-org.GLM-5.3-GGUF.diff,content condition;long string literal,ccbe3e5bc0fecd1d,2026-12-01
-glm-5.3,autotrust/GLM-5.3-GGUF-DGX-Spark,gguf,GLM-5.3-Q2-DGX-Spark-00001-of-00004.gguf,equivalent,diff: data/template_diffs/autotrust__GLM-5.3-GGUF-DGX-Spark.diff,content condition;long string literal,93421a9524f51694,2026-12-01
-glm-5.3,Coder40-95/GLM-5.3-GGUF,gguf,UD-IQ1_M/GLM-5.3-UD-IQ1_M-00001-of-00006.gguf,equivalent,diff: data/template_diffs/Coder40-95__GLM-5.3-GGUF.diff,content condition;long string literal,4805dfd8a01fb29a,2026-12-01
-glm-5.3,muzzy/GLM-5.3-GGUF,gguf,IQ1_KT/GLM-5.3-IQ1_KT-00001-of-00015.gguf,equivalent,diff: data/template_diffs/muzzy__GLM-5.3-GGUF.diff,content condition;long string literal,ccbe3e5bc0fecd1d,2026-12-01
-glm-5.3,killy369/GLM-5.3-UD-Q3_K_XL-a5-GGUF,gguf,UD-Q3_K_XL-a5/GLM-5.3-UD-Q3_K_XL-a5-00001-of-00009.gguf,equivalent,diff: data/template_diffs/killy369__GLM-5.3-UD-Q3_K_XL-a5-GGUF.diff,content condition;long string literal,4805dfd8a01fb29a,2026-12-01
 glm-5.3-flash,zai-org/GLM-5.3-Flash,original,chat_template.jinja,reference,,content condition;long string literal,45568c4b7296cfc6,2026-12-01
 glm-5.3-flash,peasantsmith/GLM-5.3-Flash-Maya-GGUF,gguf,refusal-directions/GLM-5.3-Flash-refusal-direction.gguf,not checked,no chat template in the build,,,2026-12-01
 glm-5.3-flash,unsloth/GLM-5.3-Flash-GGUF,gguf,BF16/GLM-5.3-Flash-BF16-00001-of-00014.gguf,equivalent,diff: data/template_diffs/unsloth__GLM-5.3-Flash-GGUF.diff,content condition;long string literal,b91a3cea0ca27224,2026-12-01
@@ -1377,10 +1366,30 @@ muse-glimmer-1.5-30b,noMasGPUs/Muse-Glimmer-1.5-30B-CoffeyRoast-GGUF,gguf,dflash
 muse-glimmer-1.5-30b,Akahsizrr/Muse-Glimmer-1.5-30B-KLDQ-v4-GGUF,gguf,Muse-Glimmer-1.5-30B-KLDQ-v4-MCKP-IQ3_XXS.gguf,identical,,date or time;long string literal,f10d185e9037517d,2026-12-19
 muse-glimmer-1.5-30b,notschmee/Muse-Glimmer-1.5-30B,gguf,Muse-Glimmer-1.5-30B-Q2_K.gguf,identical,,date or time;long string literal,f10d185e9037517d,2026-12-19
 muse-glimmer-1.5-30b,superbolt-labs/Muse-Glimmer-1.5-30B-GGUF,gguf,dflash-Muse-Glimmer-1.5-30B-NVFP4.gguf,identical,,date or time;long string literal,f10d185e9037517d,2026-12-19
-muse-glimmer-1.5-30b,alesha-pro/Muse-Glimmer-1.5-30B-refusal-direction,gguf,Muse-Glimmer-1.5-30B-refusal-direction.gguf,not checked,no chat template in the build,,,2026-12-19
 muse-glimmer-1.5-30b,DevQuasar/meta-models.Muse-Glimmer-1.5-30B-GGUF,gguf,Q2_K/meta-models.Muse-Glimmer-1.5-30B.f16.gguf.Q2_K.gguf,identical,,date or time;long string literal,f10d185e9037517d,2026-12-19
 ling-3.2-flash,inclusionAI/Ling-3.2-flash,original,chat_template.jinja,reference,,content condition;long string literal,b303a55c6971735b,2026-12-19
 ling-3.2-flash,vultr/Ling-3.2-flash-GGUF,gguf,Ling-3.2-flash-Q5_K_M-00001-of-00003.gguf,identical,,content condition;long string literal,b303a55c6971735b,2026-12-19
 ling-3.2-flash,Xylolabs/Ling-3.2-flash-GGUF,gguf,mtp-Ling-3.2-flash-Q4_K_M.gguf,identical,,content condition;long string literal,b303a55c6971735b,2026-12-19
 ling-3.2-flash,Baekpica/Ling-3.2-flash-VQ-GGUF,gguf,mtp-native.gguf,not checked,no chat template in the build,,,2026-12-19
 ling-3.2-flash,Lowkey-Loki/Ling-3.2-flash-IQ2_M-GGUF,gguf,Ling-3.2-flash-IQ2_M-00001-of-00006.gguf,identical,,content condition;long string literal,b303a55c6971735b,2026-12-19
+velvet2-12b-a2.7b,AlmawaveLabs/Velvet2-12B-A2.7B,original,,not checked,download failed: HTTP Error 403: Forbidden,,,2026-12-23
+bggpt-4-q3.8-27b,INSAIT-Institute/BgGPT-4-Q3.8-27B,original,chat_template.jinja,reference,,content condition;long string literal,da00e52a9e791655,2026-12-23
+bggpt-4-q3.8-27b,mradermacher/BgGPT-4-Q3.8-27B-i1-GGUF,gguf,BgGPT-4-Q3.8-27B.i1-IQ1_S.gguf,identical,,content condition;long string literal,da00e52a9e791655,2026-12-23
+bggpt-4-q3.8-27b,INSAIT-Institute/BgGPT-4-Q3.8-27B-GGUF,gguf,BgGPT-4-Q3.8-27B-IQ3_XXS.gguf,identical,,content condition;long string literal,da00e52a9e791655,2026-12-23
+bggpt-4-q3.8-27b,mradermacher/BgGPT-4-Q3.8-27B-GGUF,gguf,BgGPT-4-Q3.8-27B.Q2_K.gguf,identical,,content condition;long string literal,da00e52a9e791655,2026-12-23
+bggpt-4-g4-31b,INSAIT-Institute/BgGPT-4-G4-31B,original,chat_template.jinja,reference,,long string literal,d7d4d0047903c0c9,2026-12-23
+bggpt-4-g4-31b,mradermacher/BgGPT-4-G4-31B-i1-GGUF,gguf,BgGPT-4-G4-31B.i1-IQ1_S.gguf,identical,,long string literal,d7d4d0047903c0c9,2026-12-23
+bggpt-4-g4-31b,mradermacher/BgGPT-4-G4-31B-GGUF,gguf,BgGPT-4-G4-31B.Q2_K.gguf,identical,,long string literal,d7d4d0047903c0c9,2026-12-23
+bggpt-4-g4-31b,INSAIT-Institute/BgGPT-4-G4-31B-GGUF,gguf,BgGPT-4-G4-31B-assistant-Q4_K.gguf,not checked,no chat template in the build,,,2026-12-23
+poro-3-35b-a3b,LumiOpen/Poro-3-35B-A3B,original,chat_template.jinja,reference,,content condition;long string literal,ff83a9ddf5650de6,2026-12-23
+poro-3-35b-a3b,mradermacher/Poro-3-35B-A3B-GGUF,gguf,Poro-3-35B-A3B.Q2_K.gguf,identical,,content condition;long string literal,ff83a9ddf5650de6,2026-12-23
+poro-3-35b-a3b,mradermacher/Poro-3-35B-A3B-i1-GGUF,gguf,Poro-3-35B-A3B.i1-IQ1_S.gguf,identical,,content condition;long string literal,ff83a9ddf5650de6,2026-12-23
+relic-y2k-20b-chat,GeneralReasoning/Relic-Y2K-20B-Chat,original,chat_template.jinja,reference,,,493a6d458033e32e,2026-12-23
+relic-y2k-20b-chat,bartowski/GeneralReasoning_Relic-Y2K-20B-Chat-GGUF,gguf,GeneralReasoning_Relic-Y2K-20B-Chat-IQ2_XS.gguf,identical,,,493a6d458033e32e,2026-12-23
+relic-y2k-20b-chat,ngxson/Relic-Y2K-20B-Chat-GGUF,gguf,Relic-Y2K-20B-Chat-Q4_K_M.gguf,identical,,,493a6d458033e32e,2026-12-23
+relic-y2k-20b-chat,ggufvault/Relic-Y2K-20B-Chat-i1-GGUF,gguf,Relic-Y2K-20B-Chat.i1-IQ4_XS.gguf,identical,,,493a6d458033e32e,2026-12-23
+relic-y2k-20b-chat,ultimatechris/Relic-Y2K-20B-Chat-GGUF,gguf,Relic-Y2K-20B-Chat-IQ2_M.gguf,identical,,,493a6d458033e32e,2026-12-23
+relic-y2k-20b-chat,gghfez/Relic-Y2K-20B-Chat-GGUF,gguf,Relic-Y2K-20B-Chat-Q8_0.gguf,identical,,,493a6d458033e32e,2026-12-23
+relic-y2k-20b-chat,ggufvault/Relic-Y2K-20B-Chat-GGUF,gguf,Relic-Y2K-20B-Chat-Q4_K_M.gguf,identical,,,493a6d458033e32e,2026-12-23
+relic-y2k-20b-chat,Xylolabs/Relic-Y2K-20B-Chat-GGUF,gguf,Relic-Y2K-20B-Chat-IQ4_NL.gguf,identical,,,493a6d458033e32e,2026-12-23
+glm-5.4,zai-org/GLM-5.4,original,chat_template.jinja,reference,,content condition;long string literal,45568c4b7296cfc6,2026-12-23

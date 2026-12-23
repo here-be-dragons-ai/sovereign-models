@@ -384,3 +384,10 @@ date,model,field,old,new,reason
 2026-12-19,muse-glimmer-1.5-30b,model,,listed,"New comparison model: Muse Glimmer 1.5 30B (Meta, released 2026-12-18), successor of Muse Glimmer 30B; its card binds use to an updatable usage policy"
 2026-12-19,muse-glimmer-30b,model,listed,,Replaced by Muse Glimmer 1.5 30B (one or two current flagships per provider)
 2026-12-19,testo-3b,model,,listed,"New: Testo-3B, an early Pleias checkpoint trained from scratch on synthetic SYNTH data (2026-12-16); tier B because the training site is not stated"
+2026-12-23,bggpt-4-g4-31b,model,,listed,"New: BgGPT-4-G4-31B by INSAIT (released 2026-12-21), a Bulgarian adaptation of Gemma 4 31B under Apache-2.0; tier C because of the non-European base model"
+2026-12-23,bggpt-4-q3.8-27b,model,,listed,"New: BgGPT-4-Q3.8-27B by INSAIT (released 2026-12-21), a Bulgarian adaptation of Qwen3.8-27B under Apache-2.0; tier C because of the non-European base model"
+2026-12-23,glm-5.3,model,listed,,Replaced by GLM-5.4 (one or two current flagships per provider)
+2026-12-23,glm-5.4,model,,listed,"New comparison model: GLM-5.4 (Z.ai, weights public 2026-12-23), successor of GLM-5.3; its licence lowers the revenue threshold for Z.ai's security review of MaaS operators from USD 10B to USD 1B"
+2026-12-23,poro-3-35b-a3b,model,,listed,"New: Poro 3 35B-A3B by AMD Silo AI with TurkuNLP (released 2026-12-22), continued pre-training of Qwen3.5-35B-A3B-Base with data mix and code published; tier C because of the non-European base model"
+2026-12-23,relic-y2k-20b-chat,model,,listed,"New: Relic-Y2K-20B-Chat by General Reasoning, London (released 2026-12-17), trained from scratch on text written before 2000; tier B because the data is described by category only and the training site is not stated"
+2026-12-23,velvet2-12b-a2.7b,model,,listed,"New: Velvet2 12B-A2.7B by Almawave (released 2026-12-22), a MoE trained from scratch on Leonardo covering all 24 EU languages; tier B like Velvet2 3B because no datasets are named"

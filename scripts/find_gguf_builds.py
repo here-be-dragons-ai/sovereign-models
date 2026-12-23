@@ -41,7 +41,7 @@ def search(base):
 
 # Name markers of modified weights (not plain quantizations) that still declare
 # the original as their quantized base.
-MODIFIED = re.compile(r"abliterat|uncensor|heretic|merge|lora|distill|finetun|[-_]rp\d*\b", re.I)
+MODIFIED = re.compile(r"abliterat|uncensor|heretic|refusal|merge|lora|distill|finetun|[-_]rp\d*\b", re.I)
 
 
 def same_model(original, candidate):

@@ -270,3 +270,5 @@ medibaguette,pretraining,TranslateGemma 12B,foreign,"translating MIRIAD question
 medibaguette,pretraining,Gemma 3 models,foreign,generating or translating part of the medical SYNTH mix (models not named individually)
 medibaguette,posttraining,Gemma-4-31B-it,foreign,writing the round-2 RL conversations and their rubrics
 medibaguette,judge,Gemma-4-31B-it,foreign,rubric reward judge in RL round 2
+poro-3,posttraining,Gemma-4-31B-it,foreign,generating the responses (reasoning traces and answers) of the Silo-SFT-v1 data and translating the SFT and RL data into Finnish
+poro-3,judge,Qwen3.8-27B,foreign,LLM judge of the response-quality RL environment

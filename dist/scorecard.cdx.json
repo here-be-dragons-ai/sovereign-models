@@ -2,10 +2,10 @@
  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
  "bomFormat": "CycloneDX",
  "specVersion": "1.6",
- "serialNumber": "urn:uuid:dfb668c7-ca3e-56c2-8e36-3a4423cd5656",
+ "serialNumber": "urn:uuid:8bf22992-3dbe-524c-9125-fb90dd30a740",
  "version": 1,
  "metadata": {
-  "timestamp": "2026-12-19T00:00:00Z",
+  "timestamp": "2026-12-23T00:00:00Z",
   "component": {
    "type": "data",
    "bom-ref": "sovereign-models-scorecard",
@@ -19,7 +19,7 @@
     ]
    },
    "name": "sovereign-models-scorecard",
-   "version": "2026-12-19",
+   "version": "2026-12-23",
    "description": "Open-weight language models rated on sovereignty from a European point of view: provider and control, origin of the weights, licence, training data and compute. Tiers are computed by rules; every fact has a source.",
    "licenses": [
     {
@@ -9826,6 +9826,235 @@
   },
   {
    "type": "machine-learning-model",
+   "bom-ref": "model:relic-y2k-20b-chat",
+   "supplier": {
+    "name": "General Reasoning (General Reasoning Ltd)",
+    "address": {
+     "country": "GB"
+    }
+   },
+   "manufacturer": {
+    "name": "General Reasoning (General Reasoning Ltd)",
+    "address": {
+     "country": "GB"
+    }
+   },
+   "group": "GeneralReasoning",
+   "name": "Relic-Y2K-20B-Chat",
+   "version": "1a4170aab71bb16ebc1455c1d95ab3f3d8293e44",
+   "description": "Relic-Y2K-20B-Chat by General Reasoning (General Reasoning Ltd) (GB). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/GeneralReasoning/Relic-Y2K-20B-Chat@1a4170aab71bb16ebc1455c1d95ab3f3d8293e44",
+   "pedigree": {
+    "notes": "Origin of the weights: scratch"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat/tree/1a4170aab71bb16ebc1455c1d95ab3f3d8293e44",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-23"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat/blob/1a4170aab71bb16ebc1455c1d95ab3f3d8293e44/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://find-and-update.company-information.service.gov.uk/company/16515063",
+     "comment": "notes: GENERAL REASONING LTD, company number 16515063, incorporated on 12 June 2025, registered office 9th Floor 107 Cheapside, London [issuer: official; checked: yes; scope: provider; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185054/https://find-and-update.company-information.service.gov.uk/company/16515063]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://find-and-update.company-information.service.gov.uk/company/16515063/persons-with-significant-control",
+     "comment": "control: 'The company knows or has reasonable cause to believe that there is no registrable person or registrable relevant legal entity in relation to the company' [issuer: official; checked: yes; scope: provider; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185209/https://find-and-update.company-information.service.gov.uk/company/16515063/persons-with-significant-control]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://gr.inc/careers",
+     "comment": "notes: 'A small team of researchers and engineers in Shoreditch, London. Before GR we drove open models at Meta' [issuer: provider; checked: yes; scope: provider; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185312/https://www.gr.inc/careers]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: not listed (2026-12-23) [issuer: official; checked: yes; scope: provider; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+     "comment": "provider_id: Developer: General Reasoning; published in the GeneralReasoning organisation [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185610/https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+     "comment": "origin: 'Relic-Y2K is trained from scratch in three stages.' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185610/https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+     "comment": "license_class: 'Copyright 2026 General Reasoning. Released under the Apache License 2.0.' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185610/https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+     "comment": "terms_can_change: plain Apache 2.0, no use policy [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185610/https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+     "comment": "data: 'public-domain books, early web content, government documents, scientific literature and source code'; categories only [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185610/https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://gr.inc/releases/relic",
+     "comment": "compute: not stated (technical report announced for the new year) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261221223848/https://www.gr.inc/releases/relic]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+     "comment": "training_hardware: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185610/https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+     "comment": "ai_act_summary: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185610/https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://gr.inc/releases/relic",
+     "comment": "teacher_status: mid-training traces from 'modern models' and an AI judge in RL; models not named [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261221223848/https://www.gr.inc/releases/relic]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+     "comment": "recipe: weights and inference code only; technical report to follow [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185610/https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+     "comment": "languages: language: en (card metadata) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185610/https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "modelArchitecture": "qwen3"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "B"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "relic-y2k-20b-chat"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "Relic-Y2K-20B-Chat"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "Relic"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "General Reasoning (General Reasoning Ltd)"
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "GB"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "europe"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "independent"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "scratch"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "osi"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "apache-2.0"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "undisclosed"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "weights"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:languages",
+     "value": "en"
+    },
+    {
+     "name": "sovereign-models:eu_languages",
+     "value": "1"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-23"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-23"
+    },
+    {
+     "name": "sovereign-models:flag",
+     "value": "outside the EU"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
    "bom-ref": "model:sui-1-24b",
    "supplier": {
     "name": "ellamind",
@@ -10490,6 +10719,261 @@
   },
   {
    "type": "machine-learning-model",
+   "bom-ref": "model:velvet2-12b-a2.7b",
+   "supplier": {
+    "name": "Almawave",
+    "address": {
+     "country": "IT"
+    }
+   },
+   "manufacturer": {
+    "name": "Almawave",
+    "address": {
+     "country": "IT"
+    }
+   },
+   "group": "AlmawaveLabs",
+   "name": "Velvet2-12B-A2.7B",
+   "version": "72a67a8b9433bf8f088ef8b7b80e16630dfd6d6e",
+   "description": "Velvet2 12B-A2.7B by Almawave (IT). Tier B: European provider, open licence and weights of European origin, but not every condition of A is met",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/AlmawaveLabs/Velvet2-12B-A2.7B@72a67a8b9433bf8f088ef8b7b80e16630dfd6d6e",
+   "pedigree": {
+    "notes": "Origin of the weights: scratch"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B/tree/72a67a8b9433bf8f088ef8b7b80e16630dfd6d6e",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-23"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B/blob/72a67a8b9433bf8f088ef8b7b80e16630dfd6d6e/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: Almawave listed (list last updated 2026-10-07) [issuer: official; checked: yes; scope: provider; retrieved: 2026-10-17; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://www.almaviva.it/dam/jcr:2b15d172-55d8-4beb-8e93-80c9e1555efa/PR_ENG_Almawave%20presents%20Velvet_25.1.29.pdf",
+     "comment": "notes: 'Almawave, an Italian enterprise listed on the Euronext Growth Milan (Ticker: AIW) and a member of the Almaviva Group' [issuer: provider; checked: yes; scope: provider; retrieved: 2026-10-17; snapshot: https://web.archive.org/web/20250812000955/https://www.almaviva.it/dam/jcr:2b15d172-55d8-4beb-8e93-80c9e1555efa/PR_ENG_Almawave%20presents%20Velvet_25.1.29.pdf]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-3B",
+     "comment": "provider_id: 'Developer: Almawave Labs'; published in the AlmawaveLabs organisation [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029170220/https://huggingface.co/AlmawaveLabs/Velvet2-3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-3B",
+     "comment": "origin: 'Trained from scratch on approximately 5 trillion tokens of carefully curated public data' [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029170220/https://huggingface.co/AlmawaveLabs/Velvet2-3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-3B",
+     "comment": "license_class: license: apache-2.0; 'License: Apache License 2.0' [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029170220/https://huggingface.co/AlmawaveLabs/Velvet2-3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-3B",
+     "comment": "terms_can_change: plain Apache-2.0; the card's usage restrictions are not licence terms [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029170220/https://huggingface.co/AlmawaveLabs/Velvet2-3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-3B",
+     "comment": "data: 'pretrained on approximately 5 trillion tokens collected from publicly available sources'; no datasets named [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029170220/https://huggingface.co/AlmawaveLabs/Velvet2-3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-3B",
+     "comment": "compute: 'trained on the Leonardo supercomputing infrastructure operated by CINECA' [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029170220/https://huggingface.co/AlmawaveLabs/Velvet2-3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://leonardo-supercomputer.cineca.eu/hpc-system/",
+     "comment": "training_hardware: Leonardo Booster: nodes with four NVIDIA A100 64GB GPUs; the card names Leonardo as the training system [issuer: official; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261017140530/https://leonardo-supercomputer.cineca.eu/hpc-system/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-3B",
+     "comment": "languages: 'Languages: Italian, English, Spanish, Portuguese, French, German' [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029170220/https://huggingface.co/AlmawaveLabs/Velvet2-3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-3B",
+     "comment": "teacher_status: 'internally generated synthetic datasets'; generating models not named [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029170220/https://huggingface.co/AlmawaveLabs/Velvet2-3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-3B",
+     "comment": "recipe: weights only; no training code, data or intermediate checkpoints [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029170220/https://huggingface.co/AlmawaveLabs/Velvet2-3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-3B",
+     "comment": "ai_act_summary: not stated (no AI Act training summary in the card) [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029170220/https://huggingface.co/AlmawaveLabs/Velvet2-3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://www.almawavelabs.com/",
+     "comment": "notes: 'Almawave Labs S.r.l Single-shareholder company' ... 'Company subject to the Management and Coordination of Almaviva S.p.A.' [issuer: provider; checked: yes; scope: provider; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261029171505/https://www.almawavelabs.com/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://www.corrierecomunicazioni.it/digital-economy/intelligenza-artificiale-sovrana-almaviva-lancia-almawave-labs/",
+     "comment": "notes: 2026-09-09: newco Almawave Labs with the Velvet models; 'La precedente società viene incorporata nella capogruppo' [issuer: press; checked: yes; scope: provider; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261030190853/https://www.corrierecomunicazioni.it/digital-economy/intelligenza-artificiale-sovrana-almaviva-lancia-almawave-labs/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B",
+     "comment": "origin: 'Trained from scratch on approximately 8 trillion tokens of carefully curated public data' (Velvet2-12B-A2.7B) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185528/https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B",
+     "comment": "compute: 'pretrained from scratch on the Leonardo supercomputer' (Velvet2-12B-A2.7B) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185528/https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B",
+     "comment": "data: 'Approximately 8 trillion tokens' of 'carefully curated public data'; no datasets named (Velvet2-12B-A2.7B) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185528/https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B",
+     "comment": "languages: 'All 24 official EU languages, plus source code; reasoning mode supported in Italian, English, Portuguese, Spanish, French, and German.' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185528/https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B",
+     "comment": "license_class: License: Apache License 2.0 (Velvet2-12B-A2.7B) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185528/https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B",
+     "comment": "teacher_status: 'multi-teacher on-policy distillation' from 'specialized teacher models' Almawave trained itself; synthetic data generators not named [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185528/https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "modelArchitecture": "velvet_moe"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "B"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "velvet2-12b-a2.7b"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "Velvet2 12B-A2.7B"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "Velvet2"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "Almawave"
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "IT"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "eu"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "independent"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "scratch"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "osi"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "apache-2.0"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "undisclosed"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "eu"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "yes"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "weights"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "nvidia"
+    },
+    {
+     "name": "sovereign-models:languages",
+     "value": "it;en;bg;hr;cs;da;nl;et;fi;fr;de;el;hu;ga;lv;lt;mt;pl;pt;ro;sk;sl;es;sv"
+    },
+    {
+     "name": "sovereign-models:eu_languages",
+     "value": "24"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-23"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
    "bom-ref": "model:velvet2-3b",
    "supplier": {
     "name": "Almawave",
@@ -10602,6 +11086,36 @@
      "type": "evidence",
      "url": "https://www.corrierecomunicazioni.it/digital-economy/intelligenza-artificiale-sovrana-almaviva-lancia-almawave-labs/",
      "comment": "notes: 2026-09-09: newco Almawave Labs with the Velvet models; 'La precedente società viene incorporata nella capogruppo' [issuer: press; checked: yes; scope: provider; retrieved: 2026-10-29; snapshot: https://web.archive.org/web/20261030190853/https://www.corrierecomunicazioni.it/digital-economy/intelligenza-artificiale-sovrana-almaviva-lancia-almawave-labs/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B",
+     "comment": "origin: 'Trained from scratch on approximately 8 trillion tokens of carefully curated public data' (Velvet2-12B-A2.7B) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185528/https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B",
+     "comment": "compute: 'pretrained from scratch on the Leonardo supercomputer' (Velvet2-12B-A2.7B) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185528/https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B",
+     "comment": "data: 'Approximately 8 trillion tokens' of 'carefully curated public data'; no datasets named (Velvet2-12B-A2.7B) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185528/https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B",
+     "comment": "languages: 'All 24 official EU languages, plus source code; reasoning mode supported in Italian, English, Portuguese, Spanish, French, and German.' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185528/https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B",
+     "comment": "license_class: License: Apache License 2.0 (Velvet2-12B-A2.7B) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185528/https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B",
+     "comment": "teacher_status: 'multi-teacher on-policy distillation' from 'specialized teacher models' Almawave trained itself; synthetic data generators not named [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185528/https://huggingface.co/AlmawaveLabs/Velvet2-12B-A2.7B]"
     }
    ],
    "modelCard": {
@@ -10693,11 +11207,11 @@
     },
     {
      "name": "sovereign-models:languages",
-     "value": "de;en;es;fr;it;pt"
+     "value": "it;en;bg;hr;cs;da;nl;et;fi;fr;de;el;hu;ga;lv;lt;mt;pl;pt;ro;sk;sl;es;sv"
     },
     {
      "name": "sovereign-models:eu_languages",
-     "value": "6"
+     "value": "24"
     },
     {
      "name": "sovereign-models:modalities",
@@ -10709,7 +11223,7 @@
     },
     {
      "name": "sovereign-models:last_reviewed",
-     "value": "2026-10-29"
+     "value": "2026-12-23"
     }
    ]
   },
@@ -11250,6 +11764,494 @@
     {
      "name": "sovereign-models:teacher",
      "value": "Unnamed open-weight instruction-tuned models (posttraining, unknown): completions for the 275,516 DPO preference pairs"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "model:bggpt-4-g4-31b",
+   "supplier": {
+    "name": "INSAIT (Institute for Computer Science, Artificial Intelligence and Technology), Sofia University \"St. Kliment Ohridski\"",
+    "address": {
+     "country": "BG"
+    }
+   },
+   "manufacturer": {
+    "name": "INSAIT (Institute for Computer Science, Artificial Intelligence and Technology), Sofia University \"St. Kliment Ohridski\"",
+    "address": {
+     "country": "BG"
+    }
+   },
+   "group": "INSAIT-Institute",
+   "name": "BgGPT-4-G4-31B",
+   "version": "9985cfdd078f53a74cd494f07068c51074b79e53",
+   "description": "BgGPT-4-G4-31B by INSAIT (Institute for Computer Science, Artificial Intelligence and Technology), Sofia University \"St. Kliment Ohridski\" (BG). Tier C: European provider, but a non-European base model or a custom licence",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/INSAIT-Institute/BgGPT-4-G4-31B@9985cfdd078f53a74cd494f07068c51074b79e53",
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "name": "Qwen3.8-27B (Alibaba Cloud, CN); Gemma 4 31B (Google, US)"
+     }
+    ],
+    "notes": "Origin of the weights: continued-foreign"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B/tree/9985cfdd078f53a74cd494f07068c51074b79e53",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-23"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B/blob/9985cfdd078f53a74cd494f07068c51074b79e53/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: INSAIT not listed (page updated 2026-10-07) [issuer: official; checked: yes; scope: provider; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://insait.ai/what-is-insait/",
+     "comment": "control: special unit of Sofia University \"St. Kliment Ohridski\", created by Bulgarian Council of Ministers decree 2021 with ETH Zurich and EPFL [issuer: provider; checked: yes; scope: provider; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261011053828/https://insait.ai/what-is-insait/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+     "comment": "provider_id: 'Today, 21 December, INSAIT releases the first two models in the BgGPT 4 family' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190156/https://models.bggpt.ai/blog/bggpt-4-release-en/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+     "comment": "origin: 'We build on Gemma 4 (31B) and Qwen 3.8 (27B)'; whether only post-training was done is not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190156/https://models.bggpt.ai/blog/bggpt-4-release-en/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/INSAIT-Institute/BgGPT-4-Q3.8-27B",
+     "comment": "origin: base_model: Qwen/Qwen3.8-27B (card metadata) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223160307/https://huggingface.co/INSAIT-Institute/BgGPT-4-Q3.8-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B",
+     "comment": "origin: base_model: google/gemma-4-31B-it, base_model_relation: finetune (card metadata) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185714/https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+     "comment": "license_class: 'both open-weight reasoning models released under the Apache 2.0 licence' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190156/https://models.bggpt.ai/blog/bggpt-4-release-en/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B",
+     "comment": "license_class: license: apache-2.0; 'Apache 2.0, as gemma-4-31B-it' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185714/https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B",
+     "comment": "terms_can_change: plain Apache 2.0, no use policy [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185714/https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+     "comment": "data: not stated (the post describes the 'specialized training recipe' without data) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190156/https://models.bggpt.ai/blog/bggpt-4-release-en/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+     "comment": "compute: not stated; the API is 'served from INSAIT's own GPUs' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190156/https://models.bggpt.ai/blog/bggpt-4-release-en/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+     "comment": "training_hardware: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190156/https://models.bggpt.ai/blog/bggpt-4-release-en/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+     "comment": "ai_act_summary: no AI Act training summary in the post or on the cards [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190156/https://models.bggpt.ai/blog/bggpt-4-release-en/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+     "comment": "teacher_status: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190156/https://models.bggpt.ai/blog/bggpt-4-release-en/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/INSAIT-Institute/BgGPT-4-Q3.8-27B",
+     "comment": "recipe: weights and GGUF builds only; no training code or data [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223160307/https://huggingface.co/INSAIT-Institute/BgGPT-4-Q3.8-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/INSAIT-Institute/BgGPT-4-Q3.8-27B",
+     "comment": "languages: language: bg, en (card metadata); 'The model is built for Bulgarian chat, writing and knowledge, and keeps the base model's English' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223160307/https://huggingface.co/INSAIT-Institute/BgGPT-4-Q3.8-27B]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "image-text-to-text",
+     "modelArchitecture": "gemma4"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "C"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "bggpt-4-g4-31b"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "BgGPT-4-G4-31B"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "BgGPT 4"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "INSAIT (Institute for Computer Science, Artificial Intelligence and Technology), Sofia University \"St. Kliment Ohridski\""
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "BG"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "eu"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "independent"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "continued-foreign"
+    },
+    {
+     "name": "sovereign-models:base_model",
+     "value": "Qwen3.8-27B (Alibaba Cloud, CN); Gemma 4 31B (Google, US)"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "osi"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "apache-2.0"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "undisclosed"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "weights"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:languages",
+     "value": "bg;en"
+    },
+    {
+     "name": "sovereign-models:eu_languages",
+     "value": "2"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text, image"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-23"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-23"
+    },
+    {
+     "name": "sovereign-models:flag",
+     "value": "non-European base model"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "model:bggpt-4-q3.8-27b",
+   "supplier": {
+    "name": "INSAIT (Institute for Computer Science, Artificial Intelligence and Technology), Sofia University \"St. Kliment Ohridski\"",
+    "address": {
+     "country": "BG"
+    }
+   },
+   "manufacturer": {
+    "name": "INSAIT (Institute for Computer Science, Artificial Intelligence and Technology), Sofia University \"St. Kliment Ohridski\"",
+    "address": {
+     "country": "BG"
+    }
+   },
+   "group": "INSAIT-Institute",
+   "name": "BgGPT-4-Q3.8-27B",
+   "version": "3da02871da1e841e04a1cf3c8925034648e536c7",
+   "description": "BgGPT-4-Q3.8-27B by INSAIT (Institute for Computer Science, Artificial Intelligence and Technology), Sofia University \"St. Kliment Ohridski\" (BG). Tier C: European provider, but a non-European base model or a custom licence",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/INSAIT-Institute/BgGPT-4-Q3.8-27B@3da02871da1e841e04a1cf3c8925034648e536c7",
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "name": "Qwen3.8-27B (Alibaba Cloud, CN); Gemma 4 31B (Google, US)"
+     }
+    ],
+    "notes": "Origin of the weights: continued-foreign"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/INSAIT-Institute/BgGPT-4-Q3.8-27B/tree/3da02871da1e841e04a1cf3c8925034648e536c7",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-23"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/INSAIT-Institute/BgGPT-4-Q3.8-27B/blob/3da02871da1e841e04a1cf3c8925034648e536c7/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: INSAIT not listed (page updated 2026-10-07) [issuer: official; checked: yes; scope: provider; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://insait.ai/what-is-insait/",
+     "comment": "control: special unit of Sofia University \"St. Kliment Ohridski\", created by Bulgarian Council of Ministers decree 2021 with ETH Zurich and EPFL [issuer: provider; checked: yes; scope: provider; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261011053828/https://insait.ai/what-is-insait/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+     "comment": "provider_id: 'Today, 21 December, INSAIT releases the first two models in the BgGPT 4 family' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190156/https://models.bggpt.ai/blog/bggpt-4-release-en/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+     "comment": "origin: 'We build on Gemma 4 (31B) and Qwen 3.8 (27B)'; whether only post-training was done is not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190156/https://models.bggpt.ai/blog/bggpt-4-release-en/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/INSAIT-Institute/BgGPT-4-Q3.8-27B",
+     "comment": "origin: base_model: Qwen/Qwen3.8-27B (card metadata) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223160307/https://huggingface.co/INSAIT-Institute/BgGPT-4-Q3.8-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B",
+     "comment": "origin: base_model: google/gemma-4-31B-it, base_model_relation: finetune (card metadata) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185714/https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+     "comment": "license_class: 'both open-weight reasoning models released under the Apache 2.0 licence' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190156/https://models.bggpt.ai/blog/bggpt-4-release-en/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B",
+     "comment": "license_class: license: apache-2.0; 'Apache 2.0, as gemma-4-31B-it' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185714/https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B",
+     "comment": "terms_can_change: plain Apache 2.0, no use policy [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185714/https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+     "comment": "data: not stated (the post describes the 'specialized training recipe' without data) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190156/https://models.bggpt.ai/blog/bggpt-4-release-en/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+     "comment": "compute: not stated; the API is 'served from INSAIT's own GPUs' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190156/https://models.bggpt.ai/blog/bggpt-4-release-en/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+     "comment": "training_hardware: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190156/https://models.bggpt.ai/blog/bggpt-4-release-en/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+     "comment": "ai_act_summary: no AI Act training summary in the post or on the cards [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190156/https://models.bggpt.ai/blog/bggpt-4-release-en/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+     "comment": "teacher_status: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190156/https://models.bggpt.ai/blog/bggpt-4-release-en/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/INSAIT-Institute/BgGPT-4-Q3.8-27B",
+     "comment": "recipe: weights and GGUF builds only; no training code or data [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223160307/https://huggingface.co/INSAIT-Institute/BgGPT-4-Q3.8-27B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/INSAIT-Institute/BgGPT-4-Q3.8-27B",
+     "comment": "languages: language: bg, en (card metadata); 'The model is built for Bulgarian chat, writing and knowledge, and keeps the base model's English' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223160307/https://huggingface.co/INSAIT-Institute/BgGPT-4-Q3.8-27B]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "image-text-to-text",
+     "modelArchitecture": "qwen3_5"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "C"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "bggpt-4-q3.8-27b"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "BgGPT-4-Q3.8-27B"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "BgGPT 4"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "INSAIT (Institute for Computer Science, Artificial Intelligence and Technology), Sofia University \"St. Kliment Ohridski\""
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "BG"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "eu"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "independent"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "continued-foreign"
+    },
+    {
+     "name": "sovereign-models:base_model",
+     "value": "Qwen3.8-27B (Alibaba Cloud, CN); Gemma 4 31B (Google, US)"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "osi"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "apache-2.0"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "undisclosed"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "weights"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:languages",
+     "value": "bg;en"
+    },
+    {
+     "name": "sovereign-models:eu_languages",
+     "value": "2"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text, image"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-23"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-23"
+    },
+    {
+     "name": "sovereign-models:flag",
+     "value": "non-European base model"
     }
    ]
   },
@@ -16678,6 +17680,276 @@
   },
   {
    "type": "machine-learning-model",
+   "bom-ref": "model:poro-3-35b-a3b",
+   "supplier": {
+    "name": "Silo AI (AMD)",
+    "address": {
+     "country": "FI"
+    }
+   },
+   "manufacturer": {
+    "name": "Silo AI (AMD)",
+    "address": {
+     "country": "FI"
+    }
+   },
+   "group": "LumiOpen",
+   "name": "Poro-3-35B-A3B",
+   "version": "9f9a2c68c88759246354b315d722f547240124d3",
+   "description": "Poro 3 35B-A3B by Silo AI (AMD) (FI). Tier C: European provider, but a non-European base model or a custom licence",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/LumiOpen/Poro-3-35B-A3B@9f9a2c68c88759246354b315d722f547240124d3",
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "name": "Qwen3.5-35B-A3B-Base (Alibaba Cloud, CN)"
+     }
+    ],
+    "notes": "Origin of the weights: continued-foreign"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/LumiOpen/Poro-3-35B-A3B/tree/9f9a2c68c88759246354b315d722f547240124d3",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-23"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/LumiOpen/Poro-3-35B-A3B/blob/9f9a2c68c88759246354b315d722f547240124d3/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000163/amd-20240928.htm",
+     "comment": "control: AMD 10-Q: acquisition of Silo AI completed 2024-08-09 [issuer: official; checked: yes; scope: provider; retrieved: 2026-10-08; snapshot: https://web.archive.org/web/20250405074548/https://www.sec.gov/Archives/edgar/data/2488/000000248824000163/amd-20240928.htm]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: not listed (2026-10-07) [issuer: official; checked: yes; scope: provider; retrieved: 2026-10-08; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/LumiOpen/Poro-3-35B-A3B",
+     "comment": "provider_id: 'Poro 3 was created in a collaboration between AMD Silo AI and the TurkuNLP group of the University of Turku' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185836/https://huggingface.co/LumiOpen/Poro-3-35B-A3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html",
+     "comment": "origin: 'We use Qwen3.5-35B-A3B-Base as a basis for Poro 3'; continued pre-training 'for 223B tokens' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190237/https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/LumiOpen/Poro-3-35B-A3B",
+     "comment": "license_class: 'released under the Apache License 2.0, consistent with the license of the underlying Qwen3.5-35B-A3B-Base model' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185836/https://huggingface.co/LumiOpen/Poro-3-35B-A3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/LumiOpen/Poro-3-35B-A3B",
+     "comment": "terms_can_change: plain Apache 2.0, no use policy [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185836/https://huggingface.co/LumiOpen/Poro-3-35B-A3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html",
+     "comment": "data: 'Our selected data mix reuses Poro 2's proportions of 30% Finnish, 30% English, 30% code, and 10% math'; HPLT 4.0, DCLM-baseline, Nemotron-CC-Math-v1, Stack-Edu [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190237/https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/datasets/LumiOpen/Silo-SFT-v1",
+     "comment": "data: SFT data released (CC-BY-SA-4.0), prompts from about 30 public sources with row counts [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190002/https://huggingface.co/datasets/LumiOpen/Silo-SFT-v1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html",
+     "comment": "compute: 'carried out on 64 AMD Instinct MI325X accelerators'; site not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190237/https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/LumiOpen/Poro-3-35B-A3B-CPT",
+     "comment": "compute: 'Trained with Megatron-LM on 64 AMD Instinct MI325X GPUs, bf16.'; site not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185920/https://huggingface.co/LumiOpen/Poro-3-35B-A3B-CPT]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/LumiOpen/Poro-3-35B-A3B-CPT",
+     "comment": "training_hardware: 64 AMD Instinct MI325X GPUs [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185920/https://huggingface.co/LumiOpen/Poro-3-35B-A3B-CPT]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/LumiOpen/Poro-3-35B-A3B",
+     "comment": "ai_act_summary: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185836/https://huggingface.co/LumiOpen/Poro-3-35B-A3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html",
+     "comment": "teacher_status: Gemma4-31B (translation, SFT responses) and Qwen3.8-27B (RL judge) named [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190237/https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html",
+     "comment": "recipe: 'we release all the training recipes, pipelines, newly created datasets, and models under open licenses'; intermediate checkpoints as branches [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190237/https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/LumiOpen/Poro-3-35B-A3B",
+     "comment": "languages: 'a bilingual (English/Finnish) reasoning model' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223185836/https://huggingface.co/LumiOpen/Poro-3-35B-A3B]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/datasets/LumiOpen/Silo-SFT-v1",
+     "comment": "teacher:Gemma-4-31B-it: 'the assistant turn (reasoning trace and final answer) is generated in-house by gemma-4-31B-it' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190002/https://huggingface.co/datasets/LumiOpen/Silo-SFT-v1]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html",
+     "comment": "teacher:Gemma-4-31B-it (translation): 'We translate the SFT data mix to Finnish using Gemma4-31B' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190237/https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html",
+     "comment": "teacher:Qwen3.8-27B: 'we select it as our judge model for subsequent experiments' (Qwen3.8-27B, LLM-judge RL environment) [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190237/https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "modelArchitecture": "qwen3_5_moe"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "C"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "poro-3-35b-a3b"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "Poro 3 35B-A3B"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "Poro 3"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "Silo AI (AMD)"
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "FI"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "eu"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "acquired-non-europe"
+    },
+    {
+     "name": "sovereign-models:majority_owner",
+     "value": "AMD (US)"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "continued-foreign"
+    },
+    {
+     "name": "sovereign-models:base_model",
+     "value": "Qwen3.5-35B-A3B-Base (Alibaba Cloud, CN)"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "osi"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "apache-2.0"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "documented"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "code+data"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "foreign"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "amd"
+    },
+    {
+     "name": "sovereign-models:languages",
+     "value": "fi;en"
+    },
+    {
+     "name": "sovereign-models:eu_languages",
+     "value": "2"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-23"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-23"
+    },
+    {
+     "name": "sovereign-models:flag",
+     "value": "acquired non-Europe"
+    },
+    {
+     "name": "sovereign-models:flag",
+     "value": "non-European base model"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Gemma-4-31B-it (posttraining, foreign): generating the responses (reasoning traces and answers) of the Silo-SFT-v1 data and translating the SFT and RL data into Finnish"
+    },
+    {
+     "name": "sovereign-models:teacher",
+     "value": "Qwen3.8-27B (judge, foreign): LLM judge of the response-quality RL environment"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
    "bom-ref": "model:xlstm-7b",
    "supplier": {
     "name": "NXAI",
@@ -20806,255 +22078,6 @@
   },
   {
    "type": "machine-learning-model",
-   "bom-ref": "model:glm-5.3",
-   "supplier": {
-    "name": "Z.ai (Zhipu AI; Z.AI Co., Ltd.)",
-    "address": {
-     "country": "CN"
-    }
-   },
-   "manufacturer": {
-    "name": "Z.ai (Zhipu AI; Z.AI Co., Ltd.)",
-    "address": {
-     "country": "CN"
-    }
-   },
-   "group": "zai-org",
-   "name": "GLM-5.3",
-   "version": "ba32f8c19c8738e2c57c71798c601d477a7bf844",
-   "description": "GLM-5.3 by Z.ai (Zhipu AI; Z.AI Co., Ltd.) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
-   "licenses": [
-    {
-     "license": {
-      "name": "glm-5.3 (custom or additional terms)"
-     }
-    }
-   ],
-   "purl": "pkg:huggingface/zai-org/GLM-5.3@ba32f8c19c8738e2c57c71798c601d477a7bf844",
-   "pedigree": {
-    "ancestors": [
-     {
-      "type": "machine-learning-model",
-      "name": "GLM-5.2 base model"
-     }
-    ],
-    "notes": "Origin of the weights: scratch"
-   },
-   "externalReferences": [
-    {
-     "type": "distribution",
-     "url": "https://huggingface.co/zai-org/GLM-5.3/tree/ba32f8c19c8738e2c57c71798c601d477a7bf844",
-     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-01"
-    },
-    {
-     "type": "model-card",
-     "url": "https://huggingface.co/zai-org/GLM-5.3/blob/ba32f8c19c8738e2c57c71798c601d477a7bf844/README.md"
-    },
-    {
-     "type": "evidence",
-     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
-     "comment": "cop_signatory: Zhipu/Z.ai not listed (page last updated 2026-10-07) [issuer: official; checked: yes; scope: provider; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
-    },
-    {
-     "type": "evidence",
-     "url": "https://www.bloomberg.com/news/articles/2026-01-07/china-s-openai-rival-zhipu-debuts-in-hk-after-558-million-ipo",
-     "comment": "notes: Zhipu debuts in Hong Kong after USD 558 million IPO [issuer: press; checked: yes; scope: provider; retrieved: 2026-10-10]"
-    },
-    {
-     "type": "evidence",
-     "url": "https://www.eweek.com/news/zhipu-hong-kong-ipo/",
-     "comment": "notes: added to US Commerce Department Entity List in January 2025 [issuer: press; checked: yes; scope: provider; retrieved: 2026-10-10]"
-    },
-    {
-     "type": "evidence",
-     "url": "https://huggingface.co/zai-org/GLM-5.3",
-     "comment": "provider_id: official zai-org org [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261011053604/https://huggingface.co/zai-org/GLM-5.3]"
-    },
-    {
-     "type": "evidence",
-     "url": "https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE",
-     "comment": "license_class: GLM-5.3 License: MaaS above USD 10B revenue \"must pass Z.AI's security review\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261011053759/https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE]"
-    },
-    {
-     "type": "evidence",
-     "url": "https://thenewstack.io/zai-glm-weights-license/",
-     "comment": "license_class: GLM-5.3 moves off the MIT licence used for GLM-5.2 [issuer: press; checked: yes; scope: family; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261011054643/https://thenewstack.io/zai-glm-weights-license/]"
-    },
-    {
-     "type": "evidence",
-     "url": "https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE",
-     "comment": "terms_can_change: no update clause; scope of security review \"shall be reasonably determined by Z.AI\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261011053759/https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE]"
-    },
-    {
-     "type": "evidence",
-     "url": "https://huggingface.co/zai-org/GLM-5.3",
-     "comment": "origin: \"GLM-5.3 uses the same base model as GLM-5.2 — every gain comes from post-training\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261011053604/https://huggingface.co/zai-org/GLM-5.3]"
-    },
-    {
-     "type": "evidence",
-     "url": "https://huggingface.co/zai-org/GLM-5.3",
-     "comment": "base_model: same base model as GLM-5.2 [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261011053604/https://huggingface.co/zai-org/GLM-5.3]"
-    },
-    {
-     "type": "evidence",
-     "url": "https://huggingface.co/zai-org/GLM-5.3",
-     "comment": "data: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261011053604/https://huggingface.co/zai-org/GLM-5.3]"
-    },
-    {
-     "type": "evidence",
-     "url": "https://huggingface.co/zai-org/GLM-5.3",
-     "comment": "compute: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261011053604/https://huggingface.co/zai-org/GLM-5.3]"
-    },
-    {
-     "type": "evidence",
-     "url": "https://huggingface.co/zai-org/GLM-5.3",
-     "comment": "training_hardware: not stated (Ascend NPU listed for inference deployment only) [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261011053604/https://huggingface.co/zai-org/GLM-5.3]"
-    },
-    {
-     "type": "evidence",
-     "url": "https://huggingface.co/zai-org/GLM-5.3",
-     "comment": "languages: Hub metadata language: en, zh [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261011053604/https://huggingface.co/zai-org/GLM-5.3]"
-    },
-    {
-     "type": "evidence",
-     "url": "https://huggingface.co/zai-org/GLM-5.3",
-     "comment": "recipe: weights only; deployment links [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261011053604/https://huggingface.co/zai-org/GLM-5.3]"
-    },
-    {
-     "type": "evidence",
-     "url": "https://aial.ie/research/gpai-training-transparency/",
-     "comment": "ai_act_summary: no Z.ai summary in AI Accountability Lab tracker (checked 2026-10-10) [superseded 2026-10-10: ai_act_summary=yes] [issuer: academic; checked: no; scope: family; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20260923170646/https://aial.ie/research/gpai-training-transparency/]"
-    },
-    {
-     "type": "evidence",
-     "url": "https://cdn.bigmodel.cn/static/glm5.3/The%20Public%20Summary%20of%20Training%20Content%20for%20the%20GLM5%20Family.pdf",
-     "comment": "ai_act_summary: Versioned model name(s): The GLM-5 family — GLM-5, GLM-5.1, GLM-5.2 and GLM-5.3 [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261003161030/https://cdn.bigmodel.cn/static/glm5.3/The%20Public%20Summary%20of%20Training%20Content%20for%20the%20GLM5%20Family.pdf]"
-    },
-    {
-     "type": "evidence",
-     "url": "https://huggingface.co/zai-org/GLM-5.3",
-     "comment": "origin: rubric (init_random=no): \"GLM-5.3 uses the same base model as GLM-5.2 — every gain comes from post-training.\" [issuer: provider; checked: yes; scope: family; retrieved: 2026-10-30; snapshot: https://web.archive.org/web/20261011053604/https://huggingface.co/zai-org/GLM-5.3]"
-    }
-   ],
-   "modelCard": {
-    "modelParameters": {
-     "task": "text-generation",
-     "modelArchitecture": "glm_moe_dsa"
-    }
-   },
-   "properties": [
-    {
-     "name": "sovereign-models:role",
-     "value": "model"
-    },
-    {
-     "name": "sovereign-models:tier",
-     "value": "comparison"
-    },
-    {
-     "name": "sovereign-models:id",
-     "value": "glm-5.3"
-    },
-    {
-     "name": "sovereign-models:name",
-     "value": "GLM-5.3"
-    },
-    {
-     "name": "sovereign-models:family",
-     "value": "GLM-5.3"
-    },
-    {
-     "name": "sovereign-models:provider",
-     "value": "Z.ai (Zhipu AI; Z.AI Co., Ltd.)"
-    },
-    {
-     "name": "sovereign-models:provider_country",
-     "value": "CN"
-    },
-    {
-     "name": "sovereign-models:region",
-     "value": "non-europe"
-    },
-    {
-     "name": "sovereign-models:control",
-     "value": "independent"
-    },
-    {
-     "name": "sovereign-models:origin",
-     "value": "scratch"
-    },
-    {
-     "name": "sovereign-models:base_model",
-     "value": "GLM-5.2 base model"
-    },
-    {
-     "name": "sovereign-models:license_class",
-     "value": "custom"
-    },
-    {
-     "name": "sovereign-models:license",
-     "value": "glm-5.3"
-    },
-    {
-     "name": "sovereign-models:data",
-     "value": "undisclosed"
-    },
-    {
-     "name": "sovereign-models:compute",
-     "value": "unknown"
-    },
-    {
-     "name": "sovereign-models:ai_act_summary",
-     "value": "yes"
-    },
-    {
-     "name": "sovereign-models:cop_signatory",
-     "value": "no"
-    },
-    {
-     "name": "sovereign-models:terms_can_change",
-     "value": "no"
-    },
-    {
-     "name": "sovereign-models:recipe",
-     "value": "weights"
-    },
-    {
-     "name": "sovereign-models:teacher_origin",
-     "value": "unknown"
-    },
-    {
-     "name": "sovereign-models:training_hardware",
-     "value": "unknown"
-    },
-    {
-     "name": "sovereign-models:languages",
-     "value": "en;zh"
-    },
-    {
-     "name": "sovereign-models:eu_languages",
-     "value": "1"
-    },
-    {
-     "name": "sovereign-models:modalities",
-     "value": "text"
-    },
-    {
-     "name": "sovereign-models:hf_fetched",
-     "value": "2026-12-01"
-    },
-    {
-     "name": "sovereign-models:last_reviewed",
-     "value": "2026-10-30"
-    },
-    {
-     "name": "sovereign-models:flag",
-     "value": "custom licence"
-    }
-   ]
-  },
-  {
-   "type": "machine-learning-model",
    "bom-ref": "model:glm-5.3-flash",
    "supplier": {
     "name": "Z.ai (Zhipu AI; Z.AI Co., Ltd.)",
@@ -21265,6 +22288,230 @@
     {
      "name": "sovereign-models:last_reviewed",
      "value": "2026-10-10"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "model:glm-5.4",
+   "supplier": {
+    "name": "Z.ai (Zhipu AI; Z.AI Co., Ltd.)",
+    "address": {
+     "country": "CN"
+    }
+   },
+   "manufacturer": {
+    "name": "Z.ai (Zhipu AI; Z.AI Co., Ltd.)",
+    "address": {
+     "country": "CN"
+    }
+   },
+   "group": "zai-org",
+   "name": "GLM-5.4",
+   "version": "e123c583d8cea643b7fec941d9b4b925a4ca4c2b",
+   "description": "GLM-5.4 by Z.ai (Zhipu AI; Z.AI Co., Ltd.) (CN). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
+   "licenses": [
+    {
+     "license": {
+      "name": "other (custom or additional terms)"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/zai-org/GLM-5.4@e123c583d8cea643b7fec941d9b4b925a4ca4c2b",
+   "pedigree": {
+    "notes": "Origin of the weights: unknown"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/zai-org/GLM-5.4/tree/e123c583d8cea643b7fec941d9b4b925a4ca4c2b",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-23"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/zai-org/GLM-5.4/blob/e123c583d8cea643b7fec941d9b4b925a4ca4c2b/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: Zhipu/Z.ai not listed (page last updated 2026-10-07) [issuer: official; checked: yes; scope: provider; retrieved: 2026-10-10; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://www.bloomberg.com/news/articles/2026-01-07/china-s-openai-rival-zhipu-debuts-in-hk-after-558-million-ipo",
+     "comment": "notes: Zhipu debuts in Hong Kong after USD 558 million IPO [issuer: press; checked: yes; scope: provider; retrieved: 2026-10-10]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://www.eweek.com/news/zhipu-hong-kong-ipo/",
+     "comment": "notes: added to US Commerce Department Entity List in January 2025 [issuer: press; checked: yes; scope: provider; retrieved: 2026-10-10]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "comment": "provider_id: published in the official zai-org organisation [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223143839/https://huggingface.co/zai-org/GLM-5.4]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "comment": "origin: 'our first flagship model built on the Loop Transformer architecture'; initialisation not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223143839/https://huggingface.co/zai-org/GLM-5.4]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE",
+     "comment": "license_class: GLM-5.4 License: MaaS licensees above USD 1 billion revenue in any 12 months 'must pass Z.AI's security review' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190115/https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE",
+     "comment": "terms_can_change: no update clause; 'The scope and method of the security review shall be reasonably determined by Z.AI' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223190115/https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "comment": "data: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223143839/https://huggingface.co/zai-org/GLM-5.4]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "comment": "compute: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223143839/https://huggingface.co/zai-org/GLM-5.4]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "comment": "training_hardware: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223143839/https://huggingface.co/zai-org/GLM-5.4]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "comment": "ai_act_summary: not stated; none found for GLM-5.4 on 2026-12-23 [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223143839/https://huggingface.co/zai-org/GLM-5.4]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "comment": "teacher_status: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223143839/https://huggingface.co/zai-org/GLM-5.4]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "comment": "recipe: weights and deployment links only [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223143839/https://huggingface.co/zai-org/GLM-5.4]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "comment": "languages: Hub metadata language: en, zh [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-23; snapshot: https://web.archive.org/web/20261223143839/https://huggingface.co/zai-org/GLM-5.4]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "modelArchitecture": "glm_loop"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "comparison"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "glm-5.4"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "GLM-5.4"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "GLM-5.4"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "Z.ai (Zhipu AI; Z.AI Co., Ltd.)"
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "CN"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "non-europe"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "independent"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "custom"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "other"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "undisclosed"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "weights"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:languages",
+     "value": "en;zh"
+    },
+    {
+     "name": "sovereign-models:eu_languages",
+     "value": "1"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text, image"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-23"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-23"
+    },
+    {
+     "name": "sovereign-models:flag",
+     "value": "custom licence"
     }
    ]
   },
@@ -34793,12 +36040,16 @@
     "model:mistral-small-3.2",
     "model:mistral-small-4",
     "model:pllum-12b-chat-2512",
+    "model:relic-y2k-20b-chat",
     "model:sui-1-24b",
     "model:testo-3b",
     "model:velvet-14b",
+    "model:velvet2-12b-a2.7b",
     "model:velvet2-3b",
     "model:viking-33b",
     "model:villanova2-15b-a3b",
+    "model:bggpt-4-g4-31b",
+    "model:bggpt-4-q3.8-27b",
     "model:bggpt-gemma-3-27b-it",
     "model:borealis2-26b",
     "model:comet-60b",
@@ -34820,6 +36071,7 @@
     "model:munin-2.0",
     "model:norolmo-13b",
     "model:poro-2-8b",
+    "model:poro-3-35b-a3b",
     "model:xlstm-7b",
     "model:fastwebmiia-7b",
     "model:flung-8b",
@@ -34838,8 +36090,8 @@
     "model:flint-v1.1",
     "model:gemma-4-26b-a4b",
     "model:gemma-4-31b",
-    "model:glm-5.3",
     "model:glm-5.3-flash",
+    "model:glm-5.4",
     "model:gpt-oss-120b",
     "model:gpt-oss-20b",
     "model:gpt-oss-swallow-120b-rl",
@@ -35222,6 +36474,10 @@
    ]
   },
   {
+   "ref": "model:relic-y2k-20b-chat",
+   "dependsOn": []
+  },
+  {
    "ref": "model:sui-1-24b",
    "dependsOn": [
     "teacher:unnamed-frontier-closed-source-model"
@@ -35233,6 +36489,10 @@
   },
   {
    "ref": "model:velvet-14b",
+   "dependsOn": []
+  },
+  {
+   "ref": "model:velvet2-12b-a2.7b",
    "dependsOn": []
   },
   {
@@ -35253,6 +36513,14 @@
     "teacher:qwen3-vl-235b-a22b-instruct-and-qwen3-5-122b-a10b",
     "teacher:unnamed-open-weight-instruction-tuned-models"
    ]
+  },
+  {
+   "ref": "model:bggpt-4-g4-31b",
+   "dependsOn": []
+  },
+  {
+   "ref": "model:bggpt-4-q3.8-27b",
+   "dependsOn": []
   },
   {
    "ref": "model:bggpt-gemma-3-27b-it",
@@ -35395,6 +36663,13 @@
    ]
   },
   {
+   "ref": "model:poro-3-35b-a3b",
+   "dependsOn": [
+    "teacher:gemma-4-31b-it",
+    "teacher:qwen3-8-27b"
+   ]
+  },
+  {
    "ref": "model:xlstm-7b",
    "dependsOn": []
   },
@@ -35489,11 +36764,11 @@
    "dependsOn": []
   },
   {
-   "ref": "model:glm-5.3",
+   "ref": "model:glm-5.3-flash",
    "dependsOn": []
   },
   {
-   "ref": "model:glm-5.3-flash",
+   "ref": "model:glm-5.4",
    "dependsOn": []
   },
   {

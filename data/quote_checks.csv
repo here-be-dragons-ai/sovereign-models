@@ -111,10 +111,6 @@ cd4e1bbbb4537a78,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B
 ff949238032b6be4,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,found,snapshot; live README.md,2026-11-21
 9bf8317f5c1cd785,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,found,snapshot; live README.md,2026-11-21
 58a71abfef3538d2,https://openmdw.ai/license/1-1/,found,snapshot,2026-11-21
-0bb7e6ff088af82b,https://huggingface.co/zai-org/GLM-5.3,found,snapshot; live README.md,2026-11-21
-dc2ed9537e5205fc,https://cdn.bigmodel.cn/static/glm5.3/The%20Public%20Summary%20of%20Training%20Content%20for%20the%20GLM5%20Family.pdf,found,snapshot,2026-11-21
-8889b9ba0a0b78fb,https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE,found,snapshot; live LICENSE,2026-11-21
-3143b9b4429f11e5,https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE,found,snapshot; live LICENSE,2026-11-21
 ba8073e138219ae7,https://llm-jp.nii.ac.jp/blog/llm-jp-4-1/,found,live,2026-11-21
 8e52eebd8550831d,https://huggingface.co/llm-jp/llm-jp-4.1-33b-thinking,found,snapshot; live README.md,2026-11-21
 13948d4bc4f0ae19,https://huggingface.co/llm-jp/llm-jp-4.1-33b-thinking,found,snapshot; live README.md,2026-11-21
@@ -499,7 +495,6 @@ a63a7183bd8747b4,https://arxiv.org/abs/2410.03730,found,snapshot; live 2410.0373
 dc8ef39f4371cbf9,https://arxiv.org/abs/2503.13427,found,snapshot; live 2503.13427,2026-11-21
 068e3975e27e9e09,https://arxiv.org/abs/2507.11407,found,live; live 2507.11407,2026-11-21
 6f878e6e51605c7e,https://arxiv.org/abs/2507.22448,found,snapshot; live 2507.22448,2026-11-21
-ca2595f5a74a7a3a,https://cdn.bigmodel.cn/static/glm5.3/The%20Public%20Summary%20of%20Training%20Content%20for%20the%20GLM5%20Family.pdf,found,snapshot,2026-11-21
 d6f8ac6ace5e37a2,https://arxiv.org/pdf/2408.12570,found,live,2026-11-21
 c0d59087a32a5fef,https://arxiv.org/abs/2601.01739,found,live; live 2601.01739,2026-11-21
 c4dd6fcba96899e5,https://huggingface.co/OpenLLM-France/Luciole-23B-Base,found,snapshot; live README.md,2026-11-21
@@ -766,3 +761,19 @@ e441cb48e5b37107,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B,found,l
 0544f31261405ccf,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B,found,live; live README.md,2026-12-19
 d84cf60696b5682b,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/USAGE_POLICY.md,found,live; live USAGE_POLICY.md,2026-12-19
 aea9a934d0113442,https://huggingface.co/inclusionAI/Ling-3.2-flash,found,live; live README.md,2026-12-19
+1b0c6f1f5ef5d012,https://models.bggpt.ai/blog/bggpt-4-release-en/,found,live,2026-12-23
+decd7ca0515bf22e,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,found,live; live README.md,2026-12-23
+c72c81bf9458e66c,https://models.bggpt.ai/blog/bggpt-4-release-en/,found,live,2026-12-23
+248f65621dbc2644,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,found,live; live README.md,2026-12-23
+351885be908a3e57,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,found,live,2026-12-23
+8860034822d7376f,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,found,live,2026-12-23
+827f595dcbab123b,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,found,live,2026-12-23
+3bbb266a6f3bb689,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,found,live,2026-12-23
+620f9083d10f445c,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,found,live,2026-12-23
+ad3c135476ab072a,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,found,live; live README.md,2026-12-23
+03741262c5878643,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,found,live; live README.md,2026-12-23
+5d86d82c13247c65,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,found,snapshot; live README.md,2026-12-23
+393fd3ab402e6885,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,found,snapshot; live README.md,2026-12-23
+ff0f260f515096a3,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,found,snapshot; live README.md,2026-12-23
+4c234a4ef397ba30,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,found,live; live LICENSE,2026-12-23
+5ccad5ef49ea5aff,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,found,live; live LICENSE,2026-12-23

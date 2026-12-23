@@ -165,20 +165,6 @@ family,nemotron-3.5,noncommercial,no,https://openmdw.ai/license/1-1/,"permission
 family,nemotron-3.5,use_policy_binding,no,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,,2026-10-29,claude-opus-5-5
 family,nemotron-3.5,inherited_terms,no,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,,2026-10-29,claude-opus-5-5
 family,nemotron-3.5,policy_updatable,no,https://openmdw.ai/license/1-1/,,2026-10-29,claude-opus-5-5
-family,glm-5.3,init_random,no,https://huggingface.co/zai-org/GLM-5.3,GLM-5.3 uses the same base model as GLM-5.2 — every gain comes from post-training.,2026-10-29,claude-opus-5-5
-family,glm-5.3,base_model,GLM-5.2 base model,https://huggingface.co/zai-org/GLM-5.3,GLM-5.3 uses the same base model as GLM-5.2 — every gain comes from post-training.,2026-10-29,claude-opus-5-5
-family,glm-5.3,base_publisher,own,https://huggingface.co/zai-org/GLM-5.3,GLM-5.3 uses the same base model as GLM-5.2 — every gain comes from post-training.,2026-10-29,claude-opus-5-5
-family,glm-5.3,post_training_only,yes,https://huggingface.co/zai-org/GLM-5.3,GLM-5.3 uses the same base model as GLM-5.2 — every gain comes from post-training.,2026-10-29,claude-opus-5-5
-family,glm-5.3,data_downloadable,not stated,https://cdn.bigmodel.cn/static/glm5.3/The%20Public%20Summary%20of%20Training%20Content%20for%20the%20GLM5%20Family.pdf,,2026-10-29,claude-opus-5-5
-family,glm-5.3,datasets_named,no,https://cdn.bigmodel.cn/static/glm5.3/The%20Public%20Summary%20of%20Training%20Content%20for%20the%20GLM5%20Family.pdf,"Publicly available repositories, such as Common Crawl, open multilingual corpora, public platform datasets and publicly accessible source code datasets.",2026-10-29,claude-opus-5-5
-family,glm-5.3,data_shares,no,https://cdn.bigmodel.cn/static/glm5.3/The%20Public%20Summary%20of%20Training%20Content%20for%20the%20GLM5%20Family.pdf,,2026-10-29,claude-opus-5-5
-family,glm-5.3,pretraining_site,not stated,https://cdn.bigmodel.cn/static/glm5.3/The%20Public%20Summary%20of%20Training%20Content%20for%20the%20GLM5%20Family.pdf,,2026-10-29,claude-opus-5-5
-family,glm-5.3,licence_text,custom,https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE,"Permission is hereby granted, free of charge, to any person or entity (the ""Licensee"") obtaining a copy of this software",2026-10-29,claude-opus-5-5
-family,glm-5.3,licence_modified,yes,https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE,the Licensee must pass Z.AI's security review before using the Software or its derivative works for any commercial purpose.,2026-10-29,claude-opus-5-5
-family,glm-5.3,noncommercial,no,https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE,,2026-10-29,claude-opus-5-5
-family,glm-5.3,use_policy_binding,no,https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE,,2026-10-29,claude-opus-5-5
-family,glm-5.3,inherited_terms,no,https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE,,2026-10-29,claude-opus-5-5
-family,glm-5.3,policy_updatable,no,https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE,,2026-10-29,claude-opus-5-5
 family,llm-jp-4.1,init_random,no,https://llm-jp.nii.ac.jp/blog/llm-jp-4-1/,今回，新たに「LLM-jp-4.1」シリーズを公開します．LLM-jp-4.1 では，LLM-jp-4 シリーズの事後学習を改善しており，STEM 分野を中心とした性能向上や Tool Calling 機能の追加などが主な変更点です．,2026-10-29,claude-opus-5-5
 model,llm-jp-4.1-33b-thinking,base_model,llm-jp-4-33b (base),https://llm-jp.nii.ac.jp/blog/llm-jp-4-1/,今回，新たに「LLM-jp-4.1」シリーズを公開します．LLM-jp-4.1 では，LLM-jp-4 シリーズの事後学習を改善しており，STEM 分野を中心とした性能向上や Tool Calling 機能の追加などが主な変更点です．,2026-10-29,claude-opus-5-5
 model,llm-jp-4.1-32b-a3b-thinking,base_model,llm-jp-4-32b-a3b (base),https://llm-jp.nii.ac.jp/blog/llm-jp-4-1/,今回，新たに「LLM-jp-4.1」シリーズを公開します．LLM-jp-4.1 では，LLM-jp-4 シリーズの事後学習を改善しており，STEM 分野を中心とした性能向上や Tool Calling 機能の追加などが主な変更点です．,2026-10-29,claude-opus-5-5
@@ -957,7 +943,6 @@ family,tiny-aya,policy_updatable,no,https://docs.cohere.com/docs/cohere-labs-acc
 family,xlstm,data_downloadable,part,https://arxiv.org/abs/2503.13427,We only use publicly available high-quality datasets for pre-training.,2026-10-29,claude-opus-5-5
 family,exaone-4.5,base_scratch,yes,https://arxiv.org/abs/2507.11407,"In comparison, the EXAONE 4.0 32B model doubles this amount, utilizing 14 trillion tokens for pretraining.",2026-10-29,claude-opus-5-5
 family,falcon-h1r,base_scratch,yes,https://arxiv.org/abs/2507.22448,"Despite being trained on a modest 2.5T to 18T tokens, the Falcon-H1 series consistently challenges",2026-10-29,claude-opus-5-5
-family,glm-5.3,base_scratch,yes,https://cdn.bigmodel.cn/static/glm5.3/The%20Public%20Summary%20of%20Training%20Content%20for%20the%20GLM5%20Family.pdf,"The GLM-5 family — GLM-5, GLM-5.1, GLM-5.2 and GLM-5.3 Model dependencies: None.",2026-10-29,claude-opus-5-5
 family,jamba2,base_scratch,yes,https://arxiv.org/pdf/2408.12570,"During pre-training, it was first trained on an in-house dataset last updated in March 2024.",2026-10-29,claude-opus-5-5
 family,k-exaone-2.0,base_scratch,yes,https://arxiv.org/abs/2601.01739,Table 2: Pretraining data size and computational resources used for K-EXAONE. Model 236B-A23B Size of pretraining data (tokens) 11T,2026-10-29,claude-opus-5-5
 family,luciole-1.1,base_scratch,yes,https://huggingface.co/OpenLLM-France/Luciole-23B-Base,"Luciole-23B-Base was trained on around 5 trillion tokens of multilingual data, including English (41.9%), French (30.4%)",2026-10-29,claude-opus-5-5
@@ -1514,3 +1499,55 @@ family,ling-3.2,noncommercial,no,https://huggingface.co/inclusionAI/Ling-3.2-fla
 family,ling-3.2,use_policy_binding,no,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
 family,ling-3.2,inherited_terms,no,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
 family,ling-3.2,policy_updatable,no,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
+family,bggpt-4,init_random,no,https://models.bggpt.ai/blog/bggpt-4-release-en/,We build on Gemma 4 (31B) and Qwen 3.8 (27B),2026-12-23,unknown
+family,bggpt-4,base_model,Qwen3.8-27B,https://models.bggpt.ai/blog/bggpt-4-release-en/,We build on Gemma 4 (31B) and Qwen 3.8 (27B),2026-12-23,unknown
+family,bggpt-4,base_model,Gemma 4 31B,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,BgGPT-4-G4-31B** is the Gemma 4 31B variant,2026-12-23,unknown
+family,bggpt-4,base_publisher,foreign,https://models.bggpt.ai/blog/bggpt-4-release-en/,We build on Gemma 4 (31B) and Qwen 3.8 (27B),2026-12-23,unknown
+family,bggpt-4,post_training_only,not stated,https://models.bggpt.ai/blog/bggpt-4-release-en/,,2026-12-23,unknown
+family,bggpt-4,data_downloadable,not stated,https://models.bggpt.ai/blog/bggpt-4-release-en/,,2026-12-23,unknown
+family,bggpt-4,datasets_named,no,https://models.bggpt.ai/blog/bggpt-4-release-en/,,2026-12-23,unknown
+family,bggpt-4,data_shares,no,https://models.bggpt.ai/blog/bggpt-4-release-en/,,2026-12-23,unknown
+family,bggpt-4,pretraining_site,not stated,https://models.bggpt.ai/blog/bggpt-4-release-en/,,2026-12-23,unknown
+family,bggpt-4,licence_text,apache-2.0,https://models.bggpt.ai/blog/bggpt-4-release-en/,both open-weight reasoning models released under the Apache 2.0 licence,2026-12-23,unknown
+family,bggpt-4,licence_modified,no,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,,2026-12-23,unknown
+family,bggpt-4,noncommercial,no,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,,2026-12-23,unknown
+family,bggpt-4,use_policy_binding,no,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,,2026-12-23,unknown
+family,bggpt-4,inherited_terms,no,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,"Apache 2.0, as [gemma-4-31B-it]",2026-12-23,unknown
+family,bggpt-4,policy_updatable,no,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,,2026-12-23,unknown
+family,poro-3,init_random,no,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,We use Qwen3.5-35B-A3B-Base as a basis for Poro 3,2026-12-23,unknown
+family,poro-3,base_model,Qwen3.5-35B-A3B-Base,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,We use Qwen3.5-35B-A3B-Base as a basis for Poro 3,2026-12-23,unknown
+family,poro-3,base_publisher,foreign,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,We use Qwen3.5-35B-A3B-Base as a basis for Poro 3,2026-12-23,unknown
+family,poro-3,post_training_only,no,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,Training is executed with Megatron-LM for 223B tokens,2026-12-23,unknown
+family,poro-3,data_downloadable,part,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,We use the Finnish subsection of HPLT 4.0,2026-12-23,unknown
+family,poro-3,datasets_named,yes,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,For math and code we use Nemotron-CC-Math-v1 and Stack-Edu.,2026-12-23,unknown
+family,poro-3,data_shares,yes,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,"30% Finnish, 30% English, 30% code, and 10% math",2026-12-23,unknown
+family,poro-3,pretraining_site,not stated,https://huggingface.co/LumiOpen/Poro-3-35B-A3B-CPT,,2026-12-23,unknown
+family,poro-3,licence_text,apache-2.0,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,Poro-3-35B-A3B is released under the Apache License 2.0,2026-12-23,unknown
+family,poro-3,licence_modified,no,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,,2026-12-23,unknown
+family,poro-3,noncommercial,no,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,,2026-12-23,unknown
+family,poro-3,use_policy_binding,no,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,,2026-12-23,unknown
+family,poro-3,inherited_terms,no,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,consistent with the license of the underlying,2026-12-23,unknown
+family,poro-3,policy_updatable,no,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,,2026-12-23,unknown
+family,relic,init_random,yes,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,Relic-Y2K is trained from scratch in three stages.,2026-12-23,unknown
+family,relic,base_model,none,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,Relic-Y2K is trained from scratch in three stages.,2026-12-23,unknown
+family,relic,data_downloadable,none,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,unknown
+family,relic,datasets_named,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,"public-domain books, early web content, government documents, scientific literature and source code",2026-12-23,unknown
+family,relic,data_shares,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,unknown
+family,relic,pretraining_site,not stated,https://gr.inc/releases/relic,,2026-12-23,unknown
+family,relic,licence_text,apache-2.0,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,Released under the [Apache License 2.0](LICENSE).,2026-12-23,unknown
+family,relic,licence_modified,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,unknown
+family,relic,noncommercial,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,unknown
+family,relic,use_policy_binding,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,unknown
+family,relic,inherited_terms,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,unknown
+family,relic,policy_updatable,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,unknown
+family,glm-5.4,init_random,not stated,https://huggingface.co/zai-org/GLM-5.4,,2026-12-23,unknown
+family,glm-5.4,data_downloadable,not stated,https://huggingface.co/zai-org/GLM-5.4,,2026-12-23,unknown
+family,glm-5.4,datasets_named,no,https://huggingface.co/zai-org/GLM-5.4,,2026-12-23,unknown
+family,glm-5.4,data_shares,no,https://huggingface.co/zai-org/GLM-5.4,,2026-12-23,unknown
+family,glm-5.4,pretraining_site,not stated,https://huggingface.co/zai-org/GLM-5.4,,2026-12-23,unknown
+family,glm-5.4,licence_text,custom,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,GLM-5.4 License,2026-12-23,unknown
+family,glm-5.4,licence_modified,yes,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,the Licensee must pass Z.AI's security review before using the Software or its derivative works for any commercial purpose,2026-12-23,unknown
+family,glm-5.4,noncommercial,no,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,,2026-12-23,unknown
+family,glm-5.4,use_policy_binding,no,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,,2026-12-23,unknown
+family,glm-5.4,inherited_terms,no,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,,2026-12-23,unknown
+family,glm-5.4,policy_updatable,no,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,,2026-12-23,unknown
