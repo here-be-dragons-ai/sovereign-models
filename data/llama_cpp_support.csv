@@ -41,7 +41,6 @@ olmo-3-7b-instruct,supported,Olmo3ForCausalLM,,2026-12-03,v1.1.0
 qwen3.8-27b,supported,Qwen3_5ForConditionalGeneration,,2026-12-03,v1.1.0
 qwen3.8-flash-next,supported,Qwen4ExpForConditionalGeneration,,2026-12-03,v1.1.0
 deepseek-v4-pro-0813,supported,DeepseekV4ForCausalLM,,2026-12-03,v1.1.0
-glm-5.3,supported,GlmMoeDsaForCausalLM,,2026-12-03,v1.1.0
 glm-5.3-flash,supported,Glm5NextForConditionalGeneration,,2026-12-03,v1.1.0
 k-exaone-2.0-750b,supported,ExaoneMoeForCausalLM,,2026-12-03,v1.1.0
 exaone-4.5-33b,supported,Exaone4_5_ForConditionalGeneration,,2026-12-03,v1.1.0
@@ -122,3 +121,9 @@ testo-3b,supported,Qwen3_5ForCausalLM,,2026-12-19,v1.2.0
 medibaguette-2b-chat,unsupported,Qwen3_5EngramForCausalLM,architecture not registered in the converter,2026-12-19,v1.2.0
 muse-glimmer-1.5-30b,supported,MuseGlimmerForConditionalGeneration,,2026-12-19,v1.2.0
 ling-3.2-flash,supported,BailingMoeV3VLForConditionalGeneration,,2026-12-19,v1.2.0
+velvet2-12b-a2.7b,unsupported,VelvetMoeForCausalLM,architecture not registered in the converter,2026-12-23,v1.2.0
+bggpt-4-q3.8-27b,supported,Qwen3_5ForConditionalGeneration,,2026-12-23,v1.2.0
+bggpt-4-g4-31b,supported,Gemma4ForConditionalGeneration,,2026-12-23,v1.2.0
+poro-3-35b-a3b,supported,Qwen3_5MoeForConditionalGeneration,,2026-12-23,v1.2.0
+relic-y2k-20b-chat,unsupported,Y2kSwaForCausalLM,architecture not registered in the converter,2026-12-23,v1.2.0
+glm-5.4,unsupported,GlmLoopForConditionalGeneration,architecture not registered in the converter,2026-12-23,v1.2.0

@@ -1,8 +1,0 @@
-# The chat template of muzzy/GLM-5.3-GGUF differs from the original's (zai-org/GLM-5.3).
-# Not reproduced here: the original is under a licence of class 'custom', and the
-# dataset (CC BY 4.0) does not copy its files. Compare them on the Hub:
-#   https://huggingface.co/zai-org/GLM-5.3/tree/main
-#   https://huggingface.co/muzzy/GLM-5.3-GGUF/tree/main
-# Template digests (sha256 over the named templates, first 16 hex digits):
-#   original 900953e56aee1dfe
-#   build    ccbe3e5bc0fecd1d
