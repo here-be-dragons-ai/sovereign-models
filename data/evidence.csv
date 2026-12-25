@@ -1551,3 +1551,17 @@ family,glm-5.4,noncommercial,no,https://huggingface.co/zai-org/GLM-5.4/blob/main
 family,glm-5.4,use_policy_binding,no,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,,2026-12-23,unknown
 family,glm-5.4,inherited_terms,no,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,,2026-12-23,unknown
 family,glm-5.4,policy_updatable,no,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,,2026-12-23,unknown
+family,neutrino-2,init_random,no,https://huggingface.co/FermionResearch/Neutrino-2/blob/main/NOTICE,This product is derived from Inkling-2-Mini by Thinking Machines Lab,2026-12-25,claude-opus-5-5
+family,neutrino-2,base_model,Inkling-2-Mini,https://huggingface.co/FermionResearch/Neutrino-2,base_model: thinkingmachines/Inkling-2-Mini,2026-12-25,claude-opus-5-5
+family,neutrino-2,base_publisher,foreign,https://huggingface.co/FermionResearch/Neutrino-2,Neutrino-2 is built on Inkling-2-Mini by Thinking Machines Lab,2026-12-25,claude-opus-5-5
+family,neutrino-2,post_training_only,not stated,https://huggingface.co/FermionResearch/Neutrino-2/blob/main/NOTICE,,2026-12-25,claude-opus-5-5
+family,neutrino-2,data_downloadable,not stated,https://www.fermionresearch.com/research/neutrino-2/,,2026-12-25,claude-opus-5-5
+family,neutrino-2,datasets_named,no,https://www.fermionresearch.com/research/neutrino-2/,,2026-12-25,claude-opus-5-5
+family,neutrino-2,data_shares,no,https://www.fermionresearch.com/research/neutrino-2/,,2026-12-25,claude-opus-5-5
+family,neutrino-2,pretraining_site,not stated,https://www.fermionresearch.com/research/neutrino-2/,,2026-12-25,claude-opus-5-5
+family,neutrino-2,licence_text,custom,https://huggingface.co/FermionResearch/Neutrino-2/blob/main/LICENSE.md,"Fermion Community License, version 1.1",2026-12-25,claude-opus-5-5
+family,neutrino-2,licence_modified,yes,https://huggingface.co/FermionResearch/Neutrino-2/blob/main/LICENSE.md,needs a commercial license from Fermion before using the Materials or a Derivative,2026-12-25,claude-opus-5-5
+family,neutrino-2,noncommercial,no,https://huggingface.co/FermionResearch/Neutrino-2/blob/main/LICENSE.md,,2026-12-25,claude-opus-5-5
+family,neutrino-2,use_policy_binding,yes,https://huggingface.co/FermionResearch/Neutrino-2/blob/main/LICENSE.md,You may not use the Materials or a Derivative,2026-12-25,claude-opus-5-5
+family,neutrino-2,inherited_terms,no,https://huggingface.co/FermionResearch/Neutrino-2/blob/main/NOTICE,,2026-12-25,claude-opus-5-5
+family,neutrino-2,policy_updatable,no,https://huggingface.co/FermionResearch/Neutrino-2/blob/main/LICENSE.md,,2026-12-25,claude-opus-5-5

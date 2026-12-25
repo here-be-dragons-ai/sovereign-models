@@ -1393,3 +1393,5 @@ relic-y2k-20b-chat,gghfez/Relic-Y2K-20B-Chat-GGUF,gguf,Relic-Y2K-20B-Chat-Q8_0.g
 relic-y2k-20b-chat,ggufvault/Relic-Y2K-20B-Chat-GGUF,gguf,Relic-Y2K-20B-Chat-Q4_K_M.gguf,identical,,,493a6d458033e32e,2026-12-23
 relic-y2k-20b-chat,Xylolabs/Relic-Y2K-20B-Chat-GGUF,gguf,Relic-Y2K-20B-Chat-IQ4_NL.gguf,identical,,,493a6d458033e32e,2026-12-23
 glm-5.4,zai-org/GLM-5.4,original,chat_template.jinja,reference,,content condition;long string literal,45568c4b7296cfc6,2026-12-23
+neutrino-2,FermionResearch/Neutrino-2,original,chat_template.jinja,reference,,,f79141e49e8d26bb,2026-12-25
+neutrino-2,paulccg/Neutrino-2-GGUF,gguf,Neutrino-2-Q5_0.gguf,identical,,,f79141e49e8d26bb,2026-12-25
