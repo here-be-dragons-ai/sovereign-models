@@ -2,10 +2,10 @@
  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
  "bomFormat": "CycloneDX",
  "specVersion": "1.6",
- "serialNumber": "urn:uuid:8bf22992-3dbe-524c-9125-fb90dd30a740",
+ "serialNumber": "urn:uuid:228eda84-7e74-5ed1-9f56-0961e566b903",
  "version": 1,
  "metadata": {
-  "timestamp": "2026-12-23T00:00:00Z",
+  "timestamp": "2026-12-25T00:00:00Z",
   "component": {
    "type": "data",
    "bom-ref": "sovereign-models-scorecard",
@@ -19,7 +19,7 @@
     ]
    },
    "name": "sovereign-models-scorecard",
-   "version": "2026-12-23",
+   "version": "2026-12-25",
    "description": "Open-weight language models rated on sovereignty from a European point of view: provider and control, origin of the weights, licence, training data and compute. Tiers are computed by rules; every fact has a source.",
    "licenses": [
     {
@@ -29401,6 +29401,265 @@
   },
   {
    "type": "machine-learning-model",
+   "bom-ref": "model:neutrino-2",
+   "supplier": {
+    "name": "Fermion Research, Inc.",
+    "address": {
+     "country": "US"
+    }
+   },
+   "manufacturer": {
+    "name": "Fermion Research, Inc.",
+    "address": {
+     "country": "US"
+    }
+   },
+   "group": "FermionResearch",
+   "name": "Neutrino-2",
+   "version": "8b242b071c7ff77d34a57c42deb4450d36ce7c27",
+   "description": "Neutrino-2 by Fermion Research, Inc. (US). Comparison: Provider outside Europe, shown for comparison with the same facts and without a tier",
+   "licenses": [
+    {
+     "license": {
+      "name": "fermion-community-license-1.1 (custom or additional terms)"
+     }
+    }
+   ],
+   "purl": "pkg:huggingface/FermionResearch/Neutrino-2@8b242b071c7ff77d34a57c42deb4450d36ce7c27",
+   "pedigree": {
+    "ancestors": [
+     {
+      "type": "machine-learning-model",
+      "name": "Inkling 2 Mini (Thinking Machines Lab, US)"
+     }
+    ],
+    "notes": "Origin of the weights: unknown"
+   },
+   "externalReferences": [
+    {
+     "type": "distribution",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2/tree/8b242b071c7ff77d34a57c42deb4450d36ce7c27",
+     "comment": "Original release on the Hugging Face Hub, at the commit the Hub facts were read from on 2026-12-25"
+    },
+    {
+     "type": "model-card",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2/blob/8b242b071c7ff77d34a57c42deb4450d36ce7c27/README.md"
+    },
+    {
+     "type": "evidence",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+     "comment": "cop_signatory: Fermion Research not listed [issuer: official; checked: yes; scope: provider; retrieved: 2026-12-25; snapshot: https://web.archive.org/web/20261008123607/https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2/blob/main/LICENSE.md",
+     "comment": "notes: 'Copyright (c) 2026 Fermion Research, Inc.'; 'governed by the laws of the State of Delaware, USA' [issuer: provider; checked: yes; scope: provider; retrieved: 2026-12-25; snapshot: https://web.archive.org/web/20261225074017/https://huggingface.co/FermionResearch/Neutrino-2/blob/main/LICENSE.md]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://www.fermionresearch.com/",
+     "comment": "notes: no address, founders or funding stated [issuer: provider; checked: yes; scope: provider; retrieved: 2026-12-25; snapshot: https://web.archive.org/web/20261220173357/https://fermionresearch.com/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://www.fermionresearch.com/careers/founding-researcher-engineer/",
+     "comment": "notes: Founding Researcher & Engineer, remote [issuer: provider; checked: yes; scope: provider; retrieved: 2026-12-25; snapshot: https://web.archive.org/web/20261225074345/https://www.fermionresearch.com/careers/founding-researcher-engineer/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+     "comment": "provider_id: published in the FermionResearch organisation [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-25; snapshot: https://web.archive.org/web/20261225073854/https://huggingface.co/FermionResearch/Neutrino-2]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2/blob/main/NOTICE",
+     "comment": "origin: 'derived from Inkling-2-Mini'; 'the weights were modified, compressed and re-encoded'; no training stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-25; snapshot: https://web.archive.org/web/20261225074052/https://huggingface.co/FermionResearch/Neutrino-2/blob/main/NOTICE]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+     "comment": "origin: base_model: thinkingmachines/Inkling-2-Mini, base_model_relation: quantized [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-25; snapshot: https://web.archive.org/web/20261225073854/https://huggingface.co/FermionResearch/Neutrino-2]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+     "comment": "base_model: base_model: thinkingmachines/Inkling-2-Mini [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-25; snapshot: https://web.archive.org/web/20261225073854/https://huggingface.co/FermionResearch/Neutrino-2]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2/blob/main/LICENSE.md",
+     "comment": "license_class: Fermion Community License 1.1: commercial licence above USD 1M revenue or funding; no training of other models [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-25; snapshot: https://web.archive.org/web/20261225074017/https://huggingface.co/FermionResearch/Neutrino-2/blob/main/LICENSE.md]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2/blob/main/LICENSE.md",
+     "comment": "terms_can_change: 'the version that accompanied the Materials you downloaded continues to apply to that download' [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-25; snapshot: https://web.archive.org/web/20261225074017/https://huggingface.co/FermionResearch/Neutrino-2/blob/main/LICENSE.md]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://www.fermionresearch.com/research/neutrino-2/",
+     "comment": "data: no training data stated for the compression [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-25; snapshot: https://web.archive.org/web/20261225025052/https://www.fermionresearch.com/research/neutrino-2/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2-Draft",
+     "comment": "data: draft head only: tokens generated by Neutrino-2 [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-25; snapshot: https://web.archive.org/web/20261225073939/https://huggingface.co/FermionResearch/Neutrino-2-Draft]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://www.fermionresearch.com/research/neutrino-2/",
+     "comment": "compute: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-25; snapshot: https://web.archive.org/web/20261225025052/https://www.fermionresearch.com/research/neutrino-2/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://www.fermionresearch.com/research/neutrino-2/",
+     "comment": "training_hardware: not stated [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-25; snapshot: https://web.archive.org/web/20261225025052/https://www.fermionresearch.com/research/neutrino-2/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+     "comment": "ai_act_summary: not stated; none found on 2026-12-25 [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-25; snapshot: https://web.archive.org/web/20261225073854/https://huggingface.co/FermionResearch/Neutrino-2]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://www.fermionresearch.com/research/neutrino-2/",
+     "comment": "teacher_status: no teacher named for the main weights; the draft head learns from Neutrino-2's own outputs [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-25; snapshot: https://web.archive.org/web/20261225025052/https://www.fermionresearch.com/research/neutrino-2/]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+     "comment": "recipe: weights only; runtime engine is a closed library [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-25; snapshot: https://web.archive.org/web/20261225073854/https://huggingface.co/FermionResearch/Neutrino-2]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+     "comment": "languages: Hub metadata language: en, zh, de, es, fr, ja, ru, sw, te, th, bn [issuer: provider; checked: yes; scope: family; retrieved: 2026-12-25; snapshot: https://web.archive.org/web/20261225073854/https://huggingface.co/FermionResearch/Neutrino-2]"
+    },
+    {
+     "type": "evidence",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+     "comment": "notes: 4.84 GB, 131,072 context, Apple silicon and NVIDIA files [issuer: provider; checked: yes; scope: model; retrieved: 2026-12-25; snapshot: https://web.archive.org/web/20261225073854/https://huggingface.co/FermionResearch/Neutrino-2]"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "text-generation",
+     "modelArchitecture": "neutrino2"
+    }
+   },
+   "properties": [
+    {
+     "name": "sovereign-models:role",
+     "value": "model"
+    },
+    {
+     "name": "sovereign-models:tier",
+     "value": "comparison"
+    },
+    {
+     "name": "sovereign-models:id",
+     "value": "neutrino-2"
+    },
+    {
+     "name": "sovereign-models:name",
+     "value": "Neutrino-2"
+    },
+    {
+     "name": "sovereign-models:family",
+     "value": "Neutrino-2"
+    },
+    {
+     "name": "sovereign-models:provider",
+     "value": "Fermion Research, Inc."
+    },
+    {
+     "name": "sovereign-models:provider_country",
+     "value": "US"
+    },
+    {
+     "name": "sovereign-models:region",
+     "value": "non-europe"
+    },
+    {
+     "name": "sovereign-models:control",
+     "value": "independent"
+    },
+    {
+     "name": "sovereign-models:origin",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:base_model",
+     "value": "Inkling 2 Mini (Thinking Machines Lab, US)"
+    },
+    {
+     "name": "sovereign-models:license_class",
+     "value": "custom"
+    },
+    {
+     "name": "sovereign-models:license",
+     "value": "fermion-community-license-1.1"
+    },
+    {
+     "name": "sovereign-models:data",
+     "value": "undisclosed"
+    },
+    {
+     "name": "sovereign-models:compute",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:ai_act_summary",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:cop_signatory",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:terms_can_change",
+     "value": "no"
+    },
+    {
+     "name": "sovereign-models:recipe",
+     "value": "weights"
+    },
+    {
+     "name": "sovereign-models:teacher_origin",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:training_hardware",
+     "value": "unknown"
+    },
+    {
+     "name": "sovereign-models:languages",
+     "value": "en;zh;de;es;fr;ja;ru;sw;te;th;bn"
+    },
+    {
+     "name": "sovereign-models:eu_languages",
+     "value": "4"
+    },
+    {
+     "name": "sovereign-models:modalities",
+     "value": "text"
+    },
+    {
+     "name": "sovereign-models:hf_fetched",
+     "value": "2026-12-25"
+    },
+    {
+     "name": "sovereign-models:last_reviewed",
+     "value": "2026-12-25"
+    },
+    {
+     "name": "sovereign-models:flag",
+     "value": "custom licence"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
    "bom-ref": "model:olmo-3-7b-instruct",
    "supplier": {
     "name": "Allen Institute for AI (Ai2)",
@@ -36117,6 +36376,7 @@
     "model:muse-spark-open",
     "model:nemotron-3.5-lightning-30b",
     "model:nemotron-3.5-super-vl-120b",
+    "model:neutrino-2",
     "model:olmo-3-7b-instruct",
     "model:olmo-3.1-32b-instruct",
     "model:phi-4-reasoning-vision-15b",
@@ -36985,6 +37245,10 @@
     "teacher:riva-translate-4b-instruct-v1-1-and-edify",
     "teacher:super-3-5-r14"
    ]
+  },
+  {
+   "ref": "model:neutrino-2",
+   "dependsOn": []
   },
   {
    "ref": "model:olmo-3-7b-instruct",

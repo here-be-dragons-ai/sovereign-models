@@ -127,3 +127,4 @@ bggpt-4-g4-31b,supported,Gemma4ForConditionalGeneration,,2026-12-23,v1.2.0
 poro-3-35b-a3b,supported,Qwen3_5MoeForConditionalGeneration,,2026-12-23,v1.2.0
 relic-y2k-20b-chat,unsupported,Y2kSwaForCausalLM,architecture not registered in the converter,2026-12-23,v1.2.0
 glm-5.4,unsupported,GlmLoopForConditionalGeneration,architecture not registered in the converter,2026-12-23,v1.2.0
+neutrino-2,unsupported,Neutrino2,architecture not registered in the converter,2026-12-25,v1.2.0

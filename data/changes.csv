@@ -391,3 +391,4 @@ date,model,field,old,new,reason
 2026-12-23,poro-3-35b-a3b,model,,listed,"New: Poro 3 35B-A3B by AMD Silo AI with TurkuNLP (released 2026-12-22), continued pre-training of Qwen3.5-35B-A3B-Base with data mix and code published; tier C because of the non-European base model"
 2026-12-23,relic-y2k-20b-chat,model,,listed,"New: Relic-Y2K-20B-Chat by General Reasoning, London (released 2026-12-17), trained from scratch on text written before 2000; tier B because the data is described by category only and the training site is not stated"
 2026-12-23,velvet2-12b-a2.7b,model,,listed,"New: Velvet2 12B-A2.7B by Almawave (released 2026-12-22), a MoE trained from scratch on Leonardo covering all 24 EU languages; tier B like Velvet2 3B because no datasets are named"
+2026-12-25,neutrino-2,model,,listed,"New: Neutrino-2 by Fermion Research (US, released 2026-12-23), Inkling 2 Mini compressed to 4.84 GB in its own format under the Fermion Community License 1.1; comparison model"

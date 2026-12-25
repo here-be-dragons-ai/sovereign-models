@@ -91,6 +91,7 @@ muse-glimmer-1.5-30b,loads,muse_glimmer,,2026-12-19,0.8.5
 muse-spark-open,not checked,,config.json: HTTP 403 (gated?),2026-12-01,0.8.1
 nemotron-3.5-lightning-30b,loads,nemotron_h,,2026-12-01,0.8.1
 nemotron-3.5-super-vl-120b,loads,nemotron_h_omni,,2026-12-01,0.8.1
+neutrino-2,unsupported,neutrino2,model type not in mlx-vlm,2026-12-25,0.8.6
 norolmo-13b,loads,olmo2,,2026-12-01,0.8.1
 oellm-9b-256k-sft,fails,qwen3,model init: TypeError: ModelConfig.__init__() missing 1 required positional argument: 'rope_theta',2026-12-01,0.8.1
 olala-v1.0-mini,unsupported,olala,model type not in mlx-vlm,2026-12-01,0.8.1
