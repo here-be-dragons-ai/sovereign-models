@@ -1,8 +1,0 @@
-# The chat template of kuro0315/Mistral-Large-4-REAP-25-UD-IQ1_S-GGUF-Experimental differs from the original's (mistralai/Mistral-Large-4-1T-A52B).
-# Not reproduced here: the original is under a licence of class 'custom', and the
-# dataset (CC BY 4.0) does not copy its files. Compare them on the Hub:
-#   https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/tree/main
-#   https://huggingface.co/kuro0315/Mistral-Large-4-REAP-25-UD-IQ1_S-GGUF-Experimental/tree/main
-# Template digests (sha256 over the named templates, first 16 hex digits):
-#   original 0efa1611a3460ded
-#   build    4b492a0fcee02aa0

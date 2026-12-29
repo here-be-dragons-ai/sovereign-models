@@ -108,10 +108,25 @@ def out_of_memory(e):
     return isinstance(e, MemoryError) or any(s in str(e) for s in OOM_MARKERS)
 
 
+MISTRAL_DETAIL = "no config.json: checkpoint in Mistral format (params.json)"
+
+
+def mistral_format(repo):
+    """A repo without config.json that carries params.json holds a checkpoint in Mistral's
+    own format, which mlx-vlm does not read; that is not a gate."""
+    try:
+        get(f"https://huggingface.co/{repo}/resolve/main/params.json", 0, 0)
+    except urllib.error.HTTPError:
+        return False
+    return True
+
+
 def check(repo):
     try:
         config = json.loads(get(f"https://huggingface.co/{repo}/resolve/main/config.json"))
     except urllib.error.HTTPError as e:
+        if e.code == 404 and mistral_format(repo):
+            return "not checked", "", MISTRAL_DETAIL
         return "not checked", "", f"config.json: HTTP {e.code} (gated?)"
     model_type = config.get("model_type", "")
     try:

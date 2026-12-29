@@ -2708,3 +2708,6 @@ VillanovaAI/chronos2-finetuned-donations,villanova-ai,2025-12-29,2026-12-23
 openeurollm/datamix-0.7b-aioli-lp4_warm1_lr025-100bt,openeurollm,2026-12-21,2026-12-23
 openeurollm/prelude-9b-sft-v3-rl,openeurollm,2026-12-22,2026-12-23
 openeurollm/prelude-sft-v0.1-DFlash2,openeurollm,2026-12-21,2026-12-23
+GeneralReasoning/Avalon-M1-Mini,general-reasoning,2026-11-25,2026-12-29
+GeneralReasoning/Relic-Y2K-20B-Chat,general-reasoning,2026-12-17,2026-12-29
+PleIAs/baguettotron-2.0-tokenizer,pleias,2026-12-24,2026-12-29

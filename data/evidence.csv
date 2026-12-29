@@ -298,7 +298,6 @@ family,k2-horizon,base_model,none,https://huggingface.co/IFM/K2-Horizon-375B-A23
 family,k2-horizon,datasets_named,yes,https://huggingface.co/datasets/IFM/TxT360-v2,Pre-training sources for the K2 Horizon training data release.,2026-10-29,claude-opus-5-5
 family,k2-horizon,data_shares,no,https://huggingface.co/IFM/K2-Horizon-375B-A23B,,2026-10-29,claude-opus-5-5
 family,k2-horizon,pretraining_site,not stated,https://huggingface.co/IFM/K2-Horizon-375B-A23B,,2026-10-29,claude-opus-5-5
-family,k2-horizon,licence_text,apache-2.0,https://huggingface.co/IFM/K2-Horizon-375B-A23B,language: - en license: apache-2.0 datasets: - IFM/K2-Horizon-Pretrain-Data,2026-10-29,claude-opus-5-5
 family,k2-horizon,licence_modified,no,https://huggingface.co/IFM/K2-Horizon-375B-A23B,,2026-10-29,claude-opus-5-5
 family,k2-horizon,noncommercial,no,https://huggingface.co/IFM/K2-Horizon-375B-A23B,,2026-10-29,claude-opus-5-5
 family,k2-horizon,use_policy_binding,no,https://huggingface.co/IFM/K2-Horizon-375B-A23B,,2026-10-29,claude-opus-5-5
@@ -970,7 +969,6 @@ family,olmo-3,data_downloadable,all,https://arxiv.org/pdf/2512.13961,which are t
 family,norolmo-1.0,data_downloadable,part,https://huggingface.co/HPLT/NorOLMo-13B,We only took a portion of OLMo-Mix as our unique data.,2026-10-30,claude-opus-5-5
 family,latxa-3.1-v2,data_downloadable,part,https://huggingface.co/datasets/HiTZ/latxa-corpus-v2,this repository reflects a curated version of the original dataset. ... Some data points have been removed to ensure permission compliance.,2026-10-30,claude-opus-5-5
 family,sui-1,data_downloadable,part,https://arxiv.org/abs/2601.08472,The training dataset is available at ellamind/summarizer_dataset_v1 on the HuggingFace Hub.,2026-10-30,claude-opus-5-5
-family,domyn-edge,data_downloadable,part,https://huggingface.co/domyn/Domyn-Edge-Base/blob/main/README.md,"the 8.44T mix above, with per-source provenance, filtering and token counts",2026-10-30,claude-opus-5-5
 family,salamandra,data_downloadable,part,https://arxiv.org/pdf/2502.08489,Our carefully curated corpus is made exclusively from open-access data compiled from a wide variety of sources.,2026-10-30,claude-opus-5-5
 family,minerva,data_downloadable,part,https://huggingface.co/sapienzanlp/Minerva-7B-base-v1.0,The training data is a mixture of the following datasets:,2026-10-30,claude-opus-5-5
 family,k2-horizon,data_downloadable,nearly all,https://huggingface.co/IFM/K2-Horizon-375B-A23B,"We have released the checkpoints, along with the data and the training code.",2026-10-30,claude-opus-5-5
@@ -1149,7 +1147,6 @@ family,villanova2,post_training_only,yes,https://huggingface.co/VillanovaAI/Vill
 family,villanova2,data_downloadable,part,https://huggingface.co/VillanovaAI/Villanova2-15B-A3B-Base,"training data documented source by source, each dataset under its own terms",2026-11-21,claude-fable-5-2
 family,villanova2,datasets_named,yes,https://huggingface.co/VillanovaAI/Villanova2-15B-A3B-Base,"FineWeb-Edu, DCLM-Edu ... Backbone of the mixture",2026-11-21,claude-fable-5-2
 family,villanova2,datasets_named,yes,https://huggingface.co/VillanovaAI/Villanova2-15B-A3B,Names starting with Nemotron are NVIDIA datasets on Hugging Face,2026-11-21,claude-fable-5-2
-family,villanova2,data_shares,no,https://huggingface.co/VillanovaAI/Villanova2-15B-A3B-Base,,2026-11-21,claude-fable-5-2
 family,villanova2,pretraining_site,not stated,https://huggingface.co/VillanovaAI/Villanova2-15B-A3B-Base,,2026-11-21,claude-fable-5-2
 family,villanova2,licence_text,apache-2.0,https://huggingface.co/VillanovaAI/Villanova2-15B-A3B,model weights under Apache 2.0,2026-11-21,claude-fable-5-2
 family,villanova2,licence_modified,no,https://huggingface.co/VillanovaAI/Villanova2-15B-A3B,,2026-11-21,claude-fable-5-2
@@ -1196,21 +1193,6 @@ family,hy4,noncommercial,no,https://huggingface.co/tencent/Hy4/blob/main/LICENSE
 family,hy4,use_policy_binding,no,https://huggingface.co/tencent/Hy4/blob/main/LICENSE,,2026-11-21,claude-fable-5-2
 family,hy4,inherited_terms,no,https://huggingface.co/tencent/Hy4,,2026-11-21,claude-fable-5-2
 family,hy4,policy_updatable,no,https://huggingface.co/tencent/Hy4/blob/main/LICENSE,,2026-11-21,claude-fable-5-2
-family,hy4-flash,init_random,not stated,https://huggingface.co/tencent/Hy4-flash,,2026-11-21,claude-fable-5-2
-family,hy4-flash,base_model,SigLIP2-So400m-Patch16-Res512 vision encoder (vision component only; language backbone pre-trained by Tencent),https://huggingface.co/tencent/Hy4-flash,A vision encoder (adapted from SigLIP2-So400m-Patch16-Res512) is connected to the backbone through an MLP projector.,2026-11-21,claude-fable-5-2
-family,hy4-flash,base_publisher,foreign,https://huggingface.co/tencent/Hy4-flash,A vision encoder (adapted from SigLIP2-So400m-Patch16-Res512) is connected to the backbone through an MLP projector.,2026-11-21,claude-fable-5-2
-family,hy4-flash,post_training_only,no,https://huggingface.co/tencent/Hy4-flash,"Hy4 flash-base is a pre-trained base model, not an instruction-tuned chat model.",2026-11-21,claude-fable-5-2
-family,hy4-flash,post_training_only,no,https://huggingface.co/tencent/Hy4-flash,"Hy4 flash integrates hybrid attention, LatentMoE, and Engram into its architecture",2026-11-21,claude-fable-5-2
-family,hy4-flash,data_downloadable,not stated,https://huggingface.co/tencent/Hy4-flash,,2026-11-21,claude-fable-5-2
-family,hy4-flash,datasets_named,no,https://huggingface.co/tencent/Hy4-flash,,2026-11-21,claude-fable-5-2
-family,hy4-flash,data_shares,no,https://huggingface.co/tencent/Hy4-flash,,2026-11-21,claude-fable-5-2
-family,hy4-flash,pretraining_site,not stated,https://huggingface.co/tencent/Hy4-flash,,2026-11-21,claude-fable-5-2
-family,hy4-flash,licence_text,custom,https://huggingface.co/tencent/Hy4-flash/blob/main/LICENSE,"This License is not the Apache License, Version 2.0",2026-11-21,claude-fable-5-2
-family,hy4-flash,licence_modified,yes,https://huggingface.co/tencent/Hy4-flash/blob/main/LICENSE,You must obtain a separate written license to use the Work or any Derivative Works from Licensor,2026-11-21,claude-fable-5-2
-family,hy4-flash,noncommercial,no,https://huggingface.co/tencent/Hy4-flash/blob/main/LICENSE,"no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of",2026-11-21,claude-fable-5-2
-family,hy4-flash,use_policy_binding,no,https://huggingface.co/tencent/Hy4-flash/blob/main/LICENSE,,2026-11-21,claude-fable-5-2
-family,hy4-flash,inherited_terms,no,https://huggingface.co/tencent/Hy4-flash,,2026-11-21,claude-fable-5-2
-family,hy4-flash,policy_updatable,no,https://huggingface.co/tencent/Hy4-flash/blob/main/LICENSE,,2026-11-21,claude-fable-5-2
 family,sea-lion-v5,init_random,no,https://huggingface.co/aisingapore/Qwen-SEA-LION-v5-27B,We post-trained ... Qwen/Qwen3.8-27B ... in English and SEA languages to create Qwen-SEA-LION-v5-27B.,2026-11-21,claude-fable-5-2
 family,sea-lion-v5,base_model,Qwen3.8-27B,https://huggingface.co/aisingapore/Qwen-SEA-LION-v5-27B,Finetuned from model: ... Qwen/Qwen3.8-27B,2026-11-21,claude-fable-5-2
 family,sea-lion-v5,base_publisher,foreign,https://huggingface.co/aisingapore/Qwen-SEA-LION-v5-27B,the Qwen team's post-trained 27B model in the Qwen3.8 family,2026-11-21,claude-fable-5-2
@@ -1417,8 +1399,6 @@ family,qwen4,policy_updatable,no,https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/
 family,mistral-5,init_random,yes,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview,Pretrained from scratch with no base model,2026-12-17,claude-opus-5-5
 family,mistral-5,base_model,none,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview,Pretrained from scratch with no base model,2026-12-17,claude-opus-5-5
 family,mistral-5,post_training_only,no,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview,Pretrained from scratch with no base model,2026-12-17,claude-opus-5-5
-family,mistral-5,data_downloadable,not stated,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview,,2026-12-17,claude-opus-5-5
-family,mistral-5,datasets_named,no,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview,,2026-12-17,claude-opus-5-5
 family,mistral-5,data_shares,no,https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview,Pretraining data mix of 91.31% Mistral and 8.69% NVIDIA data,2026-12-17,claude-opus-5-5
 family,mistral-5,pretraining_site,NVIDIA DSX AI Factory Platform,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview,Pretraining ran on the NVIDIA DSX AI Factory Platform,2026-12-17,claude-opus-5-5
 family,mistral-5,licence_text,custom,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/LICENSE.md,This license is a modified version of the MIT license.,2026-12-17,claude-opus-5-5
@@ -1488,69 +1468,58 @@ family,muse-glimmer-1.5,noncommercial,no,https://huggingface.co/meta-models/Muse
 family,muse-glimmer-1.5,use_policy_binding,yes,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B,in any other way that is prohibited by the Apache 2.0 License terms or the Muse Glimmer 1.5 Usage Policy,2026-12-19,claude-opus-5-5
 family,muse-glimmer-1.5,inherited_terms,no,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B,,2026-12-19,claude-opus-5-5
 family,muse-glimmer-1.5,policy_updatable,yes,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/USAGE_POLICY.md,The most recent copy of this policy can be found at,2026-12-19,claude-opus-5-5
-family,ling-3.2,init_random,not stated,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
-family,ling-3.2,data_downloadable,not stated,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
-family,ling-3.2,datasets_named,no,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
-family,ling-3.2,data_shares,no,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
-family,ling-3.2,pretraining_site,not stated,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
-family,ling-3.2,licence_text,mit,https://huggingface.co/inclusionAI/Ling-3.2-flash,License: mit,2026-12-19,claude-opus-5-5
-family,ling-3.2,licence_modified,no,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
-family,ling-3.2,noncommercial,no,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
-family,ling-3.2,use_policy_binding,no,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
-family,ling-3.2,inherited_terms,no,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
-family,ling-3.2,policy_updatable,no,https://huggingface.co/inclusionAI/Ling-3.2-flash,,2026-12-19,claude-opus-5-5
-family,bggpt-4,init_random,no,https://models.bggpt.ai/blog/bggpt-4-release-en/,We build on Gemma 4 (31B) and Qwen 3.8 (27B),2026-12-23,unknown
-family,bggpt-4,base_model,Qwen3.8-27B,https://models.bggpt.ai/blog/bggpt-4-release-en/,We build on Gemma 4 (31B) and Qwen 3.8 (27B),2026-12-23,unknown
-family,bggpt-4,base_model,Gemma 4 31B,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,BgGPT-4-G4-31B** is the Gemma 4 31B variant,2026-12-23,unknown
-family,bggpt-4,base_publisher,foreign,https://models.bggpt.ai/blog/bggpt-4-release-en/,We build on Gemma 4 (31B) and Qwen 3.8 (27B),2026-12-23,unknown
-family,bggpt-4,post_training_only,not stated,https://models.bggpt.ai/blog/bggpt-4-release-en/,,2026-12-23,unknown
-family,bggpt-4,data_downloadable,not stated,https://models.bggpt.ai/blog/bggpt-4-release-en/,,2026-12-23,unknown
-family,bggpt-4,datasets_named,no,https://models.bggpt.ai/blog/bggpt-4-release-en/,,2026-12-23,unknown
-family,bggpt-4,data_shares,no,https://models.bggpt.ai/blog/bggpt-4-release-en/,,2026-12-23,unknown
-family,bggpt-4,pretraining_site,not stated,https://models.bggpt.ai/blog/bggpt-4-release-en/,,2026-12-23,unknown
-family,bggpt-4,licence_text,apache-2.0,https://models.bggpt.ai/blog/bggpt-4-release-en/,both open-weight reasoning models released under the Apache 2.0 licence,2026-12-23,unknown
-family,bggpt-4,licence_modified,no,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,,2026-12-23,unknown
-family,bggpt-4,noncommercial,no,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,,2026-12-23,unknown
-family,bggpt-4,use_policy_binding,no,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,,2026-12-23,unknown
-family,bggpt-4,inherited_terms,no,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,"Apache 2.0, as [gemma-4-31B-it]",2026-12-23,unknown
-family,bggpt-4,policy_updatable,no,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,,2026-12-23,unknown
-family,poro-3,init_random,no,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,We use Qwen3.5-35B-A3B-Base as a basis for Poro 3,2026-12-23,unknown
-family,poro-3,base_model,Qwen3.5-35B-A3B-Base,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,We use Qwen3.5-35B-A3B-Base as a basis for Poro 3,2026-12-23,unknown
-family,poro-3,base_publisher,foreign,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,We use Qwen3.5-35B-A3B-Base as a basis for Poro 3,2026-12-23,unknown
-family,poro-3,post_training_only,no,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,Training is executed with Megatron-LM for 223B tokens,2026-12-23,unknown
-family,poro-3,data_downloadable,part,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,We use the Finnish subsection of HPLT 4.0,2026-12-23,unknown
-family,poro-3,datasets_named,yes,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,For math and code we use Nemotron-CC-Math-v1 and Stack-Edu.,2026-12-23,unknown
-family,poro-3,data_shares,yes,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,"30% Finnish, 30% English, 30% code, and 10% math",2026-12-23,unknown
-family,poro-3,pretraining_site,not stated,https://huggingface.co/LumiOpen/Poro-3-35B-A3B-CPT,,2026-12-23,unknown
-family,poro-3,licence_text,apache-2.0,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,Poro-3-35B-A3B is released under the Apache License 2.0,2026-12-23,unknown
-family,poro-3,licence_modified,no,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,,2026-12-23,unknown
-family,poro-3,noncommercial,no,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,,2026-12-23,unknown
-family,poro-3,use_policy_binding,no,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,,2026-12-23,unknown
-family,poro-3,inherited_terms,no,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,consistent with the license of the underlying,2026-12-23,unknown
-family,poro-3,policy_updatable,no,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,,2026-12-23,unknown
-family,relic,init_random,yes,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,Relic-Y2K is trained from scratch in three stages.,2026-12-23,unknown
-family,relic,base_model,none,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,Relic-Y2K is trained from scratch in three stages.,2026-12-23,unknown
-family,relic,data_downloadable,none,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,unknown
-family,relic,datasets_named,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,"public-domain books, early web content, government documents, scientific literature and source code",2026-12-23,unknown
-family,relic,data_shares,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,unknown
-family,relic,pretraining_site,not stated,https://gr.inc/releases/relic,,2026-12-23,unknown
-family,relic,licence_text,apache-2.0,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,Released under the [Apache License 2.0](LICENSE).,2026-12-23,unknown
-family,relic,licence_modified,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,unknown
-family,relic,noncommercial,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,unknown
-family,relic,use_policy_binding,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,unknown
-family,relic,inherited_terms,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,unknown
-family,relic,policy_updatable,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,unknown
-family,glm-5.4,init_random,not stated,https://huggingface.co/zai-org/GLM-5.4,,2026-12-23,unknown
-family,glm-5.4,data_downloadable,not stated,https://huggingface.co/zai-org/GLM-5.4,,2026-12-23,unknown
-family,glm-5.4,datasets_named,no,https://huggingface.co/zai-org/GLM-5.4,,2026-12-23,unknown
-family,glm-5.4,data_shares,no,https://huggingface.co/zai-org/GLM-5.4,,2026-12-23,unknown
-family,glm-5.4,pretraining_site,not stated,https://huggingface.co/zai-org/GLM-5.4,,2026-12-23,unknown
-family,glm-5.4,licence_text,custom,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,GLM-5.4 License,2026-12-23,unknown
-family,glm-5.4,licence_modified,yes,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,the Licensee must pass Z.AI's security review before using the Software or its derivative works for any commercial purpose,2026-12-23,unknown
-family,glm-5.4,noncommercial,no,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,,2026-12-23,unknown
-family,glm-5.4,use_policy_binding,no,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,,2026-12-23,unknown
-family,glm-5.4,inherited_terms,no,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,,2026-12-23,unknown
-family,glm-5.4,policy_updatable,no,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,,2026-12-23,unknown
+family,bggpt-4,init_random,no,https://models.bggpt.ai/blog/bggpt-4-release-en/,We build on Gemma 4 (31B) and Qwen 3.8 (27B),2026-12-23,claude-opus-5-5
+family,bggpt-4,base_model,Qwen3.8-27B,https://models.bggpt.ai/blog/bggpt-4-release-en/,We build on Gemma 4 (31B) and Qwen 3.8 (27B),2026-12-23,claude-opus-5-5
+family,bggpt-4,base_model,Gemma 4 31B,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,BgGPT-4-G4-31B** is the Gemma 4 31B variant,2026-12-23,claude-opus-5-5
+family,bggpt-4,base_publisher,foreign,https://models.bggpt.ai/blog/bggpt-4-release-en/,We build on Gemma 4 (31B) and Qwen 3.8 (27B),2026-12-23,claude-opus-5-5
+family,bggpt-4,post_training_only,not stated,https://models.bggpt.ai/blog/bggpt-4-release-en/,,2026-12-23,claude-opus-5-5
+family,bggpt-4,data_downloadable,not stated,https://models.bggpt.ai/blog/bggpt-4-release-en/,,2026-12-23,claude-opus-5-5
+family,bggpt-4,datasets_named,no,https://models.bggpt.ai/blog/bggpt-4-release-en/,,2026-12-23,claude-opus-5-5
+family,bggpt-4,data_shares,no,https://models.bggpt.ai/blog/bggpt-4-release-en/,,2026-12-23,claude-opus-5-5
+family,bggpt-4,pretraining_site,not stated,https://models.bggpt.ai/blog/bggpt-4-release-en/,,2026-12-23,claude-opus-5-5
+family,bggpt-4,licence_text,apache-2.0,https://models.bggpt.ai/blog/bggpt-4-release-en/,both open-weight reasoning models released under the Apache 2.0 licence,2026-12-23,claude-opus-5-5
+family,bggpt-4,licence_modified,no,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,,2026-12-23,claude-opus-5-5
+family,bggpt-4,noncommercial,no,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,,2026-12-23,claude-opus-5-5
+family,bggpt-4,use_policy_binding,no,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,,2026-12-23,claude-opus-5-5
+family,bggpt-4,inherited_terms,no,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,"Apache 2.0, as [gemma-4-31B-it]",2026-12-23,claude-opus-5-5
+family,bggpt-4,policy_updatable,no,https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B,,2026-12-23,claude-opus-5-5
+family,poro-3,init_random,no,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,We use Qwen3.5-35B-A3B-Base as a basis for Poro 3,2026-12-23,claude-opus-5-5
+family,poro-3,base_model,Qwen3.5-35B-A3B-Base,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,We use Qwen3.5-35B-A3B-Base as a basis for Poro 3,2026-12-23,claude-opus-5-5
+family,poro-3,base_publisher,foreign,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,We use Qwen3.5-35B-A3B-Base as a basis for Poro 3,2026-12-23,claude-opus-5-5
+family,poro-3,post_training_only,no,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,Training is executed with Megatron-LM for 223B tokens,2026-12-23,claude-opus-5-5
+family,poro-3,data_downloadable,part,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,We use the Finnish subsection of HPLT 4.0,2026-12-23,claude-opus-5-5
+family,poro-3,datasets_named,yes,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,For math and code we use Nemotron-CC-Math-v1 and Stack-Edu.,2026-12-23,claude-opus-5-5
+family,poro-3,data_shares,yes,https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html,"30% Finnish, 30% English, 30% code, and 10% math",2026-12-23,claude-opus-5-5
+family,poro-3,pretraining_site,not stated,https://huggingface.co/LumiOpen/Poro-3-35B-A3B-CPT,,2026-12-23,claude-opus-5-5
+family,poro-3,licence_text,apache-2.0,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,Poro-3-35B-A3B is released under the Apache License 2.0,2026-12-23,claude-opus-5-5
+family,poro-3,licence_modified,no,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,,2026-12-23,claude-opus-5-5
+family,poro-3,noncommercial,no,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,,2026-12-23,claude-opus-5-5
+family,poro-3,use_policy_binding,no,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,,2026-12-23,claude-opus-5-5
+family,poro-3,inherited_terms,no,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,consistent with the license of the underlying,2026-12-23,claude-opus-5-5
+family,poro-3,policy_updatable,no,https://huggingface.co/LumiOpen/Poro-3-35B-A3B,,2026-12-23,claude-opus-5-5
+family,relic,init_random,yes,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,Relic-Y2K is trained from scratch in three stages.,2026-12-23,claude-opus-5-5
+family,relic,base_model,none,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,Relic-Y2K is trained from scratch in three stages.,2026-12-23,claude-opus-5-5
+family,relic,data_downloadable,none,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,claude-opus-5-5
+family,relic,datasets_named,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,"public-domain books, early web content, government documents, scientific literature and source code",2026-12-23,claude-opus-5-5
+family,relic,data_shares,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,claude-opus-5-5
+family,relic,pretraining_site,not stated,https://gr.inc/releases/relic,,2026-12-23,claude-opus-5-5
+family,relic,licence_text,apache-2.0,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,Released under the [Apache License 2.0](LICENSE).,2026-12-23,claude-opus-5-5
+family,relic,licence_modified,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,claude-opus-5-5
+family,relic,noncommercial,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,claude-opus-5-5
+family,relic,use_policy_binding,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,claude-opus-5-5
+family,relic,inherited_terms,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,claude-opus-5-5
+family,relic,policy_updatable,no,https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat,,2026-12-23,claude-opus-5-5
+family,glm-5.4,init_random,not stated,https://huggingface.co/zai-org/GLM-5.4,,2026-12-23,claude-opus-5-5
+family,glm-5.4,data_downloadable,not stated,https://huggingface.co/zai-org/GLM-5.4,,2026-12-23,claude-opus-5-5
+family,glm-5.4,datasets_named,no,https://huggingface.co/zai-org/GLM-5.4,,2026-12-23,claude-opus-5-5
+family,glm-5.4,data_shares,no,https://huggingface.co/zai-org/GLM-5.4,,2026-12-23,claude-opus-5-5
+family,glm-5.4,pretraining_site,not stated,https://huggingface.co/zai-org/GLM-5.4,,2026-12-23,claude-opus-5-5
+family,glm-5.4,licence_text,custom,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,GLM-5.4 License,2026-12-23,claude-opus-5-5
+family,glm-5.4,licence_modified,yes,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,the Licensee must pass Z.AI's security review before using the Software or its derivative works for any commercial purpose,2026-12-23,claude-opus-5-5
+family,glm-5.4,noncommercial,no,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,,2026-12-23,claude-opus-5-5
+family,glm-5.4,use_policy_binding,no,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,,2026-12-23,claude-opus-5-5
+family,glm-5.4,inherited_terms,no,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,,2026-12-23,claude-opus-5-5
+family,glm-5.4,policy_updatable,no,https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE,,2026-12-23,claude-opus-5-5
 family,neutrino-2,init_random,no,https://huggingface.co/FermionResearch/Neutrino-2/blob/main/NOTICE,This product is derived from Inkling-2-Mini by Thinking Machines Lab,2026-12-25,claude-opus-5-5
 family,neutrino-2,base_model,Inkling-2-Mini,https://huggingface.co/FermionResearch/Neutrino-2,base_model: thinkingmachines/Inkling-2-Mini,2026-12-25,claude-opus-5-5
 family,neutrino-2,base_publisher,foreign,https://huggingface.co/FermionResearch/Neutrino-2,Neutrino-2 is built on Inkling-2-Mini by Thinking Machines Lab,2026-12-25,claude-opus-5-5
@@ -1565,3 +1534,56 @@ family,neutrino-2,noncommercial,no,https://huggingface.co/FermionResearch/Neutri
 family,neutrino-2,use_policy_binding,yes,https://huggingface.co/FermionResearch/Neutrino-2/blob/main/LICENSE.md,You may not use the Materials or a Derivative,2026-12-25,claude-opus-5-5
 family,neutrino-2,inherited_terms,no,https://huggingface.co/FermionResearch/Neutrino-2/blob/main/NOTICE,,2026-12-25,claude-opus-5-5
 family,neutrino-2,policy_updatable,no,https://huggingface.co/FermionResearch/Neutrino-2/blob/main/LICENSE.md,,2026-12-25,claude-opus-5-5
+family,avalon-m1,init_random,no,https://huggingface.co/GeneralReasoning/Avalon-M1-Mini,It is a fine-tune of NVIDIA Nemotron 3 Super 120B-A12B,2026-12-29,claude-fable-5-2
+family,avalon-m1,base_model,NVIDIA-Nemotron-3-Super-120B-A12B-Base-BF16,https://arxiv.org/abs/2611.32539,We start reinforcement learning from a fine-tuned Nemotron-3-Super-120B-A12B-Base-BF16,2026-12-29,claude-fable-5-2
+family,avalon-m1,base_model,NVIDIA-Nemotron-3-Super-120B-A12B-Base-BF16,https://huggingface.co/GeneralReasoning/Avalon-M1-Mini,"NVIDIA Nemotron 3 Super 120B-A12B (base, bf16)",2026-12-29,claude-fable-5-2
+family,avalon-m1,base_publisher,foreign,https://huggingface.co/GeneralReasoning/Avalon-M1-Mini,"It is a fine-tune of NVIDIA Nemotron 3 Super 120B-A12B, which NVIDIA distributes under the NVIDIA Nemotron Open Model License",2026-12-29,claude-fable-5-2
+family,avalon-m1,post_training_only,yes,https://huggingface.co/GeneralReasoning/Avalon-M1-Mini,of the base model on agent-organisation trajectories.,2026-12-29,claude-fable-5-2
+family,avalon-m1,post_training_only,yes,https://www.gr.inc/releases/avalon-m1,We post-train Avalon-M1-Mini from the Nemotron 3 Super base model,2026-12-29,claude-fable-5-2
+family,avalon-m1,data_downloadable,part,https://arxiv.org/abs/2611.32539,"bulk of environments were developed in-house, but we use many open source environments as well.",2026-12-29,claude-fable-5-2
+family,avalon-m1,datasets_named,no,https://arxiv.org/abs/2611.32539,"set is collected from GLM-5.2, and includes traces utilising thinking tokens",2026-12-29,claude-fable-5-2
+family,avalon-m1,data_shares,yes,https://arxiv.org/abs/2611.32539,"Software & IT 48 32.7% 91,483",2026-12-29,claude-fable-5-2
+family,avalon-m1,data_shares,yes,https://arxiv.org/abs/2611.32539,"model trained on 38,374 examples (totalling 600M tokens) for three epochs.",2026-12-29,claude-fable-5-2
+family,avalon-m1,pretraining_site,not stated,https://huggingface.co/GeneralReasoning/Avalon-M1-Mini,,2026-12-29,claude-fable-5-2
+family,avalon-m1,licence_text,mit,https://huggingface.co/GeneralReasoning/Avalon-M1-Mini,Released under the MIT License.,2026-12-29,claude-fable-5-2
+family,avalon-m1,licence_modified,no,https://huggingface.co/GeneralReasoning/Avalon-M1-Mini,,2026-12-29,claude-fable-5-2
+family,avalon-m1,noncommercial,no,https://huggingface.co/GeneralReasoning/Avalon-M1-Mini,,2026-12-29,claude-fable-5-2
+family,avalon-m1,use_policy_binding,no,https://huggingface.co/GeneralReasoning/Avalon-M1-Mini,,2026-12-29,claude-fable-5-2
+family,avalon-m1,inherited_terms,yes,https://huggingface.co/GeneralReasoning/Avalon-M1-Mini,"It is a fine-tune of NVIDIA Nemotron 3 Super 120B-A12B, which NVIDIA distributes under the NVIDIA Nemotron Open Model License",2026-12-29,claude-fable-5-2
+family,avalon-m1,inherited_terms,yes,https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-nemotron-open-model-license/,"By using, reproducing, modifying, distributing, performing or displaying any portion or element of the Works or Derivative Works, or otherwise accepting the terms of this License, you agree to be bound by this License.",2026-12-29,claude-fable-5-2
+family,avalon-m1,policy_updatable,no,https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-nemotron-open-model-license/,,2026-12-29,claude-fable-5-2
+family,hy4.1-flash,init_random,not stated,https://huggingface.co/tencent/Hy4.1-flash,,2026-12-29,claude-fable-5-2
+family,hy4.1-flash,base_model,SigLIP2-So400m-Patch16-Res512 vision encoder (vision component only; language backbone pre-trained by Tencent),https://huggingface.co/tencent/Hy4.1-flash,A vision encoder (adapted from SigLIP2-So400m-Patch16-Res512) is connected to the backbone through an MLP projector.,2026-12-29,claude-fable-5-2
+family,hy4.1-flash,base_publisher,foreign,https://huggingface.co/tencent/Hy4.1-flash,A vision encoder (adapted from SigLIP2-So400m-Patch16-Res512) is connected to the backbone through an MLP projector.,2026-12-29,claude-fable-5-2
+family,hy4.1-flash,post_training_only,no,https://huggingface.co/tencent/Hy4.1-flash,Because our base model was exposed to a large amount of synthetic instruction data during mid-training,2026-12-29,claude-fable-5-2
+family,hy4.1-flash,post_training_only,no,https://huggingface.co/tencent/Hy4.1-flash,"Compared with Hy4, Hy4.1 Flash introduces three notable architectural changes:",2026-12-29,claude-fable-5-2
+family,hy4.1-flash,data_downloadable,not stated,https://huggingface.co/tencent/Hy4.1-flash,,2026-12-29,claude-fable-5-2
+family,hy4.1-flash,datasets_named,no,https://huggingface.co/tencent/Hy4.1-flash,,2026-12-29,claude-fable-5-2
+family,hy4.1-flash,data_shares,no,https://huggingface.co/tencent/Hy4.1-flash,,2026-12-29,claude-fable-5-2
+family,hy4.1-flash,pretraining_site,not stated,https://huggingface.co/tencent/Hy4.1-flash,,2026-12-29,claude-fable-5-2
+family,hy4.1-flash,licence_text,custom,https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE,"This License is not the Apache License, Version 2.0",2026-12-29,claude-fable-5-2
+family,hy4.1-flash,licence_modified,yes,https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE,You must obtain a separate written license to use the Work or any Derivative Works from Licensor,2026-12-29,claude-fable-5-2
+family,hy4.1-flash,noncommercial,no,https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE,"no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of",2026-12-29,claude-fable-5-2
+family,hy4.1-flash,use_policy_binding,no,https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE,,2026-12-29,claude-fable-5-2
+family,hy4.1-flash,inherited_terms,no,https://huggingface.co/tencent/Hy4.1-flash,,2026-12-29,claude-fable-5-2
+family,hy4.1-flash,policy_updatable,no,https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE,,2026-12-29,claude-fable-5-2
+family,ling-3.3,init_random,not stated,https://huggingface.co/inclusionAI/Ling-3.3-flash,,2026-12-29,claude-fable-5-2
+family,ling-3.3,base_model,none,https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.3-flash_TDS-Summary.pdf,Model dependencies: NA,2026-12-29,claude-fable-5-2
+family,ling-3.3,data_downloadable,part,https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.3-flash_TDS-Summary.pdf,"The training data includes text, images and videos from Common Crawl",2026-12-29,claude-fable-5-2
+family,ling-3.3,datasets_named,no,https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.3-flash_TDS-Summary.pdf,,2026-12-29,claude-fable-5-2
+family,ling-3.3,data_shares,no,https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.3-flash_TDS-Summary.pdf,,2026-12-29,claude-fable-5-2
+family,ling-3.3,pretraining_site,not stated,https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.3-flash_TDS-Summary.pdf,,2026-12-29,claude-fable-5-2
+family,ling-3.3,licence_text,mit,https://huggingface.co/inclusionAI/Ling-3.3-flash,license: mit,2026-12-29,claude-fable-5-2
+family,ling-3.3,licence_modified,no,https://huggingface.co/inclusionAI/Ling-3.3-flash,,2026-12-29,claude-fable-5-2
+family,ling-3.3,noncommercial,no,https://huggingface.co/inclusionAI/Ling-3.3-flash,,2026-12-29,claude-fable-5-2
+family,ling-3.3,use_policy_binding,no,https://huggingface.co/inclusionAI/Ling-3.3-flash,,2026-12-29,claude-fable-5-2
+family,ling-3.3,inherited_terms,no,https://huggingface.co/inclusionAI/Ling-3.3-flash,,2026-12-29,claude-fable-5-2
+family,ling-3.3,policy_updatable,no,https://huggingface.co/inclusionAI/Ling-3.3-flash,,2026-12-29,claude-fable-5-2
+family,villanova2,data_shares,yes,https://arxiv.org/abs/2612.35911,Share 44% 10% 9% 11% 10% 11% 3% 2% 100%,2026-12-29,claude-fable-5-2
+family,villanova2,data_shares,yes,https://arxiv.org/abs/2612.35911,English makes up 77% of the conversations and each of the other four languages,2026-12-29,claude-fable-5-2
+family,k2-horizon,licence_text,apache-2.0,https://huggingface.co/IFM/K2-Horizon-375B-A23B,license: apache-2.0,2026-12-29,claude-fable-5-2
+family,mistral-5,data_downloadable,part,https://legal.mistral.ai/documents/Mistral%205%20Nano%20-%20Public%20Summary%20of%20Training%20Content.docx.pdf,The datasets used to train the model include Common Crawl.,2026-12-29,claude-fable-5-2
+family,mistral-5,datasets_named,no,https://legal.mistral.ai/documents/Mistral%205%20Nano%20-%20Public%20Summary%20of%20Training%20Content.docx.pdf,,2026-12-29,claude-fable-5-2
+family,domyn-edge,data_downloadable,nearly all,https://huggingface.co/datasets/domyn/Domyn-Edge-Pretraining-Mix-Stages,This release contains the text of 4.02 trillion of those tokens.,2026-12-29,claude-fable-5-2
+family,domyn-edge,data_downloadable,nearly all,https://huggingface.co/datasets/domyn/Domyn-Edge-SFT-Mix,It is the supervised fine-tuning mix of,2026-12-29,claude-fable-5-2
+family,domyn-edge,data_downloadable,nearly all,https://huggingface.co/datasets/domyn/Domyn-Edge-SFT-Mix,can be rebuilt from its source as described in,2026-12-29,claude-fable-5-2

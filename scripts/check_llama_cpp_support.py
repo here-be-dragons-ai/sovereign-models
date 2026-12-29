@@ -51,7 +51,10 @@ def main():
     for m in read("scorecard.csv"):
         f = facts.get(m["hf_repo"], {})
         arch = f.get("architecture", "")
-        if not arch:
+        if not arch and f.get("gated") == "false" and not f.get("model_type") and f.get("context"):
+            # A public repo without config.json whose context fetch_hf_facts.py took from params.json.
+            status, detail = "not checked", "no config.json: checkpoint in Mistral format (params.json)"
+        elif not arch:
             status, detail = "not checked", "config.json not readable (gated?)"
         elif arch not in registered:
             status, detail = "unsupported", "architecture not registered in the converter"
