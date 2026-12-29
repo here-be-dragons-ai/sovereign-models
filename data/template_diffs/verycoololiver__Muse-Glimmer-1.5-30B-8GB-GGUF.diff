@@ -1,0 +1,22 @@
+--- original/default
++++ build/default
+@@ -116,8 +116,8 @@
+             {%- set flags = namespace(t=false, f=false) -%}
+             {%- for m in members -%}
+                 {%- set d = (m.function if m.function is defined else m).defer_loading -%}
+-                {%- set flags.t = flags.t or d is not sameas false -%}
+-                {%- set flags.f = flags.f or d is sameas false -%}
++                {%- set flags.t = flags.t or (d is not defined or d != false) -%}
++                {%- set flags.f = flags.f or (d is defined and d == false) -%}
+             {%- endfor -%}
+             {%- if ns_deferred -%}
+                 {%- set ns_desc = '[deferred: use tool_search to load descriptions and schemas]' if deferred_render_mode == 'tool_name_only' else (ns_desc ~ ' ' if ns_desc else '') ~ '[deferred: use tool_search to discover functions]' -%}
+@@ -125,7 +125,7 @@
+             {%- set td.meta = td.meta ~ '\n{"name": ' ~ esc(tool.name | tojson) ~ ', "description": ' ~ esc(ns_desc | tojson) ~ (', "has_deferred_functions": true}' if ns_deferred else '}') -%}
+             {%- for m in members -%}
+                 {%- set mfn = m.function if m.function is defined else m -%}
+-                {%- set eager = flags.t and flags.f and mfn.defer_loading is defined and mfn.defer_loading is sameas false -%}
++                {%- set eager = flags.t and flags.f and mfn.defer_loading is defined and mfn.defer_loading == false -%}
+                 {%- if not ns_deferred or eager or deferred_render_mode == 'tool_name_only' -%}
+                     {%- set td.fns = td.fns ~ fn_line(tool.name ~ '.' ~ mfn.name, mfn, (not eager) if ns_deferred else (mfn.defer_loading is defined and mfn.defer_loading)) -%}
+                 {%- endif -%}

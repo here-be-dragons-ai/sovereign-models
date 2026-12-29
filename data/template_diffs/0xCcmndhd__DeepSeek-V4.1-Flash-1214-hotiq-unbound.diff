@@ -1,0 +1,28 @@
+--- original/default
++++ build/default
+@@ -25,6 +25,7 @@
+ 
+ {%- if reasoning_effort is not defined or reasoning_effort is none -%}{%- set reasoning_effort = "high" -%}{%- endif -%}
+ {%- set effort_map = {"none": 75, "minimal": 50, "low": 50, "medium": 75, "high": 75, "xhigh": 75, "max": 100} -%}
++{%- if reasoning_effort is string and reasoning_effort not in effort_map and (reasoning_effort | int) >= 1 -%}{%- set reasoning_effort = reasoning_effort | int -%}{%- endif -%}
+ {%- if reasoning_effort is string and reasoning_effort in effort_map -%}
+     {%- set budget = effort_map[reasoning_effort] -%}
+ {%- elif reasoning_effort is integer and 1 <= reasoning_effort <= 100 -%}
+@@ -44,7 +45,7 @@
+             {%- set jt.parts = jt.parts + [IMG] -%}
+         {%- endif -%}
+     {%- endfor -%}
+-    {{- jt.parts | join("\n\n") -}}
++    {%- for p in jt.parts -%}{%- if not loop.first -%}{{- "\n\n" -}}{%- endif -%}{{- p -}}{%- endfor -%}
+ {%- endmacro -%}
+ 
+ {#- Splits/validates "ns::name" against an explicit namespace and returns the qualified name. -#}
+@@ -231,7 +232,7 @@
+                 {%- set up.parts = up.parts + ["[Unsupported " ~ b.type ~ "]"] -%}
+             {%- endif -%}
+         {%- endfor -%}
+-        {{- up.parts | join("\n\n") -}}
++        {%- for p in up.parts -%}{%- if not loop.first -%}{{- "\n\n" -}}{%- endif -%}{{- p -}}{%- endfor -%}
+ 
+     {%- elif m.role == "latest_reminder" -%}
+         {{- "<｜latest_reminder｜>" ~ content -}}

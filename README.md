@@ -92,8 +92,9 @@ With `cyclonedx-python-lib[json-validation]` installed, the tests also check
    checked provider, official, academic and press sources count for the tier; `validate.py`
    checks the issuer against the URL.
 4. Answer the rubric questions: `extract.py sheet <family>` gives the worksheet; `extract.py import
-   answers.json` checks the answers, `verify_quotes.py` looks up every quote, `extract.py status`
-   shows where the rubric and the stored values agree.
+   answers.json --by <reader>` checks the answers and records who read the sources,
+   `verify_quotes.py` looks up every quote, `extract.py status` shows where the rubric and the
+   stored values agree.
 5. Run `fetch_hf_facts.py <org/repo>`, `classify_namespaces.py`, `archive_sources.py` and
    `validate.py`.
 6. Open a pull request.

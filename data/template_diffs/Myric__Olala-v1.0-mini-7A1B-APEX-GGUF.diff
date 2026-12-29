@@ -1,0 +1,26 @@
+--- original/default
++++ build/default
+@@ -48,14 +48,6 @@
+ {# Current date: {{ strftime_now("%Y-%m-%d") }} #}
+ {% if reasoning_effort is not defined %}
+     {% set reasoning_effort = "medium" %}
+-{% endif %}
+-{% set reasoning_effort = reasoning_effort|lower %}
+-{# OpenAI's "none" is accepted as an alias of "disabled", the value the model was trained on. #}
+-{% if reasoning_effort == "none" %}
+-    {% set reasoning_effort = "disabled" %}
+-{% endif %}
+-{% if reasoning_effort not in ["disabled", "low", "medium", "high"] %}
+-    {{ raise_exception("reasoning_effort must be one of disabled (or none), low, medium, high; got " ~ reasoning_effort) }}
+ {% endif %}
+ Reasoning effort: {{ reasoning_effort }}
+ 
+@@ -211,7 +203,7 @@
+     {%- endif -%}
+ {%- endfor -%}
+ {%- if add_generation_prompt -%}
+-    {%- if reasoning_effort == "disabled" -%}
++    {%- if reasoning_effort|lower in ["none", "disabled"] -%}
+         <|im_start|>assistant<|channel_start|>analysis<|content|><|channel_end|>
+     {%- else -%}
+         <|im_start|>assistant<|channel_start|>analysis<|content|>

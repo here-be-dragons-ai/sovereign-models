@@ -1,0 +1,269 @@
+--- original/default
++++ build/default
+@@ -1,3 +1,20 @@
++{#- Qwen4 Sharp chat template v1.0.0, based on Qwen's official Qwen4 template (Qwen/Qwen4-35B-A3B
++    tokenizer-compat/chat_template.jinja @ 419177ea, CRLF -> LF). Changes, each switchable or input-gated:
++    - terse: Sharp v22.5.0's terse block (verbatim) appended to the LAST LEADING system/developer message, or sent as its
++      own system turn when the client sends none. kwarg terse (default true).
++    - effort: reasoning_effort is case-insensitive and accepts aliases (none/disabled -> off, minimal -> low,
++      medium -> high = Qwen's default, max/maximum/extreme -> xhigh); unknown values still raise. No conflict errors:
++      enable_thinking=false wins (always deliberate), enable_thinking=true yields to an explicit reasoning_effort
++      (runtimes inject true by default). Tool-result ordering no longer needs sort(attribute=) (portability).
++    - tool calls: arguments given as a JSON string (the OpenAI wire format) render as that JSON instead of raising.
++    - history: an assistant content string carrying <think>...</think> is split into reasoning + answer, not doubled.
++    - escape_special_tokens (default true): control-token strings inside message DATA (text, reasoning, tool
++      arguments, tool schemas) get a zero-width space after '<', so flat-string runtimes (llama.cpp, LM Studio) cannot
++      parse them as control tokens -- restoring the official encoder's allow_special=false guarantee.
++    - suppress_tool_instructions (default auto): skip the template's tool block when the runtime already injected its
++      own protocol ([TOOL_REQUEST], LM Studio's MLX backend), so the model never sees two contradictory protocols.
++    With terse=false and escape_special_tokens=false, every input the official template accepts renders identically
++    except assistant content strings that contain </think>. -#}
+ {#- Qwen4 Jinja chat template for compatibility only. Deliberate omissions:
+     - tool-result ordering is limited to text-only runs with explicit tool_call_id.
+       Media runs keep input order: HF collects media before rendering this template.
+@@ -12,15 +29,27 @@
+     - the generation blocks (return_assistant_tokens_mask) cover a whole assistant
+       body; the encoder additionally masks out media placeholders inside it.
+ -#}
++{%- set escape_special_tokens = true if escape_special_tokens is not defined or escape_special_tokens is none else escape_special_tokens -%}
++{%- if escape_special_tokens is not boolean -%}
++    {{- raise_exception('Unexpected escape_special_tokens ' ~ escape_special_tokens ~ '. Expected true, false or none.') -}}
++{%- endif -%}
++{#- esc: a zero-width space (U+200B) after '<' turns <|...|>, <think>, <tool_call> and friends into plain text -#}
++{%- macro esc(text) -%}
++    {%- if escape_special_tokens and text is string -%}
++        {{- text | replace('<|', '<​|') | replace('<think>', '<​think>') | replace('</think>', '<​/think>') | replace('<tool_call>', '<​tool_call>') | replace('</tool_call>', '<​/tool_call>') | replace('<tool_response>', '<​tool_response>') | replace('</tool_response>', '<​/tool_response>') -}}
++    {%- else -%}
++        {{- text -}}
++    {%- endif -%}
++{%- endmacro -%}
+ {%- macro render_content(content) -%}
+     {%- if content is string -%}
+-        {{- content -}}
++        {{- esc(content) -}}
+     {%- elif content is iterable and content is not mapping -%}
+         {%- for item in content -%}
+             {%- if item is string -%}
+-                {{- item -}}
++                {{- esc(item) -}}
+             {%- elif item.get('type') == 'text' -%}
+-                {{- item.get('text', '') | default('', true) -}}
++                {{- esc(item.get('text', '') | default('', true)) -}}
+             {%- elif item.get('type') in ('image', 'image_url') -%}
+                 {{- '<|vision_start|><|image_pad|><|vision_end|>' -}}
+             {%- elif item.get('type') in ('video', 'video_url') -%}
+@@ -37,13 +66,13 @@
+ {%- endmacro -%}
+ {%- macro render_reasoning(reasoning) -%}
+     {%- if reasoning is string -%}
+-        {{- reasoning -}}
++        {{- esc(reasoning) -}}
+     {%- elif reasoning is iterable and reasoning is not mapping -%}
+         {%- for item in reasoning -%}
+             {%- if item is string -%}
+-                {{- item -}}
++                {{- esc(item) -}}
+             {%- elif item.get('type') in (none, 'text') -%}
+-                {{- item.get('text', '') | default('', true) -}}
++                {{- esc(item.get('text', '') | default('', true)) -}}
+             {%- else -%}
+                 {{- item | tojson -}}
+             {%- endif -%}
+@@ -58,11 +87,11 @@
+         {%- if tool is not mapping -%}
+             {{- raise_exception('Unexpected tool spec ' ~ tool ~ '. Expected a function schema dict.') -}}
+         {%- elif tool.get('type') == 'function' and 'function' in tool -%}
+-            {{- tool | tojson -}}
++            {{- esc(tool | tojson) -}}
+         {%- elif 'function' in tool -%}
+-            {{- ({'type': 'function', 'function': tool['function']}) | tojson -}}
+-        {%- else -%}
+-            {{- ({'type': 'function', 'function': tool}) | tojson -}}
++            {{- esc(({'type': 'function', 'function': tool['function']}) | tojson) -}}
++        {%- else -%}
++            {{- esc(({'type': 'function', 'function': tool}) | tojson) -}}
+         {%- endif -%}
+         {{- '\n' -}}
+     {%- endfor -%}
+@@ -78,15 +107,21 @@
+             {%- set name = tool_call.get('name', '') -%}
+             {%- set arguments = tool_call.get('arguments') -%}
+         {%- endif -%}
+-        {{- '<tool_call>\n<function=' ~ name ~ '>\n' -}}
++        {{- '<tool_call>\n<function=' ~ esc(name) ~ '>\n' -}}
+         {%- if arguments is mapping -%}
+             {%- for arg_name, arg_value in arguments | items -%}
+-                {{- '<parameter=' ~ (arg_name if arg_name is string else arg_name | tojson) ~ '>\n' -}}
+-                {{- arg_value if arg_value is string else arg_value | tojson -}}
++                {{- '<parameter=' ~ esc(arg_name if arg_name is string else arg_name | tojson) ~ '>\n' -}}
++                {{- esc(arg_value if arg_value is string else arg_value | tojson) -}}
+                 {{- '\n</parameter>\n' -}}
+             {%- endfor -%}
+-        {%- elif arguments is not none and (arguments is not string or (arguments | trim) != '')  -%}
+-            {{- raise_exception('Unexpected argument types. Expected dict.') -}}
++        {%- elif arguments is string -%}
++            {#- OpenAI wire format: arguments is a JSON string. Jinja cannot parse it into <parameter> blocks, so the
++                JSON is kept verbatim instead of failing the whole request ('{}' and '' mean no arguments). -#}
++            {%- if (arguments | trim) not in ('', '{}') -%}
++                {{- esc(arguments | trim) ~ '\n' -}}
++            {%- endif -%}
++        {%- elif arguments is not none -%}
++            {{- raise_exception('Unexpected argument types. Expected dict or JSON string.') -}}
+         {%- endif -%}
+         {{- '</function>\n</tool_call>' -}}
+     {%- endfor -%}
+@@ -96,29 +131,49 @@
+     {{- raise_exception('Unexpected enable_thinking ' ~ enable_thinking ~ '. Expected true, false or none.') -}}
+ {%- endif -%}
+ {%- set reasoning_effort = reasoning_effort | default(none) -%}
+-{%- if reasoning_effort is not none and reasoning_effort not in ('xhigh', 'high', 'low', 'off') -%}
+-    {{- raise_exception('Unexpected reasoning effort ' ~ reasoning_effort ~ '. Supported efforts are xhigh, high, low and off.') -}}
+-{%- endif -%}
+-{%- if enable_thinking is none -%}
+-    {%- set effort = reasoning_effort if reasoning_effort is not none else 'high' -%}
+-{%- elif enable_thinking -%}
+-    {%- if reasoning_effort == 'off' -%}
+-        {{- raise_exception('Conflicting thinking settings: enable_thinking=true with reasoning_effort=off.') -}}
+-    {%- endif -%}
+-    {%- set effort = reasoning_effort if reasoning_effort is not none else 'high' -%}
++{%- if reasoning_effort is not none -%}
++    {%- set requested_effort = reasoning_effort | string | lower | trim -%}
++    {%- if requested_effort in ('none', 'disabled') -%}
++        {%- set reasoning_effort = 'off' -%}
++    {%- elif requested_effort == 'minimal' -%}
++        {%- set reasoning_effort = 'low' -%}
++    {%- elif requested_effort == 'medium' -%}
++        {%- set reasoning_effort = 'high' -%}
++    {%- elif requested_effort in ('max', 'maximum', 'extreme') -%}
++        {%- set reasoning_effort = 'xhigh' -%}
++    {%- else -%}
++        {%- set reasoning_effort = requested_effort -%}
++    {%- endif -%}
++    {%- if reasoning_effort not in ('xhigh', 'high', 'low', 'off') -%}
++        {{- raise_exception('Unexpected reasoning effort ' ~ requested_effort ~ '. Supported efforts are xhigh, high, low and off (aliases: none, minimal, medium, max).') -}}
++    {%- endif -%}
++{%- endif -%}
++{#- No conflict errors. enable_thinking=false is always deliberate and wins (LM Studio's chat-naming call sends it
++    with a default effort); enable_thinking=true is what runtimes such as llama.cpp pass by default, so it yields to an
++    explicit reasoning_effort (official raised on {"reasoning_effort": "off"} there: llama.cpp #33743). -#}
++{%- if enable_thinking is not none and not enable_thinking -%}
++    {%- set effort = 'off' -%}
++{%- elif reasoning_effort is not none -%}
++    {%- set effort = reasoning_effort -%}
+ {%- else -%}
+-    {%- if reasoning_effort is not none and reasoning_effort != 'off' -%}
+-        {{- raise_exception('Conflicting thinking settings: enable_thinking=false with reasoning_effort=' ~ reasoning_effort ~ '.') -}}
+-    {%- endif -%}
+-    {%- set effort = 'off' -%}
++    {%- set effort = 'high' -%}
+ {%- endif -%}
+ {%- set preserve_thinking = preserve_thinking | default(true) -%}
+ {%- if preserve_thinking is not none and preserve_thinking is not boolean -%}
+     {{- raise_exception('Unexpected preserve_thinking ' ~ preserve_thinking ~ '. Expected true, false or none.') -}}
+ {%- endif -%}
+ {%- set preserve_thinking = true if preserve_thinking is none else preserve_thinking -%}
++{#- LM Studio's MLX backend has no native tool parser and injects its own [TOOL_REQUEST] protocol into the system
++    turn; emitting ours too gives the model two contradictory protocols. Detect it and stand down. -#}
++{%- set tool_ns = namespace(runtime_protocol=false) -%}
++{%- for message in messages -%}
++    {%- if message.get('role') in ('system', 'developer') and message.get('content') is string and '[TOOL_REQUEST]' in message.get('content') -%}
++        {%- set tool_ns.runtime_protocol = true -%}
++    {%- endif -%}
++{%- endfor -%}
++{%- set suppress_tools = suppress_tool_instructions if suppress_tool_instructions is defined and suppress_tool_instructions is not none else tool_ns.runtime_protocol -%}
+ {{- '<|im_start|>system\n' + 'Reasoning effort is set to ' + effort + '.' -}}
+-{%- if tools -%}
++{%- if tools and not suppress_tools -%}
+     {{- '\n\n' -}}
+     {{- render_tools(tools) -}}
+ {%- endif -%}
+@@ -127,12 +182,20 @@
+ {%- set order = namespace(messages=[], call_ids=[], pending=[], unresolved=false) -%}
+ {%- for message in messages + [none] -%}
+     {%- if message is none or message.get('role') != 'tool' -%}
++        {#- stable order by call position without sort(attribute=...), which some engines lack (Kapitsa #1497) -#}
+         {%- if not order.unresolved -%}
+-            {%- set order.pending = order.pending | sort(attribute='position') -%}
+-        {%- endif -%}
+-        {%- for item in order.pending -%}
+-            {%- set order.messages = order.messages + [item.message] -%}
+-        {%- endfor -%}
++            {%- for position in range(order.call_ids | length) -%}
++                {%- for item in order.pending -%}
++                    {%- if item.position == position -%}
++                        {%- set order.messages = order.messages + [item.message] -%}
++                    {%- endif -%}
++                {%- endfor -%}
++            {%- endfor -%}
++        {%- else -%}
++            {%- for item in order.pending -%}
++                {%- set order.messages = order.messages + [item.message] -%}
++            {%- endfor -%}
++        {%- endif -%}
+         {%- set order.pending = [] -%}
+         {%- set order.unresolved = false -%}
+         {%- if message is not none -%}
+@@ -172,6 +235,28 @@
+     {%- endif -%}
+ {%- endfor -%}
+ {%- set messages = order.messages -%}
++{#- Sharp terse block: appended to the last leading system/developer message (Sharp v22.5.0 placement) -#}
++{%- set terse = true if terse is not defined or terse is none else terse -%}
++{%- if terse is not boolean -%}
++    {{- raise_exception('Unexpected terse ' ~ terse ~ '. Expected true, false or none.') -}}
++{%- endif -%}
++{%- if effort == 'off' -%}
++    {%- set terse_text = 'Answer directly and concisely. Give the answer with only what it needs to be correct and usable.' -%}
++{%- else -%}
++    {%- set terse_text = 'Answer directly, after thinking. Lead with the answer, then only what it needs to be correct and usable.' -%}
++{%- endif -%}
++{%- set terse_text = terse_text + '\n' + "Never: open with preamble or pleasantries; restate the question; add filler transitions; hedge with niceties; or repeat a point you've already made.\nAlways: keep essential steps, caveats, uncertainties, and specifics — never drop correctness or a needed warning for brevity. Keep the final answer lean. Use the least structure that conveys it (plain prose when short; lists or code only when they earn their place). If genuinely uncertain, say so and explain why — never omit uncertainty for the sake of brevity.\nIf a user request is genuinely ambiguous, ask a sharp question, don't guess." -%}
++{%- set tns = namespace(last_sys=-1, head=true) -%}
++{%- for message in messages -%}
++    {%- if tns.head and message.get('role') in ('system', 'developer') -%}
++        {%- set tns.last_sys = loop.index0 -%}
++    {%- else -%}
++        {%- set tns.head = false -%}
++    {%- endif -%}
++{%- endfor -%}
++{%- if terse and tns.last_sys < 0 -%}
++    {{- '<|im_start|>system\n' + terse_text + '<|im_end|>\n' -}}
++{%- endif -%}
+ {#- with preserve_thinking=false, reasoning survives only on and after the last user turn -#}
+ {%- set ns = namespace(last_user=-1) -%}
+ {%- if not preserve_thinking -%}
+@@ -183,19 +268,28 @@
+ {%- endif -%}
+ {%- for message in messages -%}
+     {%- set role = 'system' if message.get('role') == 'developer' else message.get('role') -%}
+-    {%- if role in ('system', 'user') -%}
++    {%- if role == 'system' and terse and loop.index0 == tns.last_sys -%}
++        {{- '<|im_start|>system\n' + (render_content(message.get('content')) | trim) + '\n\n' + terse_text + '<|im_end|>\n' -}}
++    {%- elif role in ('system', 'user') -%}
+         {{- '<|im_start|>' + role + '\n' + render_content(message.get('content')) + '<|im_end|>\n' -}}
+     {%- elif role == 'assistant' -%}
++        {%- set raw_content = message.get('content') -%}
++        {%- set inline_reasoning = '' -%}
++        {#- Clients without a reasoning field send the trace inline as <think>...</think>answer: split it out -#}
++        {%- if raw_content is string and '</think>' in raw_content -%}
++            {%- set inline_reasoning = raw_content.split('</think>')[0].split('<think>')[-1] | trim -%}
++            {%- set raw_content = raw_content.split('</think>')[-1] -%}
++        {%- endif -%}
+         {%- if not preserve_thinking and loop.index0 < ns.last_user -%}
+             {%- set reasoning = '' -%}
+-        {%- elif 'reasoning_content' in message -%}
++        {%- elif 'reasoning_content' in message and message['reasoning_content'] -%}
+             {%- set reasoning = render_reasoning(message['reasoning_content']) | trim -%}
+-        {%- elif 'reasoning' in message -%}
++        {%- elif 'reasoning' in message and message['reasoning'] -%}
+             {%- set reasoning = render_reasoning(message['reasoning']) | trim -%}
+         {%- else -%}
+-            {%- set reasoning = '' -%}
+-        {%- endif -%}
+-        {%- set content = render_content(message.get('content')) | trim -%}
++            {%- set reasoning = esc(inline_reasoning) -%}
++        {%- endif -%}
++        {%- set content = render_content(raw_content) | trim -%}
+         {{- '<|im_start|>assistant\n<think>' -}}
+         {#- Keep prefilled tags outside the assistant loss mask. -#}
+         {%- if effort == 'off' and not reasoning -%}

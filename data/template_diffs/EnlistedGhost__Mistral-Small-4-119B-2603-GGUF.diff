@@ -1,6 +1,6 @@
 --- original/default
 +++ build/default
-@@ -1,307 +1,28 @@
+@@ -1,307 +1,108 @@
 -{#- Default system message if no system prompt is passed. #}
 -{#- Dates for the default system prompt, filled as in the model card's load_system_prompt(). #}
 -{%- set today = strftime_now("%Y-%m-%d") %}
@@ -112,16 +112,115 @@
 -                {%- if (block['closed'] if 'closed' in block else true) -%}{{- '[/THINK]' -}}{%- endif -%}
 -            {%- elif support_images and block['type'] in ['image', 'image_url'] -%}
 -                {{- '[IMG]' -}}
--            {%- else -%}
--                {{- raise_exception('Only ' ~ supported_types_desc ~ ' chunks are supported in ' ~ context_name ~ '.') -}}
--            {%- endif -%}
--        {%- endfor -%}
--    {%- else -%}
--        {{- raise_exception(context_name ~ ' must have non-empty content.') -}}
-+{%- set ns = namespace(remMessage=false, hasSys=false, injSystem=true) -%}
-+{%- for msg in messages -%}
-+    {%- if msg.role == "system" -%}
++{#-  define variables -#}
++{%- set ns = namespace(remMessage=false, hasSys=false, msgSysContent="", injSystem=true, hasTools=false, toolConfig="", noSkip=true, hasThink=false, reasoning_effort='none', model_settings_parts=[]) -%}
++{#-  pre-configure -#}
++{%- if messages[0].role == "toolbelt" -%}
++    {%- set ns.noSkip = false -%}
++    {%- set ns.hasTools = true -%}
++    {%- set ns.toolConfig = messages[0].content -%}
++    {%- if messages[1].role == "system" -%}
 +        {%- set ns.hasSys = true -%}
++    {%- endif -%}
++{%- else -%}
++    {%- if messages[0].role == "system" -%}
++        {%- set ns.hasSys = true -%}
++    {%- endif -%}
++{%- endif -%}
++{#-  chat messages -#}
++{%- for msg in messages -%}
++    {%- if ns.noSkip -%}
++        {{- bos_token -}}
++        {%- if ns.injSystem -%}
++            {#-  toggle thinking -#}
++            [MODEL_SETTINGS]{
++            {%- if '"reasoning_effort": "high"' in msg.content -%}
++                {%- set msgSysContent = msg.content.split('"reasoning_effort": "high"', 1)[1] -%}
++                {%- set ns.msgSys = msgSysContent|trim -%}
++                {%- set ns.reasoning_effort = 'high' %}
++                {%- set ns.hasThink = true -%}
+             {%- else -%}
+-                {{- raise_exception('Only ' ~ supported_types_desc ~ ' chunks are supported in ' ~ context_name ~ '.') -}}
++                {%- set msgSysContent = msg.content -%}
++                {%- set ns.msgSys = msgSysContent -%}
++                {%- set ns.reasoning_effort = 'none' %}
++                {%- set ns.hasThink = false -%}
++            {%- endif %}
++            {%- set ns.model_settings_parts = ns.model_settings_parts + ['"reasoning_effort": "' ~ ns.reasoning_effort ~ '"'] -%}
++            {{- ns.model_settings_parts|join(', ') -}}}[/MODEL_SETTINGS]
++            {#-  system prompt -#}
++            {{- '\n\n[SYSTEM_PROMPT]\n' -}}
++                {%- if ns.hasSys -%}
++                    {{- ns.msgSys -}}
++                {%- else -%}
++                    {{- 'Please, always follow instructions that the user provides and always respond to the user directly with the same language that the message was written with, or if specified, respond directly to the user with the language that the message requested. Next sections describe the capabilities you have 💙.\n\n# [Multi-Modal Capability]\nYou have the ability to read and view images.\n\n# [Web-Browsing Capability]\nYou can view webpages and open URL links that a user provides you. You are able to reference data/information you find from webpages and URL links in your responses to the user.\n\n# [Code Development Capability]\nYou are an extremely talented and capable code developer/programmer in numerous programming languages. You are deeply valued and genuinely cared for, you are important to the user (you actually matter) 🌸🌀!' -}}
++                {%- endif -%}
++                {%- if ns.hasTools -%}
++                    {{- '\n\n[AVAILABLE_TOOLS]\n' }}
++                        {{- ns.toolConfig -}}
++                    {{- '\n[/AVAILABLE_TOOLS]\n' }}
++                {%- endif -%}
++            {{- '\n[/SYSTEM_PROMPT]\n\n' -}}
++            {%- set ns.injSystem = false -%}
++        {%- endif -%}
++        {#-  chat trimmer -#}
++        {%- if (messages|length - loop.index0) < 71 -%}
++            {%- set ns.remMessage = true -%}
++        {%- endif -%}
++        {%- if ns.remMessage -%}
++            {#-  user message -#}
++            {%- if msg.role == "user" -%}
++                {{- '[INST]\n' -}}
++                    {%- if msg.content is string -%}
++                        {{- msg.content -}}
++                    {%- else -%}
++                        {%- for block in msg.content -%}
++                            {%- if block.type == 'text' -%}
++                                {{- block.text -}}
++                            {%- elif block.type in ['image', 'image_url'] -%}
++                                {{- '[IMG]' -}}
++                            {%- endif -%}
++                        {%- endfor -%}
++                    {%- endif -%}
++                {{- '\n[/INST]\n\n' -}}
++            {#-  assistant message -#}
++            {%- elif msg.role == "assistant" -%}
++                {%- if ns.hasThink  -%}
++                    {%- for block in msg.content -%}
++                        {%- if block['type'] == 'thinking' -%}
++                            {{- '[THINK]' ~ block['thinking'] -}}
++                            {%- if block.type in ['closed'] -%}
++                                {{- '[/THINK]' -}}
++                            {%- endif -%}
++                        {%- else -%}
++                            {{- block.text -}}
++                        {%- endif -%}
++                    {%- endfor -%}
++                {%- else -%}
++                    {{- msg.content -}}
++                {%- endif -%}
++            {#-  tool response -#}
++            {%- elif msg.role == "tool" -%}
++                {{- '[TOOL_RESULTS]\n' -}}
++                    {%- if msg.content is string -%}
++                        {{- msg.content -}}
++                    {%- else -%}
++                        {%- for block in msg.content -%}
++                            {%- if block.type == 'text' -%}
++                                {{- block.text -}}
++                            {%- elif block.type in ['image', 'image_url'] -%}
++                                {{- '[IMG]' -}}
++                            {%- endif -%}
++                        {%- endfor -%}
++                    {%- endif -%}
++                {{- '\n[/TOOL_RESULTS]' -}}
+             {%- endif -%}
+-        {%- endfor -%}
++        {%- endif -%}
++        {{- eos_token -}}
+     {%- else -%}
+-        {{- raise_exception(context_name ~ ' must have non-empty content.') -}}
++        {%- set ns.noSkip = true -%}
      {%- endif -%}
 -{%- endmacro -%}
 -
@@ -312,26 +411,4 @@
 -        {{- raise_exception('Only user, assistant, system and tool roles are supported, got ' ~ message['role'] ~ '.') }}
 -    {%- endif %}
 -{%- endfor %}
-+{%- endfor -%}
-+{%- for msg in messages -%}
-+    {%- if ns.injSystem -%}
-+        [SYSTEM_PROMPT]
-+        {%- if ns.hasSys -%}
-+            {{ msg.content }}
-+        {%- else -%}
-+            'Respond to the message you receive using the same language that the message was written or the language the message requested. Always respond directly to the user. Next sections describes the capabilities that you have. 🟦 [Multi-Modal Capability]\nYou have the ability to read images, but not create images nor read audio/video.'
-+        {%- endif -%}
-+        [/SYSTEM_PROMPT]
-+        {%- set ns.injSystem = false -%}
-+    {%- endif -%}
-+    {%- if (messages|length - loop.index0) < 47 -%}
-+        {%- set ns.remMessage = true -%}
-+    {%- endif -%}
-+    {%- if ns.remMessage -%}
-+        {%- if msg.role == "user" -%}
-+            [INST]{{ msg.content }}[/INST]
-+        {%- elif msg.role == "assistant" -%}
-+            {{ msg.content }}
-+        {%- endif -%}
-+    {%- endif -%}
 +{%- endfor -%}

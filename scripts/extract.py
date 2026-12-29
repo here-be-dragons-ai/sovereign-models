@@ -13,7 +13,7 @@ where the rubric needs one) and replaces the subject's earlier answers to the
 same questions in data/evidence.csv. Run verify_quotes.py afterwards.
 
     python scripts/extract.py sheet <family-id> [...]   # worksheet (Markdown) to stdout
-    python scripts/extract.py import answers.json [--by NAME]
+    python scripts/extract.py import answers.json --by NAME   # NAME: who read the sources
     python scripts/extract.py status [<family-id> ...]   # derived vs curated values
 """
 
@@ -121,7 +121,7 @@ def main():
     p.add_argument("families", nargs="+")
     p = sub.add_parser("import")
     p.add_argument("file")
-    p.add_argument("--by", default="unknown", help="who answered: a person's handle or a model id")
+    p.add_argument("--by", required=True, help="who answered: a person's handle or a model id")
     p = sub.add_parser("status")
     p.add_argument("families", nargs="*")
     args = ap.parse_args()

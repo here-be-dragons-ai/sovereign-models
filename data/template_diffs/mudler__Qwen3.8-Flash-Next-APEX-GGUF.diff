@@ -1,8 +1,0 @@
-# The chat template of mudler/Qwen3.8-Flash-Next-APEX-GGUF differs from the original's (Qwen/Qwen3.8-Flash-Next).
-# Not reproduced here: the original is under a licence of class 'custom', and the
-# dataset (CC BY 4.0) does not copy its files. Compare them on the Hub:
-#   https://huggingface.co/Qwen/Qwen3.8-Flash-Next/tree/main
-#   https://huggingface.co/mudler/Qwen3.8-Flash-Next-APEX-GGUF/tree/main
-# Template digests (sha256 over the named templates, first 16 hex digits):
-#   original 652243ff134c1e1c
-#   build    349dd875ac1d804b

@@ -392,3 +392,38 @@ date,model,field,old,new,reason
 2026-12-23,relic-y2k-20b-chat,model,,listed,"New: Relic-Y2K-20B-Chat by General Reasoning, London (released 2026-12-17), trained from scratch on text written before 2000; tier B because the data is described by category only and the training site is not stated"
 2026-12-23,velvet2-12b-a2.7b,model,,listed,"New: Velvet2 12B-A2.7B by Almawave (released 2026-12-22), a MoE trained from scratch on Leonardo covering all 24 EU languages; tier B like Velvet2 3B because no datasets are named"
 2026-12-25,neutrino-2,model,,listed,"New: Neutrino-2 by Fermion Research (US, released 2026-12-23), Inkling 2 Mini compressed to 4.84 GB in its own format under the Fermion Community License 1.1; comparison model"
+2026-12-29,apertus-1.5-70b,llama_cpp,fork only,supported,llama.cpp v1.2.0 registers the architecture in its converter; the earlier check was against v1.1.0
+2026-12-29,apertus-1.5-8b,llama_cpp,fork only,supported,llama.cpp v1.2.0 registers the architecture in its converter; the earlier check was against v1.1.0
+2026-12-29,avalon-m1-mini,model,,listed,"New: Avalon-M1-Mini by General Reasoning, London (repo created 2026-11-25), NVIDIA's Nemotron 3 Super 120B-A12B Base post-trained to work as an organisation of agents; tier C because it is a fine-tune of a non-European base model whose licence also binds derivatives"
+2026-12-29,bienenelfe-mini,control,merger-pending-non-europe,acquired-non-europe,Aleph Alpha's business combination with Cohere (Canada) was completed on 2026-12-23 (Aleph Alpha's announcement); the tier stays B
+2026-12-29,bienenelfe-mini,majority_owner,"Cohere (CA), merger pending",Cohere (CA),Aleph Alpha's business combination with Cohere (Canada) was completed on 2026-12-23 (Aleph Alpha's announcement); the tier stays B
+2026-12-29,bienenelfe-mini,flags,merger pending non-Europe,acquired non-Europe,Aleph Alpha's business combination with Cohere (Canada) was completed on 2026-12-23 (Aleph Alpha's announcement); the tier stays B
+2026-12-29,deepseek-v4.1-flash,template_check,not checked,differs,Full template check of 2026-12-29: two community builds found since the last check render differently from the original
+2026-12-29,domyn-edge-sft,data,documented,open,"Review 2026-12-29: the second release bundle (November 2026) publishes the mixes of pre-training stages 2 to 6 and the SFT mix; 10.97T of 12.74T pre-training tokens are released as text, the rest as record identifiers"
+2026-12-29,ergo,llama_cpp,fork only,supported,llama.cpp v1.2.0 registers the architecture in its converter; the earlier check was against v1.1.0
+2026-12-29,flung-8b,llama_cpp,unsupported,fork only,A community GGUF build exists; the architecture is still not registered in the upstream converter
+2026-12-29,glm-5.3-flash,template_check,differs,not checked,The one build that rendered differently is no longer on the Hub; four builds cannot be checked
+2026-12-29,glm-5.4,llama_cpp,unsupported,fork only,Community GGUF builds exist; the architecture is still not registered in the upstream converter
+2026-12-29,glm-5.4,template_check,,not checked,"First community builds: six carry the original template, one has no chat template in the file"
+2026-12-29,granite-4.2-30b,template_check,not checked,differs,"A community build found since the last check (DevQuasar, RKNN) renders differently from the original"
+2026-12-29,granite-4.2-8b,template_check,not checked,differs,"A community build found since the last check (DevQuasar, RKNN) renders differently from the original"
+2026-12-29,hy4-flash,model,listed,,Replaced by Hy4.1 flash (one or two current flagships per provider)
+2026-12-29,hy4.1-flash,model,,listed,"New comparison model: Hy4.1 flash (Tencent, repo created 2026-12-22), successor to Hy4 flash with the same architecture and the same licence file"
+2026-12-29,kolibri-1,control,merger-pending-non-europe,acquired-non-europe,Aleph Alpha's business combination with Cohere (Canada) was completed on 2026-12-23 (Aleph Alpha's announcement); the tier stays B
+2026-12-29,kolibri-1,majority_owner,"Cohere (CA), merger pending",Cohere (CA),Aleph Alpha's business combination with Cohere (Canada) was completed on 2026-12-23 (Aleph Alpha's announcement); the tier stays B
+2026-12-29,kolibri-1,flags,merger pending non-Europe; our own work involved,acquired non-Europe; our own work involved,Aleph Alpha's business combination with Cohere (Canada) was completed on 2026-12-23 (Aleph Alpha's announcement); the tier stays B
+2026-12-29,kolibri-1.1,control,merger-pending-non-europe,acquired-non-europe,Aleph Alpha's business combination with Cohere (Canada) was completed on 2026-12-23 (Aleph Alpha's announcement); the tier stays B
+2026-12-29,kolibri-1.1,majority_owner,"Cohere (CA), merger pending",Cohere (CA),Aleph Alpha's business combination with Cohere (Canada) was completed on 2026-12-23 (Aleph Alpha's announcement); the tier stays B
+2026-12-29,kolibri-1.1,flags,merger pending non-Europe,acquired non-Europe,Aleph Alpha's business combination with Cohere (Canada) was completed on 2026-12-23 (Aleph Alpha's announcement); the tier stays B
+2026-12-29,ling-3.2-flash,model,listed,,Replaced by Ling-3.3-flash (one or two current flagships per provider)
+2026-12-29,ling-3.3-flash,model,,listed,"New comparison model: Ling-3.3-flash (Ant Group, on the EU market since 2026-12-25 according to its AI Act summary), successor to Ling-3.2-flash"
+2026-12-29,luciole-23b-thinking,template_check,equivalent,identical,The official GGUF build now carries the same template source as the original
+2026-12-29,mistral-5-flash,ai_act_summary,no,yes,Review 2026-12-29: public summary of training content for Mistral 5 Flash (v.1 of 2026-12-17) found at legal.mistral.ai
+2026-12-29,mistral-5-flash,template_check,,not checked,First template check for this model: the original is in Mistral's own format and publishes no chat template to compare against
+2026-12-29,mistral-5-nano,ai_act_summary,no,yes,Review 2026-12-29: public summary of training content for Mistral 5 Nano (v.1 of 2026-12-17) found at legal.mistral.ai
+2026-12-29,neutrino-2,template_check,identical,not checked,"Community builds found since the last check: four render like the original, one repo holds no GGUF file"
+2026-12-29,qwen4-35b-a3b,template_check,differs,needs review,"A community build found since the last check (DavidAU) puts a long block of instructions with URLs into the template; flagged, not yet reviewed"
+2026-12-29,villanova2-15b-a3b,context,,131072,"The repo is no longer gated (checked 2026-12-29), so its config and chat template can be read"
+2026-12-29,villanova2-15b-a3b,mlx_vlm,not checked,loads,"The repo is no longer gated (checked 2026-12-29), so its config and chat template can be read"
+2026-12-29,villanova2-15b-a3b,template_check,not checked,identical,"The repo is no longer gated (checked 2026-12-29), so its config and chat template can be read"
+2026-12-29,xing4.1-preview,template_check,,not checked,"First community builds: one carries the original template, two have no chat template in the file"
