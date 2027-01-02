@@ -280,3 +280,21 @@ avalon-m1,judge,GLM-5.2,foreign,grader in RL for the tasks that use rubrics
 ling-3.3,posttraining,Ling 3.0 series models,own,"synthetic data (instruction following, reasoning, coding, writing, knowledge); stage not specified in AI Act summary"
 mistral-5,posttraining,Internal Mistral models,own,synthetic training data (AI Act summary 2.5; stage not stated)
 mistral-5,posttraining,Unnamed third-party models,unknown,synthetic datasets from third-party providers (AI Act summary 2.5)
+bocian,posttraining,Bielik,european,used in preparing training examples; version and role not stated
+bocian,posttraining,PLLuM,european,used in preparing training examples; version and role not stated
+synaps-pl,posttraining,Qwen3.8-27B,foreign,wrote answers to the synthetic business and language tasks and to the tasks built on FineWeb-2; wrote the synthetic reviews with sentiment labels
+synaps-pl,posttraining,Qwen3.5-9B,foreign,the base model itself wrote answers to the synthetic business and language tasks and to the tasks built on FineWeb-2
+synaps-pl,posttraining,Bielik 11B v3.2,european,"wrote answers to the tasks built on FineWeb-2 (questions on a text, translation, sentiment, named entities, summaries), together with the two Qwen models"
+skorec,pretraining,Unnamed machine translation system,unknown,machine-translated Wikipedia in the continued pre-training corpus (translator not named)
+skorec,posttraining,Qwen4-35B-A3B-Slovenian,own,"translating NVIDIA's Nemotron post-training data (maths, STEM, chat) into Slovenian for instruction tuning; the provider's earlier adaptation of Qwen4-35B-A3B"
+skorec,posttraining,DeepSeek-R1-0528,foreign,wrote the solutions and reasoning traces of the Nemotron math and STEM data that were translated (via NVIDIA's Nemotron-Post-Training-Dataset v1 and v2)
+skorec,posttraining,Qwen3-235B-A22B and Qwen3-30B-A3B,foreign,wrote the responses of the Nemotron v2 chat sample that was translated
+sherryomni-1,posttraining,Piper,unknown,"synthetic speech for the 1,280 English questions of the projector distillation (voices US Bryce, British Alan, US Lessac, US LJSpeech)"
+sherryomni-1,posttraining,SherryOmni language backbone (self-distillation),own,text teacher for the speech path: the frozen backbone's next-token distributions for a written question are the target for the same question as speech (projector only)
+sherryomni-1,posttraining,Unnamed speech synthesis voices,unknown,spoken versions of the synthetic dialogue and function-request examples in the later adaptation stages (speech synthesis not named)
+ark-1,judge,Claude Opus 5.5,foreign,"calibrated judge on a seeded audit sample of the third-stage training set (1,000 final answers, 500 tool-call targets); two defect patterns it found led to the removal of 4,148 examples"
+ark-1,judge,Claude Sonnet 5.5,foreign,second judge re-reading 200 sampled examples of the same set
+phos-m3,pretraining,Unnamed model (synthetic Greek QA set),unknown,a synthetic Greek QA set with reasoning traces in the continued pre-training data; the card does not name the generating model
+phos-m3,posttraining,Unnamed task-specific teacher models,unknown,multi-teacher on-policy distillation into the policy during the RL stage; the card does not name the teacher models
+phos-m3,judge,Qwen3.6-35B,foreign,judge model named in the run note of the published NeMo RL config (qwen3.6-35b-total-judge-fp8-block)
+arcee-neo,pretraining,Unnamed model (synthetic pre-training data),unknown,"rewrites of web and STEM documents in several styles, built from a 'claim ledger' of the source, and code tasks grounded in repositories (documentation, tutorials, question-and-answer sets, unit tests) in the pre-training mix; the generating model, which is not named, also checks its own output for faithfulness"

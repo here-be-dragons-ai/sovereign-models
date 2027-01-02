@@ -4,11 +4,12 @@
 """
 
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
-from scorecard import Data  # noqa: E402
+from scorecard import Data, _read  # noqa: E402
 
 
 def source(**kw):
@@ -155,6 +156,19 @@ class TestData(unittest.TestCase):
         self.assertEqual(kinds["here-be-dragons-ai/Kolibri-1-MLX-3bit"], "hbd")
         self.assertEqual(kinds["mlx-community/EuroLLM-22B-Instruct-2512-mlx-8bit"], "curated")
         self.assertEqual(kinds["tonidurans/ALIA-40b-instruct-2605-mlx-q4"], "individual")
+
+    def test_row_with_an_unquoted_comma_is_rejected(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "sources.csv"
+            path.write_text("scope,subject,note\r\nfamily,alia,\"one, quoted\"\r\n", encoding="utf-8")
+            self.assertEqual(_read(path), [dict(scope="family", subject="alia", note="one, quoted")])
+            path.write_text("scope,subject,note\r\nfamily,alia,one, unquoted\r\n", encoding="utf-8")
+            with self.assertRaises(SystemExit) as raised:
+                _read(path)
+            self.assertIn("line 2", str(raised.exception))
+            path.write_text("scope,subject,note\r\nfamily,alia\r\n", encoding="utf-8")
+            with self.assertRaises(SystemExit):
+                _read(path)
 
 
 if __name__ == "__main__":

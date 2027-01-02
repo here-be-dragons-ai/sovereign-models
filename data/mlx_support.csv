@@ -4,12 +4,14 @@ alia-40b,loads,llama,,2026-12-29,0.8.6
 amalia-9b-0626,loads,llama,,2026-12-29,0.8.6
 apertus-1.5-70b,unsupported,apertus1p5,not in the release; port open as Blaizzy/mlx-vlm#1847,2026-12-29,0.8.6
 apertus-1.5-8b,unsupported,apertus1p5,not in the release; port open as Blaizzy/mlx-vlm#1847,2026-12-29,0.8.6
+ark-1-8b,loads,mistral3,,2027-01-01,0.8.6
 avalon-m1-mini,loads,nemotron_h,,2026-12-29,0.8.6
 bggpt-4-g4-31b,loads,gemma4,,2026-12-29,0.8.6
 bggpt-4-q3.8-27b,loads,qwen3_5,,2026-12-29,0.8.6
 bggpt-gemma-3-27b-it,loads,gemma3,,2026-12-29,0.8.6
 bielik-11b-v3.2,not checked,,config.json: HTTP 403 (gated?),2026-12-29,0.8.6
 bienenelfe-mini,unsupported,bienenelfe1,model type not in mlx-vlm,2026-12-29,0.8.6
+bocian-35b-a3b,not checked,qwen4_moe,compressed-tensors release: the load check covers bf16 and FP8 weights only,2027-01-01,0.8.6
 borealis2-26b,loads,gemma4,,2026-12-29,0.8.6
 comet-60b,loads,nemotron_h_omni,,2026-12-29,0.8.6
 command-a-plus,fails,cohere2_vision,model init: ValueError: hidden_size must be divisible by num_heads (got `hidden_size`: 4096 and `num_heads`: 128).,2026-12-29,0.8.6
@@ -60,6 +62,7 @@ k2-horizon-375b,fails,k2_horizon,"174 missing, e.g. language_model.model.layers.
 kimi-k3.1-pro,unsupported,kimi_k31,model type not in mlx-vlm,2026-12-29,0.8.6
 kolibri-1,loads,kolibri1,"FP8 release, scales not checked",2026-12-29,0.8.6
 kolibri-1.1,unsupported,kolibri1_1,model type not in mlx-vlm,2026-12-29,0.8.6
+kvark-sparkle-2.2-35b-a3b,loads,qwen4_moe,,2027-01-01,0.8.6
 lara-mini-base,not checked,,config.json: HTTP 403 (gated?),2026-12-29,0.8.6
 latxa-3-122b-a10b,loads,qwen3_5_moe,,2026-12-29,0.8.6
 latxa-3.1-70b-v2,loads,llama,,2026-12-29,0.8.6
@@ -75,6 +78,8 @@ luciole-23b,loads,nemotron,,2026-12-29,0.8.6
 luciole-23b-thinking,loads,nemotron,,2026-12-29,0.8.6
 luciole-8b,loads,nemotron_h,,2026-12-29,0.8.6
 magistral-small-2509,loads,mistral3,,2026-12-29,0.8.6
+marlin-4b,fails,qwen3_5_text,"426 missing, e.g. language_model.model.embed_tokens.weight; 426 unexpected, e.g. language_model.model.language_model.embed_tokens.weight",2027-01-01,0.8.6
+marlin-9b,fails,qwen3_5_text,"426 missing, e.g. language_model.model.embed_tokens.weight; 426 unexpected, e.g. language_model.model.language_model.embed_tokens.weight",2027-01-01,0.8.6
 medibaguette-2b-chat,unsupported,qwen3_5_engram,model type not in mlx-vlm,2026-12-29,0.8.6
 minerva-7b,loads,mistral,,2026-12-29,0.8.6
 minervae-20b-a3b,fails,gpt_oss,"72 missing, e.g. language_model.model.layers.0.mlp.experts.gate_proj.weight; 72 unexpected, e.g. language_model.model.layers.0.mlp.experts.down_proj",2026-12-29,0.8.6
@@ -92,6 +97,8 @@ muse-glimmer-1.5-30b,loads,muse_glimmer,,2026-12-29,0.8.6
 muse-spark-open,not checked,,config.json: HTTP 403 (gated?),2026-12-29,0.8.6
 nemotron-3.5-lightning-30b,loads,nemotron_h,,2026-12-29,0.8.6
 nemotron-3.5-super-vl-120b,loads,nemotron_h_omni,,2026-12-29,0.8.6
+neo-flash-base,unsupported,loopedafmoe2,model type not in mlx-vlm,2027-01-02,0.8.6
+neo-lite-base,fails,afmoe,"108 missing, e.g. language_model.model.layers.4.mlp.experts.gate_proj.weight; 72 unexpected, e.g. language_model.model.layers.4.mlp.experts.down_proj",2027-01-02,0.8.6
 neutrino-2,unsupported,neutrino2,model type not in mlx-vlm,2026-12-29,0.8.6
 norolmo-13b,loads,olmo2,,2026-12-29,0.8.6
 oellm-9b-256k-sft,fails,qwen3,model init: TypeError: ModelConfig.__init__() missing 1 required positional argument: 'rope_theta',2026-12-29,0.8.6
@@ -99,6 +106,7 @@ olala-v1.0-mini,unsupported,olala,model type not in mlx-vlm,2026-12-29,0.8.6
 olmo-3-7b-instruct,loads,olmo3,,2026-12-29,0.8.6
 olmo-3.1-32b-instruct,loads,olmo3,,2026-12-29,0.8.6
 phi-4-reasoning-vision-15b,loads,phi4-siglip,,2026-12-29,0.8.6
+phos-m3-14b-instruct,loads,mistral3,,2027-01-01,0.8.6
 plamo-3-nict-2604-31b-base,not checked,,config.json: HTTP 403 (gated?),2026-12-29,0.8.6
 pleias-rag-1b,loads,llama,,2026-12-29,0.8.6
 pllum-12b-chat-2512,loads,mistral,,2026-12-29,0.8.6
@@ -113,11 +121,15 @@ qwen3.8-flash-next,loads,qwen4_exp,,2026-12-29,0.8.6
 qwen4-35b-a3b,loads,qwen4_moe,,2026-12-29,0.8.6
 raon-1-mini,not checked,raon1_mini,mxfp8 release: the load check covers bf16 and FP8 weights only,2026-12-29,0.8.6
 relic-y2k-20b-chat,loads,qwen3,,2026-12-29,0.8.6
+river-1-base,unsupported,river_1,model type not in mlx-vlm,2027-01-02,0.8.6
 salamandra-7b,loads,llama,,2026-12-29,0.8.6
 sarvam-105b-1711,unsupported,sarvam_mla,model type not in mlx-vlm,2026-12-29,0.8.6
 sarvam-30b,unsupported,sarvam_moe,model type not in mlx-vlm,2026-12-29,0.8.6
+sherryomni-1.0,unsupported,sherry_omni,model type not in mlx-vlm,2027-01-01,0.8.6
+skorec-35b-a3b-slovenian,loads,qwen4_moe,,2027-01-01,0.8.6
 solar-open2-250b,unsupported,solar_open2,model type not in mlx-vlm,2026-12-29,0.8.6
 sui-1-24b,loads,mistral3,,2026-12-29,0.8.6
+synaps-pl-small-9b,loads,qwen3_5,,2027-01-01,0.8.6
 testo-3b,loads,qwen3_5_text,,2026-12-29,0.8.6
 teuken-7b-instruct-0.6,loads,llama,,2026-12-29,0.8.6
 tildeopen-30b,loads,llama,,2026-12-29,0.8.6
@@ -127,5 +139,5 @@ velvet2-12b-a2.7b,not checked,,config.json: HTTP 403 (gated?),2026-12-29,0.8.6
 velvet2-3b,not checked,,config.json: HTTP 403 (gated?),2026-12-29,0.8.6
 viking-33b,loads,llama,,2026-12-29,0.8.6
 villanova2-15b-a3b,loads,qwen3_next,,2026-12-29,0.8.6
-xing4.1-preview,unsupported,Xing4.1-Preview,model type not in mlx-vlm,2026-12-29,0.8.6
+xing4.1-flash,unsupported,xing4_1_flash,model type not in mlx-vlm,2027-01-01,0.8.6
 xlstm-7b,unsupported,xlstm,model type not in mlx-vlm,2026-12-29,0.8.6

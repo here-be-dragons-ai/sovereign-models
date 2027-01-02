@@ -690,8 +690,6 @@ de2411229c9edb80,https://huggingface.co/cjvt/Cvetka-R1-27B,found,snapshot; live 
 28a1e417f0120632,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,found,snapshot; live README.md,2026-12-01
 d2915b291d7c1511,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,found,snapshot; live README.md,2026-12-01
 6e544fa9751d39cf,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/blob/main/LICENSE,found,snapshot; live LICENSE,2026-12-01
-4582f47c3b4c6c08,https://huggingface.co/XingChen-AGI/Xing4.1-Preview,found,snapshot; live README.md,2026-12-01
-8ccc15aa7ea5ae63,https://huggingface.co/XingChen-AGI/Xing4.1-Preview/blob/main/LICENSE,found,snapshot; live LICENSE,2026-12-01
 c42f4b09789937ce,https://huggingface.co/KRAFTON/Raon-1-mini,found,snapshot; live README.md,2026-12-01
 e9a527d8b610f9ef,https://huggingface.co/KRAFTON/Raon-1-mini,found,snapshot; live README.md,2026-12-01
 40f9ccbbac0cbf2f,https://huggingface.co/KRAFTON/Raon-1-mini/blob/main/LICENSE,found,snapshot; live LICENSE,2026-12-01
@@ -802,3 +800,100 @@ a9f0a5f6d0af0111,https://huggingface.co/IFM/K2-Horizon-375B-A23B,found,snapshot;
 87b4cb33d754d216,https://huggingface.co/datasets/domyn/Domyn-Edge-Pretraining-Mix-Stages,found,snapshot; live README.md,2026-12-29
 b58fb8ce0f969c73,https://huggingface.co/datasets/domyn/Domyn-Edge-SFT-Mix,found,snapshot; live README.md,2026-12-29
 05b0aaa9665871a8,https://huggingface.co/datasets/domyn/Domyn-Edge-SFT-Mix,found,snapshot; live README.md,2026-12-29
+a93e0bf5c9eca625,https://huggingface.co/XingChen-AGI/Xing4.1-Flash,found,snapshot failed (URLError); live; live README.md,2027-01-02
+43960e5d62048b28,https://huggingface.co/XingChen-AGI/Xing4.1-Flash/blob/main/LICENSE,found,live; live LICENSE,2027-01-02
+a9d6ffaa86379110,https://huggingface.co/localhost-pl/Bocian-35B-A3B,found,live; live README.md,2027-01-02
+643c9cd3ead80ed7,https://huggingface.co/localhost-pl/Bocian-35B-A3B/blob/main/LICENSE,found,live; live LICENSE,2027-01-02
+1d87ed9b08cf682c,https://huggingface.co/localhost-pl/Bocian-35B-A3B,found,live; live README.md,2027-01-02
+701886464d8f4084,https://localhost.pl/bocian-s,found,live,2027-01-02
+23d995c949ca714a,https://localhost.pl/raport,found,live,2027-01-02
+dffd33f266b7259b,https://huggingface.co/localhost-pl/Bocian-35B-A3B/blob/main/LICENSE,found,live; live LICENSE,2027-01-02
+ecc96e81585d7eae,https://huggingface.co/localhost-pl/Bocian-35B-A3B,found,live; live README.md,2027-01-02
+2ff2bff36028abd1,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,found,live; live README.md,2027-01-02
+4e50b37d74de36d6,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,found,live; live README.md,2027-01-02
+bd1c9b6f4d6939b3,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,found,live; live README.md,2027-01-02
+0856e4de61bc71ef,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B/blob/main/LICENSE,found,live; live LICENSE,2027-01-02
+ce51872d2aac4cf7,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,found,live; live README.md,2027-01-02
+55719ea91ca409d6,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,found,live; live README.md,2027-01-02
+39d61e502f4f0447,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B/blob/main/ATTRIBUTION-wikipedia.txt,found,live; live ATTRIBUTION-wikipedia.txt,2027-01-02
+c256739f6304d26c,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,found,live; live README.md,2027-01-02
+36f2e22211eb1bda,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,found,live; live README.md,2027-01-02
+87b64a3ca00f4f43,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,found,live; live README.md,2027-01-02
+370433110c23d5ef,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,found,live; live README.md,2027-01-02
+4b882ff775fd64a6,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,found,live; live README.md,2027-01-02
+316b6842e2d1c863,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B/blob/main/LICENSE,found,live; live LICENSE,2027-01-02
+a5becd8de9786c56,https://huggingface.co/SimeronAI/Marlin-9B,found,live; live README.md,2027-01-02
+b77e61412526320b,https://huggingface.co/SimeronAI/Marlin-4B,found,live; live README.md,2027-01-02
+b31fec6ab6685960,https://huggingface.co/SimeronAI/Marlin-9B,found,live; live README.md,2027-01-02
+098a6d18935f28f8,https://huggingface.co/SimeronAI/Marlin-4B,found,live; live README.md,2027-01-02
+e0d59f97022c5cb5,https://huggingface.co/SimeronAI/Marlin-9B,found,live; live README.md,2027-01-02
+47c0c4d01159e76e,https://huggingface.co/SimeronAI/Marlin-4B,found,live; live README.md,2027-01-02
+7b50ac3a70be9950,https://huggingface.co/SimeronAI/Marlin-9B,found,live; live README.md,2027-01-02
+380eed4c4b5a45da,https://huggingface.co/SimeronAI/Marlin-9B/blob/main/LICENSE,found,live; live LICENSE,2027-01-02
+c587f92320f775ef,https://huggingface.co/SimeronAI/Marlin-9B,found,live; live README.md,2027-01-02
+8c84950e6853597b,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,found,live; live README.md,2027-01-02
+2dec6a26a25020d7,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,found,live; live README.md,2027-01-02
+731a826280effdcb,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,found,live; live README.md,2027-01-02
+438d6fbf78d66eb4,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,found,live; live README.md,2027-01-02
+7497ac59985c2edf,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,found,live; live README.md,2027-01-02
+9e1744adab7273ec,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,found,live; live README.md,2027-01-02
+28dae5994859efcf,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,found,live; live README.md,2027-01-02
+6dbb7c0dc311c927,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian/blob/main/LICENSE,found,live; live LICENSE,2027-01-02
+72e617019c766f6f,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B,found,live; live README.md,2027-01-02
+ba9e611f680f5d0f,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B/blob/main/LICENSE,found,live; live LICENSE,2027-01-02
+127110d3185750ae,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B,found,live; live README.md,2027-01-02
+0414db73a9f24cc6,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B,found,live; live README.md,2027-01-02
+e561704ac53e0cc0,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B/blob/main/LICENSE,found,live; live LICENSE,2027-01-02
+5e8fe02bfccc69eb,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B,found,live; live README.md,2027-01-02
+15bb63800074f4fd,https://huggingface.co/valendra/sherryomni-1.0,found,live; live README.md,2027-01-02
+3d83693b16371754,https://arxiv.org/abs/2612.40932,found,live; live 2612.40932,2027-01-02
+daff94f1522f4ecd,https://arxiv.org/abs/2612.40932,found,live; live 2612.40932,2027-01-02
+875c7efe97a6130a,https://huggingface.co/valendra/sherryomni-1.0,found,live; live README.md,2027-01-02
+9a967351af7e0957,https://huggingface.co/valendra/sherryomni-1.0,found,live; live README.md,2027-01-02
+d1a1e0dc43a0ce41,https://arxiv.org/abs/2612.40932,found,live; live 2612.40932,2027-01-02
+c3e598575bb60657,https://huggingface.co/valendra/sherryomni-1.0,found,live; live README.md,2027-01-02
+0ad0de977f31491c,https://qdiv0.com/en/blog/sherryomni-1-0-qwen4/,found,live,2027-01-02
+a08967232d4183b0,https://arxiv.org/abs/2612.40932,found,live; live 2612.40932,2027-01-02
+def7e41f57c7b627,https://arxiv.org/abs/2612.40932,found,live; live 2612.40932,2027-01-02
+d68dcc3b667d0471,https://arxiv.org/abs/2612.40932,found,live; live 2612.40932,2027-01-02
+7a39256786b019ba,https://huggingface.co/valendra/sherryomni-1.0,found,live; live README.md,2027-01-02
+f1baf74a6e6342f8,https://huggingface.co/valendra/sherryomni-1.0/blob/main/LICENSE,found,live; live LICENSE,2027-01-02
+764b271898b510f4,https://huggingface.co/valendra/sherryomni-1.0,found,live; live README.md,2027-01-02
+ceb1aa4b92c119a0,https://huggingface.co/mycel-ai/Ark-1-8B,found,live; live README.md,2027-01-02
+f9326b12ba19f32e,https://huggingface.co/mycel-ai/Ark-1-8B,found,live; live README.md,2027-01-02
+8031be2af7f5fe56,https://huggingface.co/mycel-ai/Ark-1-8B/blob/main/CREDITS.md,found,live; live CREDITS.md,2027-01-02
+0144e2f408a04d60,https://huggingface.co/mycel-ai/Ark-1-8B,found,live; live README.md,2027-01-02
+0ed11dc8ab1d08e3,https://huggingface.co/mycel-ai/Ark-1-8B/blob/main/TRAINING.md,found,live; live TRAINING.md,2027-01-02
+ac1a68a470c31727,https://huggingface.co/mycel-ai/Ark-1-8B/blob/main/TRAINING.md,found,live; live TRAINING.md,2027-01-02
+6d5cf06b168b84fa,https://huggingface.co/mycel-ai/Ark-1-8B/blob/main/TRAINING.md,found,live; live TRAINING.md,2027-01-02
+684cc203b3b443c4,https://huggingface.co/mycel-ai/Ark-1-8B/blob/main/TRAINING.md,found,live; live TRAINING.md,2027-01-02
+b901504c9687f0a9,https://huggingface.co/mycel-ai/Ark-1-8B,found,live; live README.md,2027-01-02
+728f901de63c3d6d,https://huggingface.co/mycel-ai/Ark-1-8B/blob/main/TRAINING.md,found,live; live TRAINING.md,2027-01-02
+a81b9151f4693bf0,https://huggingface.co/mycel-ai/Ark-1-8B,found,live; live README.md,2027-01-02
+218feeb03a2c8cd1,https://huggingface.co/mycel-ai/Ark-1-8B/blob/main/LICENSE,found,live; live LICENSE,2027-01-02
+3e47f1a278f0ca7b,https://huggingface.co/PharosAIFactory/Phos-M3-14B-base,found,live; live README.md,2027-01-02
+d3e9c7280fbaebed,https://huggingface.co/PharosAIFactory/Phos-M3-14B-base,found,live; live README.md,2027-01-02
+96463ebd361b998d,https://huggingface.co/PharosAIFactory/Phos-M3-14B-base,found,live; live README.md,2027-01-02
+3e753685c65edd65,https://huggingface.co/PharosAIFactory/Phos-M3-14B-base,found,live; live README.md,2027-01-02
+b068f8c18b2ebf4e,https://huggingface.co/PharosAIFactory/Phos-M3-14B-base,found,live; live README.md,2027-01-02
+f2ceb48569438ec5,https://huggingface.co/PharosAIFactory/Phos-M3-14B-base,found,live; live README.md,2027-01-02
+399f7839c9747928,https://huggingface.co/PharosAIFactory/Phos-M3-14B-base,found (loose),live; live README.md,2027-01-02
+9dcc8d05d653bb61,https://huggingface.co/PharosAIFactory/Phos-M3-14B-instruct,found,live; live README.md,2027-01-02
+cd5e5aee0952c00f,https://huggingface.co/PharosAIFactory/Phos-M3-14B-base,found,live; live README.md,2027-01-02
+872742dee7113b98,https://huggingface.co/riverai-org/River-1-Base,found,live; live README.md,2027-01-02
+9ad87bb484d77412,https://river.ai/river-1-base,found,live,2027-01-02
+347c0587ad9f9339,https://river.ai/river-1-base,found,live,2027-01-02
+23a6da5d953a0585,https://river.ai/river-1-base,found,live,2027-01-02
+a17ddd77c34da666,https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE,found,live; live LICENSE,2027-01-02
+1f30ca832930ff93,https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE,found,live; live LICENSE,2027-01-02
+1c80bb6669e80127,https://river.ai/river-1-base,found,live,2027-01-02
+3176c2edf3d90cf2,https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE,found,live; live LICENSE,2027-01-02
+728d2318e2d6c5ee,https://huggingface.co/arcee-ai/Neo-Flash-Base,found,live; live README.md,2027-01-02
+a96fe2ec43b782f2,https://huggingface.co/arcee-ai/Neo-Lite-Base,found,live; live README.md,2027-01-02
+01e3ade893659ad1,https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base,found,live,2027-01-02
+6ba33165740d461f,https://huggingface.co/arcee-ai/Neo-Flash-Base,found,live; live README.md,2027-01-02
+c9ed97e54a169e4a,https://huggingface.co/arcee-ai/Neo-Flash-Base/blob/main/LICENSE,found,live; live LICENSE,2027-01-02
+8a8bf4580b256298,https://huggingface.co/arcee-ai/Neo-Lite-Base/blob/main/LICENSE,found,live; live LICENSE,2027-01-02
+f718e3b7237d54e3,https://huggingface.co/arcee-ai/Neo-Flash-Base,found,live; live README.md,2027-01-02
+316b4902976ce81e,https://huggingface.co/arcee-ai/Neo-Flash-Base/blob/main/LICENSE,found,live; live LICENSE,2027-01-02
+a601fb864a1ad5fb,https://www.arcee.ai/acceptable-use-policy,found,live,2027-01-02

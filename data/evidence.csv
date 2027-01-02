@@ -1314,17 +1314,9 @@ family,ernie-5.5-flash-preview,use_policy_binding,no,https://huggingface.co/baid
 family,ernie-5.5-flash-preview,inherited_terms,no,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,,2026-12-01,claude-fable-5-2
 family,ernie-5.5-flash-preview,policy_updatable,no,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,,2026-12-01,claude-fable-5-2
 family,xing4.1,init_random,not stated,https://arxiv.org/abs/2611.22115,,2026-12-01,claude-opus-5-5
-family,xing4.1,data_downloadable,not stated,https://huggingface.co/XingChen-AGI/Xing4.1-Preview,,2026-12-01,claude-opus-5-5
 family,xing4.1,datasets_named,no,https://arxiv.org/abs/2611.22115,,2026-12-01,claude-opus-5-5
 family,xing4.1,data_shares,no,https://arxiv.org/abs/2611.22115,,2026-12-01,claude-opus-5-5
 family,xing4.1,pretraining_site,not stated,https://arxiv.org/abs/2611.22115,,2026-12-01,claude-opus-5-5
-family,xing4.1,licence_text,apache-2.0,https://huggingface.co/XingChen-AGI/Xing4.1-Preview,license: apache-2.0,2026-12-01,claude-opus-5-5
-family,xing4.1,licence_text,apache-2.0,https://huggingface.co/XingChen-AGI/Xing4.1-Preview/blob/main/LICENSE,Apache License,2026-12-01,claude-opus-5-5
-family,xing4.1,licence_modified,no,https://huggingface.co/XingChen-AGI/Xing4.1-Preview,,2026-12-01,claude-opus-5-5
-family,xing4.1,noncommercial,no,https://huggingface.co/XingChen-AGI/Xing4.1-Preview,,2026-12-01,claude-opus-5-5
-family,xing4.1,use_policy_binding,no,https://huggingface.co/XingChen-AGI/Xing4.1-Preview,,2026-12-01,claude-opus-5-5
-family,xing4.1,inherited_terms,no,https://huggingface.co/XingChen-AGI/Xing4.1-Preview,,2026-12-01,claude-opus-5-5
-family,xing4.1,policy_updatable,no,https://huggingface.co/XingChen-AGI/Xing4.1-Preview,,2026-12-01,claude-opus-5-5
 family,raon-1,init_random,yes,https://huggingface.co/KRAFTON/Raon-1-mini,trained from scratch,2026-12-01,claude-opus-5-5
 family,raon-1,base_model,none,https://huggingface.co/KRAFTON/Raon-1-mini,,2026-12-01,claude-opus-5-5
 family,raon-1,data_downloadable,not stated,https://huggingface.co/KRAFTON/Raon-1-mini,,2026-12-01,claude-opus-5-5
@@ -1587,3 +1579,188 @@ family,mistral-5,datasets_named,no,https://legal.mistral.ai/documents/Mistral%20
 family,domyn-edge,data_downloadable,nearly all,https://huggingface.co/datasets/domyn/Domyn-Edge-Pretraining-Mix-Stages,This release contains the text of 4.02 trillion of those tokens.,2026-12-29,claude-fable-5-2
 family,domyn-edge,data_downloadable,nearly all,https://huggingface.co/datasets/domyn/Domyn-Edge-SFT-Mix,It is the supervised fine-tuning mix of,2026-12-29,claude-fable-5-2
 family,domyn-edge,data_downloadable,nearly all,https://huggingface.co/datasets/domyn/Domyn-Edge-SFT-Mix,can be rebuilt from its source as described in,2026-12-29,claude-fable-5-2
+family,xing4.1,data_downloadable,not stated,https://huggingface.co/XingChen-AGI/Xing4.1-Flash,,2027-01-01,claude-fable-5-2
+family,xing4.1,licence_text,apache-2.0,https://huggingface.co/XingChen-AGI/Xing4.1-Flash,license: apache-2.0,2027-01-01,claude-fable-5-2
+family,xing4.1,licence_text,apache-2.0,https://huggingface.co/XingChen-AGI/Xing4.1-Flash/blob/main/LICENSE,Apache License,2027-01-01,claude-fable-5-2
+family,xing4.1,licence_modified,no,https://huggingface.co/XingChen-AGI/Xing4.1-Flash/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,xing4.1,noncommercial,no,https://huggingface.co/XingChen-AGI/Xing4.1-Flash/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,xing4.1,use_policy_binding,no,https://huggingface.co/XingChen-AGI/Xing4.1-Flash,,2027-01-01,claude-fable-5-2
+family,xing4.1,inherited_terms,no,https://huggingface.co/XingChen-AGI/Xing4.1-Flash,,2027-01-01,claude-fable-5-2
+family,xing4.1,policy_updatable,no,https://huggingface.co/XingChen-AGI/Xing4.1-Flash/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,bocian,init_random,no,https://huggingface.co/localhost-pl/Bocian-35B-A3B,Bocian S 1.02 is Qwen4-35B-A3B fine-tuned for Polish and tool use,2027-01-01,claude-fable-5-2
+family,bocian,base_model,Qwen4-35B-A3B,https://huggingface.co/localhost-pl/Bocian-35B-A3B,Bocian S 1.02 is Qwen4-35B-A3B fine-tuned for Polish and tool use,2027-01-01,claude-fable-5-2
+family,bocian,base_publisher,foreign,https://huggingface.co/localhost-pl/Bocian-35B-A3B/blob/main/LICENSE,Copyright 2026 Alibaba Cloud,2027-01-01,claude-fable-5-2
+family,bocian,post_training_only,not stated,https://huggingface.co/localhost-pl/Bocian-35B-A3B,,2027-01-01,claude-fable-5-2
+family,bocian,post_training_only,not stated,https://localhost.pl/bocian-s,,2027-01-01,claude-fable-5-2
+family,bocian,data_downloadable,none,https://huggingface.co/localhost-pl/Bocian-35B-A3B,Danych treningowych nie publikujemy.,2027-01-01,claude-fable-5-2
+family,bocian,datasets_named,no,https://localhost.pl/bocian-s,"Do treningu wykorzystaliśmy m.in. polską Wikipedię, Wolne Lektury i Bibliotekę Nauki.",2027-01-01,claude-fable-5-2
+family,bocian,datasets_named,no,https://localhost.pl/raport,Łączymy polskie teksty źródłowe z syntetycznymi pytaniami i rozmowami.,2027-01-01,claude-fable-5-2
+family,bocian,data_shares,no,https://localhost.pl/raport,,2027-01-01,claude-fable-5-2
+family,bocian,pretraining_site,not stated,https://localhost.pl/laboratorium,,2027-01-01,claude-fable-5-2
+family,bocian,pretraining_site,not stated,https://huggingface.co/localhost-pl/Bocian-35B-A3B,,2027-01-01,claude-fable-5-2
+family,bocian,licence_text,apache-2.0,https://huggingface.co/localhost-pl/Bocian-35B-A3B/blob/main/LICENSE,"Apache License Version 2.0, January 2004",2027-01-01,claude-fable-5-2
+family,bocian,licence_text,apache-2.0,https://huggingface.co/localhost-pl/Bocian-35B-A3B,license: apache-2.0,2027-01-01,claude-fable-5-2
+family,bocian,licence_modified,no,https://huggingface.co/localhost-pl/Bocian-35B-A3B/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,bocian,noncommercial,no,https://huggingface.co/localhost-pl/Bocian-35B-A3B/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,bocian,use_policy_binding,no,https://huggingface.co/localhost-pl/Bocian-35B-A3B,,2027-01-01,claude-fable-5-2
+family,bocian,inherited_terms,no,https://huggingface.co/localhost-pl/Bocian-35B-A3B,,2027-01-01,claude-fable-5-2
+family,bocian,policy_updatable,no,https://huggingface.co/localhost-pl/Bocian-35B-A3B/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,synaps-pl,init_random,no,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,Powstał przez pełne dotrenowanie ... Qwen/Qwen3.5-9B,2027-01-01,claude-fable-5-2
+family,synaps-pl,base_model,Qwen/Qwen3.5-9B,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,is a Polish full-weight fine-tune of ... Qwen/Qwen3.5-9B,2027-01-01,claude-fable-5-2
+family,synaps-pl,base_publisher,foreign,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,Dziękujemy też zespołowi Qwen za model bazowy,2027-01-01,claude-fable-5-2
+family,synaps-pl,base_publisher,foreign,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B/blob/main/LICENSE,Copyright 2026 Alibaba Cloud,2027-01-01,claude-fable-5-2
+family,synaps-pl,post_training_only,yes,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,"pełne SFT warstw tekstowych, scalenie z bazą (0,7 / 0,3), a potem 70 kroków dotrenowania",2027-01-01,claude-fable-5-2
+family,synaps-pl,data_downloadable,part,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,Listę artykułów zawiera plik ... ATTRIBUTION-wikipedia.txt,2027-01-01,claude-fable-5-2
+family,synaps-pl,data_downloadable,part,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B/blob/main/ATTRIBUTION-wikipedia.txt,Polish Wikipedia articles used to write multiple-choice training questions.,2027-01-01,claude-fable-5-2
+family,synaps-pl,datasets_named,yes,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,na podstawie polskiej części ... FineWeb-2,2027-01-01,claude-fable-5-2
+family,synaps-pl,datasets_named,yes,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,na podstawie 9 113 artykułów ... polskiej Wikipedii,2027-01-01,claude-fable-5-2
+family,synaps-pl,data_shares,no,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,,2027-01-01,claude-fable-5-2
+family,synaps-pl,pretraining_site,LUMI,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,trained on the LUMI supercomputer and released under Apache 2.0,2027-01-01,claude-fable-5-2
+family,synaps-pl,pretraining_site,LUMI,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,"access to the EuroHPC supercomputer LUMI, hosted by CSC (Finland) and the LUMI consortium",2027-01-01,claude-fable-5-2
+family,synaps-pl,licence_text,apache-2.0,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,jest dostępny na licencji Apache 2.0,2027-01-01,claude-fable-5-2
+family,synaps-pl,licence_text,apache-2.0,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B/blob/main/LICENSE,"Apache License Version 2.0, January 2004",2027-01-01,claude-fable-5-2
+family,synaps-pl,licence_modified,no,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,synaps-pl,noncommercial,no,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,synaps-pl,use_policy_binding,no,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,,2027-01-01,claude-fable-5-2
+family,synaps-pl,inherited_terms,no,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B,,2027-01-01,claude-fable-5-2
+family,synaps-pl,policy_updatable,no,https://huggingface.co/Synaptivo/Synaps-PL-Small-9B/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,marlin,init_random,no,https://huggingface.co/SimeronAI/Marlin-9B,is fine-tuned from ... Qwen/Qwen3.5-9B ... using bounded-slot Marlin distillation,2027-01-01,claude-fable-5-2
+family,marlin,init_random,no,https://huggingface.co/SimeronAI/Marlin-4B,starts from ... Qwen/Qwen3.5-4B ... and runs two-stage Marlin post-training,2027-01-01,claude-fable-5-2
+family,marlin,base_model,Qwen/Qwen3.5-9B,https://huggingface.co/SimeronAI/Marlin-9B,is our 9B silent-reasoning model trained on ... Qwen/Qwen3.5-9B,2027-01-01,claude-fable-5-2
+family,marlin,base_model,Qwen/Qwen3.5-4B,https://huggingface.co/SimeronAI/Marlin-4B,is a 4B silent-reasoning model trained on ... Qwen/Qwen3.5-4B,2027-01-01,claude-fable-5-2
+family,marlin,base_publisher,foreign,https://huggingface.co/SimeronAI/Marlin-9B,Trained on ... Qwen/Qwen3.5-9B,2027-01-01,claude-fable-5-2
+family,marlin,post_training_only,yes,https://huggingface.co/SimeronAI/Marlin-4B,runs two-stage Marlin post-training: bounded-scratchpad distillation with soft-projection regularization,2027-01-01,claude-fable-5-2
+family,marlin,data_downloadable,none,https://huggingface.co/SimeronAI/Marlin-9B,,2027-01-01,claude-fable-5-2
+family,marlin,datasets_named,no,https://huggingface.co/SimeronAI/Marlin-9B,"outcome-verified RL on STEM, coding, and math tasks",2027-01-01,claude-fable-5-2
+family,marlin,data_shares,no,https://huggingface.co/SimeronAI/Marlin-9B,,2027-01-01,claude-fable-5-2
+family,marlin,pretraining_site,not stated,https://huggingface.co/SimeronAI/Marlin-9B,,2027-01-01,claude-fable-5-2
+family,marlin,pretraining_site,not stated,https://huggingface.co/SimeronAI/Marlin-4B,,2027-01-01,claude-fable-5-2
+family,marlin,licence_text,apache-2.0,https://huggingface.co/SimeronAI/Marlin-9B/blob/main/LICENSE,"Apache License Version 2.0, January 2004",2027-01-01,claude-fable-5-2
+family,marlin,licence_text,apache-2.0,https://huggingface.co/SimeronAI/Marlin-9B,license: apache-2.0,2027-01-01,claude-fable-5-2
+family,marlin,licence_modified,no,https://huggingface.co/SimeronAI/Marlin-9B/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,marlin,noncommercial,no,https://huggingface.co/SimeronAI/Marlin-9B/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,marlin,use_policy_binding,no,https://huggingface.co/SimeronAI/Marlin-9B,,2027-01-01,claude-fable-5-2
+family,marlin,inherited_terms,no,https://huggingface.co/SimeronAI/Marlin-9B,,2027-01-01,claude-fable-5-2
+family,marlin,policy_updatable,no,https://huggingface.co/SimeronAI/Marlin-9B/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,skorec,init_random,no,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,is a general-purpose Slovenian assistant built on Qwen4-35B-A3B,2027-01-01,claude-fable-5-2
+family,skorec,base_model,Qwen4-35B-A3B (Qwen/Qwen4-35B-A3B),https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,is a general-purpose Slovenian assistant built on Qwen4-35B-A3B,2027-01-01,claude-fable-5-2
+family,skorec,base_publisher,foreign,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,base_model: Qwen/Qwen4-35B-A3B,2027-01-01,claude-fable-5-2
+family,skorec,post_training_only,no,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,It was continued-pretrained on Slovenian text,2027-01-01,claude-fable-5-2
+family,skorec,data_downloadable,part,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,Prevedeni Nemotron podatki so objavljeni pod CC BY 4.0.,2027-01-01,claude-fable-5-2
+family,skorec,datasets_named,yes,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,"Učili smo na slovenski Wikipediji, na strojno prevedeni Wikipediji in na podatkih o identiteti.",2027-01-01,claude-fable-5-2
+family,skorec,datasets_named,yes,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,mešanica v1 smo dopolnili z našim slovenskim prevodom Nemotron post-training podatkov,2027-01-01,claude-fable-5-2
+family,skorec,data_shares,no,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,,2027-01-01,claude-fable-5-2
+family,skorec,pretraining_site,not stated,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,,2027-01-01,claude-fable-5-2
+family,skorec,licence_text,apache-2.0,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,"Apache 2.0, enako kot osnova.",2027-01-01,claude-fable-5-2
+family,skorec,licence_text,apache-2.0,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian/blob/main/LICENSE,"Apache License Version 2.0, January 2004",2027-01-01,claude-fable-5-2
+family,skorec,licence_modified,no,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,skorec,noncommercial,no,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,,2027-01-01,claude-fable-5-2
+family,skorec,use_policy_binding,no,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,,2027-01-01,claude-fable-5-2
+family,skorec,inherited_terms,no,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian,,2027-01-01,claude-fable-5-2
+family,skorec,policy_updatable,no,https://huggingface.co/MediaAtlas/Skorec-35B-A3B-Slovenian/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,kvark-sparkle-2,init_random,no,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B,"A fine-tune of ... Qwen/Qwen4-35B-A3B ... (35B total, 3B active, 1M context)",2027-01-01,claude-fable-5-2
+family,kvark-sparkle-2,base_model,Qwen4-35B-A3B,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B,"A fine-tune of ... Qwen/Qwen4-35B-A3B ... (35B total, 3B active, 1M context)",2027-01-01,claude-fable-5-2
+family,kvark-sparkle-2,base_publisher,foreign,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B/blob/main/LICENSE,Copyright 2026 Alibaba Cloud,2027-01-01,claude-fable-5-2
+family,kvark-sparkle-2,post_training_only,yes,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B,Sparkle 2.2 was post-trained directly on real agent tool schemas and edit-test-fix loops across 10 coding and tool harnesses,2027-01-01,claude-fable-5-2
+family,kvark-sparkle-2,data_downloadable,none,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B,,2027-01-01,claude-fable-5-2
+family,kvark-sparkle-2,datasets_named,no,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B,real agent tool schemas and edit-test-fix loops across 10 coding and tool harnesses,2027-01-01,claude-fable-5-2
+family,kvark-sparkle-2,data_shares,no,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B,,2027-01-01,claude-fable-5-2
+family,kvark-sparkle-2,pretraining_site,not stated,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B,,2027-01-01,claude-fable-5-2
+family,kvark-sparkle-2,licence_text,apache-2.0,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B/blob/main/LICENSE,"Apache License ... Version 2.0, January 2004",2027-01-01,claude-fable-5-2
+family,kvark-sparkle-2,licence_text,apache-2.0,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B,Apache 2.0. Built on,2027-01-01,claude-fable-5-2
+family,kvark-sparkle-2,licence_modified,no,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,kvark-sparkle-2,noncommercial,no,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,kvark-sparkle-2,use_policy_binding,no,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B,,2027-01-01,claude-fable-5-2
+family,kvark-sparkle-2,inherited_terms,no,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B,Apache 2.0. Built on,2027-01-01,claude-fable-5-2
+family,kvark-sparkle-2,policy_updatable,no,https://huggingface.co/Egzakta/Kvark-Sparkle-2.2-35B-A3B/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,sherryomni-1,init_random,no,https://huggingface.co/valendra/sherryomni-1.0,SherryOmni 1.0 is a multilingual voice assistant built on Qwen4-35B-A3B.,2027-01-01,claude-fable-5-2
+family,sherryomni-1,base_model,Qwen4-35B-A3B,https://huggingface.co/valendra/sherryomni-1.0,SherryOmni 1.0 is a multilingual voice assistant built on Qwen4-35B-A3B.,2027-01-01,claude-fable-5-2
+family,sherryomni-1,base_model,Qwen4-35B-A3B,https://arxiv.org/abs/2612.40932,keeping a previously adapted Qwen4-35B-A3B frozen,2027-01-01,claude-fable-5-2
+family,sherryomni-1,base_model,Cohere Transcribe 2.0 encoder (speech input),https://arxiv.org/abs/2612.40932,We use the encoder of Cohere Transcribe 2.0,2027-01-01,claude-fable-5-2
+family,sherryomni-1,base_model,Qwen3-Omni Talker and Code2Wav (speech output),https://huggingface.co/valendra/sherryomni-1.0,SherryTalker and Code2Wav use Qwen3-Omni speech components.,2027-01-01,claude-fable-5-2
+family,sherryomni-1,base_publisher,foreign,https://huggingface.co/valendra/sherryomni-1.0,copyright 2026 Alibaba Cloud,2027-01-01,claude-fable-5-2
+family,sherryomni-1,base_publisher,foreign,https://arxiv.org/abs/2612.40932,Cohere Labs for releasing Cohere Transcribe 2.0,2027-01-01,claude-fable-5-2
+family,sherryomni-1,post_training_only,yes,https://huggingface.co/valendra/sherryomni-1.0,"We kept Qwen4 frozen and trained 14,948,352 acoustic parameters during dialogue adaptation, including rank-eight attention updates.",2027-01-01,claude-fable-5-2
+family,sherryomni-1,post_training_only,yes,https://qdiv0.com/en/blog/sherryomni-1-0-qwen4/,They started with a version of Qwen4-35B-A3B they had already fine-tuned in earlier work,2027-01-01,claude-fable-5-2
+family,sherryomni-1,data_downloadable,part,https://arxiv.org/abs/2612.40932,"We sample 24,000 recordings without replacement from LibriSpeech",2027-01-01,claude-fable-5-2
+family,sherryomni-1,datasets_named,no,https://arxiv.org/abs/2612.40932,,2027-01-01,claude-fable-5-2
+family,sherryomni-1,data_shares,yes,https://arxiv.org/abs/2612.40932,"We draw from CommonsenseQA (434), GSM8K (355)",2027-01-01,claude-fable-5-2
+family,sherryomni-1,data_shares,yes,https://arxiv.org/abs/2612.40932,We constructed 600 synthetic function requests,2027-01-01,claude-fable-5-2
+family,sherryomni-1,pretraining_site,not stated,https://arxiv.org/abs/2612.40932,,2027-01-01,claude-fable-5-2
+family,sherryomni-1,licence_text,mit,https://huggingface.co/valendra/sherryomni-1.0,licenses its original modifications and additions under ... MIT License,2027-01-01,claude-fable-5-2
+family,sherryomni-1,licence_text,mit,https://huggingface.co/valendra/sherryomni-1.0/blob/main/LICENSE,The MIT License below applies to the original modifications and additions to,2027-01-01,claude-fable-5-2
+family,sherryomni-1,licence_text,apache-2.0,https://huggingface.co/valendra/sherryomni-1.0,is licensed ... Apache 2.0 ... copyright 2026 Alibaba Cloud,2027-01-01,claude-fable-5-2
+family,sherryomni-1,licence_modified,no,https://huggingface.co/valendra/sherryomni-1.0/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,sherryomni-1,noncommercial,no,https://huggingface.co/valendra/sherryomni-1.0/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,sherryomni-1,use_policy_binding,no,https://huggingface.co/valendra/sherryomni-1.0,,2027-01-01,claude-fable-5-2
+family,sherryomni-1,inherited_terms,no,https://huggingface.co/valendra/sherryomni-1.0,is licensed ... Apache 2.0 ... copyright 2026 Alibaba Cloud,2027-01-01,claude-fable-5-2
+family,sherryomni-1,policy_updatable,no,https://huggingface.co/valendra/sherryomni-1.0/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,ark-1,init_random,no,https://huggingface.co/mycel-ai/Ark-1-8B,Ark-1 starts from Mistral AI's Ministral 3 8B Instruct.,2027-01-01,claude-fable-5-2
+family,ark-1,base_model,Ministral-3-8B-Instruct-2512-BF16,https://huggingface.co/mycel-ai/Ark-1-8B,mistralai/Ministral-3-8B-Instruct-2512-BF16,2027-01-01,claude-fable-5-2
+family,ark-1,base_model,Ministral-3-8B-Instruct-2512-BF16,https://huggingface.co/mycel-ai/Ark-1-8B/blob/main/CREDITS.md,"Ark-1 is a modified version of Ministral 3 8B Instruct 2512 by Mistral AI, also Apache-2.0.",2027-01-01,claude-fable-5-2
+family,ark-1,base_publisher,european,https://huggingface.co/mycel-ai/Ark-1-8B,Ark-1 starts from Mistral AI's Ministral 3 8B Instruct.,2027-01-01,claude-fable-5-2
+family,ark-1,post_training_only,yes,https://huggingface.co/mycel-ai/Ark-1-8B,"It was fine-tuned in three successive LoRA stages, each merged into the full model before the next",2027-01-01,claude-fable-5-2
+family,ark-1,post_training_only,yes,https://huggingface.co/mycel-ai/Ark-1-8B/blob/main/TRAINING.md,"Three successive LoRA fine-tuning stages, each merged before the next",2027-01-01,claude-fable-5-2
+family,ark-1,data_downloadable,none,https://huggingface.co/mycel-ai/Ark-1-8B/blob/main/TRAINING.md,The training data and evaluation cases are not part of this release.,2027-01-01,claude-fable-5-2
+family,ark-1,datasets_named,no,https://huggingface.co/mycel-ai/Ark-1-8B/blob/main/TRAINING.md,"A hashed, dated export of 6,726 public funding records from ResearchArk's own catalogue.",2027-01-01,claude-fable-5-2
+family,ark-1,data_shares,yes,https://huggingface.co/mycel-ai/Ark-1-8B/blob/main/TRAINING.md,"28,356 from public records, 27,165 from synthetic harness scenarios and 2,192 replayed from RC1",2027-01-01,claude-fable-5-2
+family,ark-1,pretraining_site,MareNostrum 5,https://huggingface.co/mycel-ai/Ark-1-8B,Training ran on MareNostrum 5 at the Barcelona Supercomputing Center under a EuroHPC AI Factories award.,2027-01-01,claude-fable-5-2
+family,ark-1,pretraining_site,MareNostrum 5,https://huggingface.co/mycel-ai/Ark-1-8B/blob/main/TRAINING.md,"under EuroHPC AI Factories award EHPC-AIF-2026FL01-650 on MareNostrum 5, Barcelona Supercomputing Center",2027-01-01,claude-fable-5-2
+family,ark-1,licence_text,apache-2.0,https://huggingface.co/mycel-ai/Ark-1-8B,Apache-2.0 for the weights,2027-01-01,claude-fable-5-2
+family,ark-1,licence_text,apache-2.0,https://huggingface.co/mycel-ai/Ark-1-8B/blob/main/LICENSE,"Apache License Version 2.0, January 2004",2027-01-01,claude-fable-5-2
+family,ark-1,licence_modified,no,https://huggingface.co/mycel-ai/Ark-1-8B/blob/main/LICENSE,,2027-01-01,claude-fable-5-2
+family,ark-1,noncommercial,no,https://huggingface.co/mycel-ai/Ark-1-8B,,2027-01-01,claude-fable-5-2
+family,ark-1,use_policy_binding,no,https://huggingface.co/mycel-ai/Ark-1-8B,,2027-01-01,claude-fable-5-2
+family,ark-1,inherited_terms,no,https://huggingface.co/mycel-ai/Ark-1-8B/blob/main/CREDITS.md,"Ark-1 is a modified version of Ministral 3 8B Instruct 2512 by Mistral AI, also Apache-2.0.",2027-01-01,claude-fable-5-2
+family,ark-1,policy_updatable,no,https://huggingface.co/mycel-ai/Ark-1-8B,,2027-01-01,claude-fable-5-2
+family,phos-m3,init_random,no,https://huggingface.co/PharosAIFactory/Phos-M3-14B-base,It was obtained by continued pretraining (CPT) of,2027-01-01,claude-fable-5-2
+family,phos-m3,base_model,Ministral-3-14B-Base-2512,https://huggingface.co/PharosAIFactory/Phos-M3-14B-base,The released weights are a merge of averaged CPT checkpoints with the original Ministral-3-14B-Base-2512.,2027-01-01,claude-fable-5-2
+family,phos-m3,base_publisher,european,https://huggingface.co/PharosAIFactory/Phos-M3-14B-base,We thank Mistral AI for releasing Ministral-3-14B-Base-2512 under the Apache-2.0 license,2027-01-01,claude-fable-5-2
+family,phos-m3,post_training_only,no,https://huggingface.co/PharosAIFactory/Phos-M3-14B-base,obtained by continued pretraining (CPT) of ... on about 206 billion tokens of curated multilingual text,2027-01-01,claude-fable-5-2
+family,phos-m3,data_downloadable,part,https://huggingface.co/PharosAIFactory/Phos-M3-14B-base,the creators of the open datasets used for training,2027-01-01,claude-fable-5-2
+family,phos-m3,datasets_named,yes,https://huggingface.co/PharosAIFactory/Phos-M3-14B-base,"FineWeb2, reduced to its highest educational-quality documents per language with a JQL-Edu quality scorer",2027-01-01,claude-fable-5-2
+family,phos-m3,data_shares,yes,https://huggingface.co/PharosAIFactory/Phos-M3-14B-base,"Monolingual 55.6%, Instruction 18.3%, Parallel 13.4%",2027-01-01,claude-fable-5-2
+family,phos-m3,pretraining_site,not stated,https://huggingface.co/PharosAIFactory/Phos-M3-14B-base,,2027-01-01,claude-fable-5-2
+family,phos-m3,licence_text,apache-2.0,https://huggingface.co/PharosAIFactory/Phos-M3-14B-instruct,license: apache-2.0,2027-01-01,claude-fable-5-2
+family,phos-m3,licence_modified,no,https://huggingface.co/PharosAIFactory/Phos-M3-14B-instruct,,2027-01-01,claude-fable-5-2
+family,phos-m3,noncommercial,no,https://huggingface.co/PharosAIFactory/Phos-M3-14B-instruct,,2027-01-01,claude-fable-5-2
+family,phos-m3,use_policy_binding,no,https://huggingface.co/PharosAIFactory/Phos-M3-14B-instruct,,2027-01-01,claude-fable-5-2
+family,phos-m3,inherited_terms,no,https://huggingface.co/PharosAIFactory/Phos-M3-14B-base,Apache-2.0 (inherited from the base model),2027-01-01,claude-fable-5-2
+family,phos-m3,policy_updatable,no,https://huggingface.co/PharosAIFactory/Phos-M3-14B-instruct,,2027-01-01,claude-fable-5-2
+family,river-1,init_random,yes,https://huggingface.co/riverai-org/River-1-Base,native 1M-context pretrained Mixture-of-Experts foundation model trained on 15.42T tokens,2027-01-02,claude-fable-5-2
+family,river-1,init_random,yes,https://river.ai/river-1-base,A 4-person team at River built the entire project in roughly 60 days ... executing the full GB300 run,2027-01-02,claude-fable-5-2
+family,river-1,data_downloadable,not stated,https://river.ai/river-1-base,,2027-01-02,claude-fable-5-2
+family,river-1,datasets_named,no,https://river.ai/river-1-base,"Focusing our 15.4T-token budget on code, STEM, and long documents",2027-01-02,claude-fable-5-2
+family,river-1,datasets_named,no,https://huggingface.co/riverai-org/River-1-Base,,2027-01-02,claude-fable-5-2
+family,river-1,data_shares,no,https://river.ai/river-1-base,"extended to 262K across 1.19T long code, STEM, and book tokens",2027-01-02,claude-fable-5-2
+family,river-1,pretraining_site,not stated,https://river.ai/river-1-base,,2027-01-02,claude-fable-5-2
+family,river-1,pretraining_site,not stated,https://river.ai/building-a-gpu-cluster-in-60-days,,2027-01-02,claude-fable-5-2
+family,river-1,licence_text,custom,https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE,River Open Model License Agreement,2027-01-02,claude-fable-5-2
+family,river-1,licence_modified,yes,https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE,You shall include “River” in the name of any such AI model,2027-01-02,claude-fable-5-2
+family,river-1,noncommercial,no,https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE,,2027-01-02,claude-fable-5-2
+family,river-1,noncommercial,no,https://river.ai/river-1-base,"unrestricted commercial use, research, fine-tuning, RL, distillation, and redistribution for organizations of any size",2027-01-02,claude-fable-5-2
+family,river-1,use_policy_binding,yes,https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE,as defined by Sections 1 through 11 of this document ... 11. River’s Acceptable Use Policy,2027-01-02,claude-fable-5-2
+family,river-1,inherited_terms,no,https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE,,2027-01-02,claude-fable-5-2
+family,river-1,policy_updatable,no,https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE,,2027-01-02,claude-fable-5-2
+family,arcee-neo,init_random,not stated,https://huggingface.co/arcee-ai/Neo-Flash-Base,,2027-01-02,claude-fable-5-2
+family,arcee-neo,init_random,not stated,https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base,,2027-01-02,claude-fable-5-2
+family,arcee-neo,base_model,none,https://huggingface.co/arcee-ai/Neo-Flash-Base,"We pretrained Neo-Flash-Base on 15 trillion tokens at a context length of 64K, followed by 3 trillion tokens of mid-training at 512K.",2027-01-02,claude-fable-5-2
+family,arcee-neo,base_model,none,https://huggingface.co/arcee-ai/Neo-Lite-Base,We trained Neo-Lite-Base on ... 65 trillion tokens,2027-01-02,claude-fable-5-2
+family,arcee-neo,base_model,none,https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base,the base model from our latest training run,2027-01-02,claude-fable-5-2
+family,arcee-neo,data_downloadable,not stated,https://huggingface.co/arcee-ai/Neo-Flash-Base,,2027-01-02,claude-fable-5-2
+family,arcee-neo,data_downloadable,not stated,https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base,,2027-01-02,claude-fable-5-2
+family,arcee-neo,datasets_named,no,https://huggingface.co/arcee-ai/Neo-Flash-Base,,2027-01-02,claude-fable-5-2
+family,arcee-neo,datasets_named,no,https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base,,2027-01-02,claude-fable-5-2
+family,arcee-neo,data_shares,no,https://huggingface.co/arcee-ai/Neo-Flash-Base,Code accounted for about 40% of our pretraining tokens.,2027-01-02,claude-fable-5-2
+family,arcee-neo,data_shares,no,https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base,,2027-01-02,claude-fable-5-2
+family,arcee-neo,pretraining_site,not stated,https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base,,2027-01-02,claude-fable-5-2
+family,arcee-neo,pretraining_site,not stated,https://huggingface.co/arcee-ai/Neo-Flash-Base,,2027-01-02,claude-fable-5-2
+family,arcee-neo,licence_text,openmdw-1.1,https://huggingface.co/arcee-ai/Neo-Flash-Base/blob/main/LICENSE,"OpenMDW License Agreement, version 1.1 (OpenMDW-1.1)",2027-01-02,claude-fable-5-2
+family,arcee-neo,licence_text,openmdw-1.1,https://huggingface.co/arcee-ai/Neo-Lite-Base/blob/main/LICENSE,"OpenMDW License Agreement, version 1.1 (OpenMDW-1.1)",2027-01-02,claude-fable-5-2
+family,arcee-neo,licence_text,openmdw-1.1,https://huggingface.co/arcee-ai/Neo-Flash-Base,license_name: openmdw-1.1,2027-01-02,claude-fable-5-2
+family,arcee-neo,licence_modified,no,https://huggingface.co/arcee-ai/Neo-Flash-Base/blob/main/LICENSE,,2027-01-02,claude-fable-5-2
+family,arcee-neo,noncommercial,no,https://huggingface.co/arcee-ai/Neo-Flash-Base/blob/main/LICENSE,"permission is hereby granted, free of charge, to deal in the Model Materials without restriction",2027-01-02,claude-fable-5-2
+family,arcee-neo,use_policy_binding,no,https://huggingface.co/arcee-ai/Neo-Flash-Base,,2027-01-02,claude-fable-5-2
+family,arcee-neo,use_policy_binding,no,https://www.arcee.ai/acceptable-use-policy,applies to anyone who accesses the Services,2027-01-02,claude-fable-5-2
+family,arcee-neo,inherited_terms,no,https://huggingface.co/arcee-ai/Neo-Flash-Base,,2027-01-02,claude-fable-5-2
+family,arcee-neo,policy_updatable,no,https://huggingface.co/arcee-ai/Neo-Flash-Base/blob/main/LICENSE,,2027-01-02,claude-fable-5-2
