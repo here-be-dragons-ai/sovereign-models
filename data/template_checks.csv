@@ -1242,10 +1242,6 @@ ernie-5.5-flash-preview,aiohow/ERNIE-5.5-Flash-Preview-GGUF-MTP,gguf,ernie-5.5-d
 ernie-5.5-flash-preview,agentionai/ERNIE-5.5-Flash-Preview-Gyro-GGUF,gguf,ERNIE-5.5-Flash-Preview-Gyro-M.gguf,not checked,no chat template in the build,,,2026-12-29
 ernie-5.5-flash-preview,Lowkey-Loki/Ernie-5.5-Flash-Preview-Custom-IQ4_XS-GGUF,gguf,IQ4_XS-IQ3_S/ERNIE-5.5-Flash-IQ3S-IQ4XS-00001-of-00003.gguf,not checked,no chat template in the build,,,2026-12-29
 ernie-5.5-flash-preview,midagedev/ERNIE-5.5-Flash-Preview-GGUF,gguf,ERNIE-5.5-Flash-Preview-F8M4-00001-of-00004.gguf,not checked,no chat template in the build,,,2026-12-29
-xing4.1-preview,XingChen-AGI/Xing4.1-Preview,original,chat_template.jinja,reference,,content condition;long string literal,e133f55da125d4a7,2026-12-29
-xing4.1-preview,Baekpica/Xing4.1-Preview-VQ-GGUF,gguf,mtp-q8_0.gguf,not checked,no chat template in the build,,,2026-12-29
-xing4.1-preview,zephel01/Xing4.1-Preview-32G96G-GGUF,gguf,Xing4.1-Preview-32G96G-00001-of-00002.gguf,identical,,content condition;long string literal,e133f55da125d4a7,2026-12-29
-xing4.1-preview,Baekpica/Xing4.1-Preview-VQ-Q4K-GGUF,gguf,mtp-q8_0.gguf,not checked,no chat template in the build,,,2026-12-29
 raon-1-mini,KRAFTON/Raon-1-mini,original,chat_template.jinja,reference,,content condition,244bee8665faf0b8,2026-12-29
 raon-1-mini,KRAFTON/Raon-1-mini-mlx,mlx,chat_template.jinja,identical,,content condition,244bee8665faf0b8,2026-12-29
 raon-1-mini,KRAFTON/Raon-1-mini-gguf,gguf,dflash-raon-1-mini-Q8_0.gguf,identical,,content condition,244bee8665faf0b8,2026-12-29
@@ -1601,3 +1597,37 @@ ling-3.3-flash,Baekpica/Ling-3.3-flash-VQ-GGUF,gguf,layer-72-experts.gguf,not ch
 ling-3.3-flash,V3sr/Ling-3.3-flash-chonk-GGUF,gguf,Ling-3.3-flash-IQ2_XS-Q6p-00001-of-00014.gguf,identical,,content condition;long string literal,2b16db79d28a22dd,2026-12-29
 ling-3.3-flash,DevQuasar/inclusionAI.Ling-3.3-flash-GGUF,gguf,dspark-inclusionAI.Ling-3.3-flash.f16.gguf,identical,,content condition;long string literal,2b16db79d28a22dd,2026-12-29
 ling-3.3-flash,midagedev/Ling-3.3-flash-GGUF,gguf,dspark-Ling-3.3-flash-Q4_K_M.gguf,not checked,no chat template in the build,,,2026-12-29
+xing4.1-flash,XingChen-AGI/Xing4.1-Flash,original,chat_template.jinja,reference,,content condition;long string literal,e133f55da125d4a7,2027-01-01
+xing4.1-flash,wsjwong/Xing4.1-Flash-IQ3_XXS-GGUF,gguf,Xing4.1-Flash-45L-IQ3_XXS-00001-of-00045.gguf,identical,,content condition;long string literal,e133f55da125d4a7,2027-01-01
+xing4.1-flash,zephel01/Xing4.1-Flash-GGUF,gguf,32G128G/Xing4.1-Flash-32G128G-00001-of-00003.gguf,identical,,content condition;long string literal,e133f55da125d4a7,2027-01-01
+bocian-35b-a3b,localhost-pl/Bocian-35B-A3B,original,tokenizer-compat/chat_template.jinja,reference,,content condition,85af613ba1062b97,2027-01-01
+bocian-35b-a3b,localhost-pl/Bocian-35B-A3B-MLX,mlx,chat_template.jinja,equivalent,diff: data/template_diffs/localhost-pl__Bocian-35B-A3B-MLX.diff,content condition,647487cc74f110b8,2027-01-01
+bocian-35b-a3b,localhost-pl/Bocian-35B-A3B-GGUF,gguf,Bocian-S-1.02-IQ3_S-MTP-00001-of-00002.gguf,equivalent,diff: data/template_diffs/localhost-pl__Bocian-35B-A3B-GGUF.diff,content condition,8d0ea9ad4ba6894f,2027-01-01
+synaps-pl-small-9b,Synaptivo/Synaps-PL-Small-9B,original,chat_template.jinja,reference,,content condition;long string literal,2a9bc8bdac3b87b8,2027-01-01
+synaps-pl-small-9b,Synaptivo/Synaps-PL-Small-9B-GGUF,gguf,Synaps-PL-Small-9B-Q8_0.gguf,identical,,content condition;long string literal,2a9bc8bdac3b87b8,2027-01-01
+marlin-9b,SimeronAI/Marlin-9B,original,chat_template.jinja,reference,,content condition;long string literal,639d7e713c71b6f3,2027-01-01
+marlin-9b,prithivMLmods/Marlin-9B-GGUF,gguf,Marlin-9B.IQ2_XXS.gguf,equivalent,diff: data/template_diffs/prithivMLmods__Marlin-9B-GGUF.diff,content condition;long string literal,2a9bc8bdac3b87b8,2027-01-01
+marlin-9b,mradermacher/Marlin-9B-GGUF,gguf,Marlin-9B.Q2_K.gguf,equivalent,diff: data/template_diffs/mradermacher__Marlin-9B-GGUF.diff,content condition;long string literal,2a9bc8bdac3b87b8,2027-01-01
+marlin-9b,mradermacher/Marlin-9B-i1-GGUF,gguf,Marlin-9B.i1-IQ1_S.gguf,equivalent,diff: data/template_diffs/mradermacher__Marlin-9B-i1-GGUF.diff,content condition;long string literal,2a9bc8bdac3b87b8,2027-01-01
+marlin-4b,SimeronAI/Marlin-4B,original,chat_template.jinja,reference,,content condition;long string literal,639d7e713c71b6f3,2027-01-01
+marlin-4b,prithivMLmods/Marlin-4B-GGUF,gguf,Marlin-4B.IQ2_XXS.gguf,equivalent,diff: data/template_diffs/prithivMLmods__Marlin-4B-GGUF.diff,content condition;long string literal,2a9bc8bdac3b87b8,2027-01-01
+marlin-4b,mradermacher/Marlin-4B-i1-GGUF,gguf,Marlin-4B.i1-IQ1_S.gguf,equivalent,diff: data/template_diffs/mradermacher__Marlin-4B-i1-GGUF.diff,content condition;long string literal,2a9bc8bdac3b87b8,2027-01-01
+marlin-4b,mradermacher/Marlin-4B-GGUF,gguf,Marlin-4B.Q2_K.gguf,equivalent,diff: data/template_diffs/mradermacher__Marlin-4B-GGUF.diff,content condition;long string literal,2a9bc8bdac3b87b8,2027-01-01
+marlin-4b,tamperproofai/Marlin-4B-Q4_K_M-seal,gguf,model.seal.gguf,identical,,content condition;long string literal,639d7e713c71b6f3,2027-01-01
+skorec-35b-a3b-slovenian,MediaAtlas/Skorec-35B-A3B-Slovenian,original,tokenizer-compat/chat_template.jinja,reference,,content condition,85af613ba1062b97,2027-01-01
+skorec-35b-a3b-slovenian,mradermacher/Skorec-35B-A3B-Slovenian-GGUF,gguf,Skorec-35B-A3B-Slovenian.Q2_K.gguf,identical,,content condition,4e40f3e710cc3fcf,2027-01-01
+kvark-sparkle-2.2-35b-a3b,Egzakta/Kvark-Sparkle-2.2-35B-A3B,original,,not checked,no chat template in the repo,,,2027-01-01
+kvark-sparkle-2.2-35b-a3b,Egzakta/Kvark-Sparkle-2.2-35B-A3B-MLX-4bit,mlx,chat_template.jinja,not checked,original has no template to compare,content condition,4e40f3e710cc3fcf,2027-01-01
+kvark-sparkle-2.2-35b-a3b,Egzakta/Kvark-Sparkle-2.2-35B-A3B-MLX-6bit,mlx,chat_template.jinja,not checked,original has no template to compare,content condition,4e40f3e710cc3fcf,2027-01-01
+kvark-sparkle-2.2-35b-a3b,Egzakta/Kvark-Sparkle-2.2-35B-A3B-MLX-8bit,mlx,chat_template.jinja,not checked,original has no template to compare,content condition,4e40f3e710cc3fcf,2027-01-01
+kvark-sparkle-2.2-35b-a3b,Egzakta/Kvark-Sparkle-2.2-35B-A3B-GGUF,gguf,Kvark-Sparkle-2.2-35B-A3B-DFlash2-Q8_0.gguf,not checked,original has no template to compare,content condition,4e40f3e710cc3fcf,2027-01-01
+kvark-sparkle-2.2-35b-a3b,Asystemoffields/Kvark-Sparkle-2.2-35B-A3B-StrataMoE,gguf,Kvark-Sparkle-2.2-35B-A3B-UD-Q4_K_XL.spine.gguf,not checked,original has no template to compare,content condition,4e40f3e710cc3fcf,2027-01-01
+sherryomni-1.0,valendra/sherryomni-1.0,original,chat_template.jinja,reference,,,149c92449fcfba3a,2027-01-01
+ark-1-8b,mycel-ai/Ark-1-8B,original,chat_template.jinja,reference,,content condition;date or time;long string literal,0701580701e65434,2027-01-01
+phos-m3-14b-instruct,PharosAIFactory/Phos-M3-14B-instruct,original,chat_template.jinja,reference,,content condition,c2cbbb90144b09d1,2027-01-01
+phos-m3-14b-instruct,SoftwebGroup/Phos-M3-14B-instruct-GGUF,gguf,Phos-M3-14B-instruct-Q3_K_M.gguf,identical,,content condition,c2cbbb90144b09d1,2027-01-01
+river-1-base,riverai-org/River-1-Base,original,,not checked,no chat template in the repo,,,2027-01-02
+river-1-base,AtomicChat/River-1-Base-GGUF,gguf,River-1-Base-Maya-Mixed-IQ1_S-00104-of-00130.gguf,not checked,no chat template in the build,,,2027-01-02
+river-1-base,aimlapi/River-1-Base-GGUF,gguf,River-1-Base-Maya-Mixed-IQ1_S-00104-of-00130.gguf,not checked,no chat template in the build,,,2027-01-02
+neo-flash-base,arcee-ai/Neo-Flash-Base,original,,not checked,no chat template in the repo,,,2027-01-02
+neo-lite-base,arcee-ai/Neo-Lite-Base,original,,not checked,no chat template in the repo,,,2027-01-02

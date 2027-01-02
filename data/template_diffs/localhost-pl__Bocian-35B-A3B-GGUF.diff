@@ -1,0 +1,38 @@
+--- original/default
++++ build/default
+@@ -99,18 +99,14 @@
+ {%- if reasoning_effort is not none and reasoning_effort not in ('xhigh', 'high', 'low', 'off') -%}
+     {{- raise_exception('Unexpected reasoning effort ' ~ reasoning_effort ~ '. Supported efforts are xhigh, high, low and off.') -}}
+ {%- endif -%}
+-{%- if enable_thinking is none -%}
+-    {%- set effort = reasoning_effort if reasoning_effort is not none else 'high' -%}
+-{%- elif enable_thinking -%}
+-    {%- if reasoning_effort == 'off' -%}
+-        {{- raise_exception('Conflicting thinking settings: enable_thinking=true with reasoning_effort=off.') -}}
+-    {%- endif -%}
+-    {%- set effort = reasoning_effort if reasoning_effort is not none else 'high' -%}
++{#- An explicit reasoning_effort always wins (servers such as llama-server always pass enable_thinking). -#}
++{%- if reasoning_effort is not none -%}
++    {%- set effort = reasoning_effort -%}
++{%- elif enable_thinking is false -%}
++    {%- set effort = 'off' -%}
+ {%- else -%}
+-    {%- if reasoning_effort is not none and reasoning_effort != 'off' -%}
+-        {{- raise_exception('Conflicting thinking settings: enable_thinking=false with reasoning_effort=' ~ reasoning_effort ~ '.') -}}
+-    {%- endif -%}
+-    {%- set effort = 'off' -%}
++    {#- Bocian S 1.01: thinking is on by default (effort high) when neither setting is given. -#}
++    {%- set effort = 'high' -%}
+ {%- endif -%}
+ {%- set preserve_thinking = preserve_thinking | default(true) -%}
+ {%- if preserve_thinking is not none and preserve_thinking is not boolean -%}
+@@ -223,5 +219,7 @@
+     {{- '<think>' -}}
+     {%- if effort == 'off' -%}
+         {{- '</think>' -}}
+-    {%- endif -%}
+-{%- endif -%}
++    {%- else -%}
++        {{- '\n' -}}
++    {%- endif -%}
++{%- endif -%}

@@ -30,3 +30,7 @@ embla-1.1,sevren-ai/Embla1-1-4bit,4,official; the original release itself (QAT 4
 qwen4-35b-a3b,mlx-community/Qwen4-35B-A3B-4bit,4,
 qwen4-35b-a3b,mlx-community/Qwen4-35B-A3B-8bit,8,
 flung-8b,Xylolabs/flung-8b-MLX-4bit,4,"standalone flung_mlx.py runtime, not mlx-lm or mlx-vlm"
+bocian-35b-a3b,localhost-pl/Bocian-35B-A3B-MLX,3,"experts 3-bit, dense layers NVFP4; needs mlx-lm from its main branch and trust_remote_code"
+kvark-sparkle-2.2-35b-a3b,Egzakta/Kvark-Sparkle-2.2-35B-A3B-MLX-4bit,4,"4-bit affine, group size 64; MoE router and vision encoder kept in BF16; 30.0 GB (card)"
+kvark-sparkle-2.2-35b-a3b,Egzakta/Kvark-Sparkle-2.2-35B-A3B-MLX-6bit,6,"6-bit affine, group size 64; MoE router and vision encoder kept in BF16; 42.9 GB (card)"
+kvark-sparkle-2.2-35b-a3b,Egzakta/Kvark-Sparkle-2.2-35B-A3B-MLX-8bit,8,"8-bit affine, group size 64; MoE router and vision encoder kept in BF16; 55.8 GB (card)"

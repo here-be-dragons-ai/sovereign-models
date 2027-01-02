@@ -98,7 +98,16 @@ def _read(path):
     if not path.exists():
         return []
     with open(path, newline="", encoding="utf-8") as f:
-        return list(csv.DictReader(f))
+        reader = csv.DictReader(f)
+        rows = []
+        for row in reader:
+            # A comma outside quotes adds a cell: DictReader would keep the row and drop the
+            # text after the comma, and a script that writes the file back would fail halfway.
+            if None in row or None in row.values():
+                raise SystemExit(f"{path}: line {reader.line_num} does not have "
+                                 f"{len(reader.fieldnames)} columns")
+            rows.append(row)
+        return rows
 
 
 def read(name):
